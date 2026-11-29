@@ -544,6 +544,11 @@
 "last": "2026-11-02",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-11-29",
+"last": "2026-11-29",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cky83vwnyglno?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-23",
 "last": "2026-10-23",
@@ -582,6 +587,11 @@
 "bbc.co.uk/news/articles/cm3vgdn037z4o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-26",
 "last": "2026-11-26",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-11-29",
+"last": "2026-11-29",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss": {
@@ -757,6 +767,11 @@
 "bbc.co.uk/news/articles/cqm24j9y9zn7o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-26",
 "last": "2026-10-26",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-11-29",
+"last": "2026-11-29",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cqp8gjz4k7g6o?at_medium=RSS&at_campaign=rss": {
@@ -982,6 +997,11 @@
 "bbc.co.uk/news/videos/cq369l9r634ro?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-07",
 "last": "2026-11-07",
+"max_points": 0
+},
+"bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-11-29",
+"last": "2026-11-29",
 "max_points": 0
 },
 "bbc.co.uk/news/videos/cqn49vy2jlx0o?at_medium=RSS&at_campaign=rss": {
@@ -3910,6 +3930,16 @@
 "max_points": 0
 },
 "cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html": {
+"first": "2026-11-29",
+"last": "2026-11-29",
+"max_points": 0
+},
+"cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html": {
+"first": "2026-11-29",
+"last": "2026-11-29",
+"max_points": 0
+},
+"cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html": {
 "first": "2026-11-29",
 "last": "2026-11-29",
 "max_points": 0
