@@ -49,6 +49,11 @@
 "last": "2026-10-30",
 "max_points": 434
 },
+"adamgreenough.net/blog/wordpress-php-versions": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 261
+},
 "aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cve-2026-111497": {
 "first": "2026-10-25",
 "last": "2026-10-25",
@@ -219,6 +224,11 @@
 "last": "2026-11-04",
 "max_points": 253
 },
+"arxiv.org/abs/2609.37693": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 225
+},
 "arxiv.org/abs/2610.18861": {
 "first": "2026-10-19",
 "last": "2026-10-19",
@@ -239,6 +249,11 @@
 "last": "2026-11-21",
 "max_points": 313
 },
+"arxiv.org/abs/2611.27425": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 177
+},
 "asahilinux.org/2026/11/progress-report-7-3": {
 "first": "2026-11-08",
 "last": "2026-11-08",
@@ -253,6 +268,11 @@
 "first": "2026-11-01",
 "last": "2026-11-01",
 "max_points": 354
+},
+"attentionshoppers.net/": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 489
 },
 "audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife": {
 "first": "2026-11-23",
@@ -1074,6 +1094,11 @@
 "last": "2026-11-05",
 "max_points": 250
 },
+"bencane.com/posts/2026-11-25-failover-often": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 240
+},
 "betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power": {
 "first": "2026-11-23",
 "last": "2026-11-23",
@@ -1108,6 +1133,11 @@
 "first": "2026-10-24",
 "last": "2026-10-25",
 "max_points": 502
+},
+"blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 261
 },
 "blog.atuin.sh/threads-agent-sessions": {
 "first": "2026-11-12",
@@ -1178,6 +1208,11 @@
 "first": "2026-11-07",
 "last": "2026-11-07",
 "max_points": 300
+},
+"blog.jsbarretto.com/post/understanding": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 530
 },
 "blog.kagi.com/kagi-mail-public-beta": {
 "first": "2026-11-24",
@@ -4259,6 +4294,11 @@
 "last": "2026-11-18",
 "max_points": 2292
 },
+"cs.stanford.edu/~knuth/moratorium.html": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 478
+},
 "cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html": {
 "first": "2026-10-24",
 "last": "2026-10-24",
@@ -4593,6 +4633,11 @@
 "first": "2026-11-21",
 "last": "2026-11-21",
 "max_points": 402
+},
+"emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 567
 },
 "emudhra.com/en/press-release/emudhra-to-exit-global-ssl-tls-certificate-business": {
 "first": "2026-10-23",
@@ -4959,6 +5004,11 @@
 "last": "2026-11-04",
 "max_points": 115
 },
+"github.com/abedegno/borland-reborn": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 188
+},
 "github.com/anomalyco/rune": {
 "first": "2026-11-07",
 "last": "2026-11-07",
@@ -5043,6 +5093,11 @@
 "first": "2026-10-21",
 "last": "2026-10-21",
 "max_points": 135
+},
+"github.com/google-antigravity/antigravity-cli/issues/1890": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 570
 },
 "github.com/google-pytorch/torch_tpu": {
 "first": "2026-10-21",
@@ -5234,6 +5289,11 @@
 "last": "2026-10-22",
 "max_points": 969
 },
+"github.com/pocketbase/pocketbase/issues/7872": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 389
+},
 "github.com/postmanlabs/postman-app-support/issues/14370": {
 "first": "2026-11-04",
 "last": "2026-11-04",
@@ -5308,6 +5368,11 @@
 "first": "2026-10-22",
 "last": "2026-10-22",
 "max_points": 153
+},
+"github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 169
 },
 "githubstatus.com/incidents/8tzbpcnl75jp": {
 "first": "2026-10-20",
@@ -5513,6 +5578,11 @@
 "first": "2026-11-28",
 "last": "2026-11-28",
 "max_points": 1086
+},
+"jannis.io/why-i-cant-sell-you-a-eur1-email-inbox": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 573
 },
 "jeffgeerling.com/blog/2026/i-joined-the-ntp-pool": {
 "first": "2026-11-23",
@@ -6684,6 +6754,11 @@
 "last": "2026-11-03",
 "max_points": 324
 },
+"science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 431
+},
 "science.org/content/article/serbia-just-elected-world-s-brainiest-parliament": {
 "first": "2026-11-01",
 "last": "2026-11-01",
@@ -6823,6 +6898,11 @@
 "first": "2026-11-04",
 "last": "2026-11-04",
 "max_points": 172
+},
+"shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 319
 },
 "shubs.io/unlocking-any-car-from-x-brand-in-most-of-the-world": {
 "first": "2026-11-10",
@@ -7079,6 +7159,11 @@
 "last": "2026-10-21",
 "max_points": 492
 },
+"telecom.csail.mit.edu/judy-sammel.html": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 189
+},
 "termsheetplease.com/": {
 "first": "2026-11-12",
 "last": "2026-11-12",
@@ -7229,6 +7314,11 @@
 "last": "2026-10-24",
 "max_points": 168
 },
+"tinysfo.com/": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 582
+},
 "tinyvalencia.com/": {
 "first": "2026-11-11",
 "last": "2026-11-11",
@@ -7248,6 +7338,11 @@
 "first": "2026-11-15",
 "last": "2026-11-15",
 "max_points": 99
+},
+"torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 274
 },
 "trakkr.ai/trakkr-research/zombie-stats": {
 "first": "2026-10-30",
@@ -7293,6 +7388,11 @@
 "first": "2026-10-26",
 "last": "2026-10-26",
 "max_points": 94
+},
+"twitter.com/complex_maths/status/2126864616538165581": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 550
 },
 "twitter.com/flightradar24/status/2121347654714077605": {
 "first": "2026-11-15",
