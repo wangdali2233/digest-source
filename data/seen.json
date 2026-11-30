@@ -344,6 +344,11 @@
 "last": "2026-10-24",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c62kep355q02o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-25",
 "last": "2026-10-25",
@@ -687,6 +692,11 @@
 "bbc.co.uk/news/articles/cmvg2ex7j30lo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-20",
 "last": "2026-11-20",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-01",
+"last": "2026-12-01",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cmy0xj41kl50o?at_medium=RSS&at_campaign=rss": {
@@ -4004,14 +4014,39 @@
 "last": "2026-11-29",
 "max_points": 0
 },
+"cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
 "cnbc.com/2026/11/30/china-economy-pmi-october-.html": {
 "first": "2026-11-30",
 "last": "2026-11-30",
 "max_points": 0
 },
+"cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
+"cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
 "cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html": {
 "first": "2026-11-30",
 "last": "2026-11-30",
+"max_points": 0
+},
+"cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
+"cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
 "max_points": 0
 },
 "cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html": {
@@ -4029,14 +4064,29 @@
 "last": "2026-11-30",
 "max_points": 0
 },
+"cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
 "cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html": {
 "first": "2026-11-30",
 "last": "2026-11-30",
 "max_points": 0
 },
+"cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
 "cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html": {
 "first": "2026-11-30",
 "last": "2026-11-30",
+"max_points": 0
+},
+"cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
 "max_points": 0
 },
 "cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html": {
@@ -4162,6 +4212,11 @@
 "cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html": {
 "first": "2026-11-30",
 "last": "2026-11-30",
+"max_points": 0
+},
+"cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
 "max_points": 0
 },
 "cnbc.com/make-it/2026/10/24/quit-marketing-job-walk-dogs.html": {
@@ -4587,6 +4642,11 @@
 "ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html": {
 "first": "2026-11-25",
 "last": "2026-11-25",
+"max_points": 0
+},
+"ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
 "max_points": 0
 },
 "ecb.europa.eu//press/pr/date/2026/html/ecb.pr261023~a3d201c97c.en.html": {
