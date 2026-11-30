@@ -564,6 +564,11 @@
 "last": "2026-11-02",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-29",
 "last": "2026-11-29",
@@ -627,6 +632,11 @@
 "bbc.co.uk/news/articles/cm4g1zrl2nrqo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-22",
 "last": "2026-10-22",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-11-30",
+"last": "2026-11-30",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cm70p050824po?at_medium=RSS&at_campaign=rss": {
@@ -867,6 +877,11 @@
 "bbc.co.uk/news/articles/cr93z1e87e0do?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-22",
 "last": "2026-10-22",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-11-30",
+"last": "2026-11-30",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/crlykkzwwpydo?at_medium=RSS&at_campaign=rss": {
@@ -3989,6 +4004,46 @@
 "last": "2026-11-29",
 "max_points": 0
 },
+"cnbc.com/2026/11/30/china-economy-pmi-october-.html": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 0
+},
+"cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 0
+},
+"cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 0
+},
+"cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 0
+},
+"cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 0
+},
+"cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 0
+},
+"cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 0
+},
+"cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"max_points": 0
+},
 "cnbc.com/investingclub/2026/10/19/crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly.html": {
 "first": "2026-10-20",
 "last": "2026-10-20",
@@ -4102,6 +4157,11 @@
 "cnbc.com/investingclub/2026/11/25/anthropics-stock-has-been-a-clunker-post-ipo-why-that-matters-for-the-ai-trade.html": {
 "first": "2026-11-26",
 "last": "2026-11-26",
+"max_points": 0
+},
+"cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html": {
+"first": "2026-11-30",
+"last": "2026-11-30",
 "max_points": 0
 },
 "cnbc.com/make-it/2026/10/24/quit-marketing-job-walk-dogs.html": {
