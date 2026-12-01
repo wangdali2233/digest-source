@@ -664,6 +664,11 @@
 "last": "2026-10-30",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cm93z1xlgqxqo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-21",
 "last": "2026-10-21",
@@ -4029,6 +4034,11 @@
 "last": "2026-11-29",
 "max_points": 0
 },
+"cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
 "cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html": {
 "first": "2026-12-01",
 "last": "2026-12-01",
@@ -4107,6 +4117,51 @@
 "cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html": {
 "first": "2026-11-30",
 "last": "2026-11-30",
+"max_points": 0
+},
+"cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/01/treasury-yields-bonds-fed.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
 "max_points": 0
 },
 "cnbc.com/investingclub/2026/10/19/crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly.html": {
@@ -4602,6 +4657,11 @@
 "ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html": {
 "first": "2026-11-28",
 "last": "2026-11-28",
+"max_points": 0
+},
+"ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html": {
+"first": "2026-12-01",
+"last": "2026-12-01",
 "max_points": 0
 },
 "ecb.europa.eu//press/key/date/2026/html/ecb.sp.261102~70003226e9.en.html": {
