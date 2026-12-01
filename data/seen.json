@@ -49,10 +49,30 @@
 "last": "2026-10-30",
 "max_points": 434
 },
+"aboutamazon.com/amazon-ergo": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 768
+},
+"adam.ci/train/goals-do-not-work": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 386
+},
 "adamgreenough.net/blog/wordpress-php-versions": {
 "first": "2026-11-30",
 "last": "2026-11-30",
 "max_points": 261
+},
+"adventofcode.com/2026": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 742
+},
+"adventofpuzzles.io/": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 369
 },
 "aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cve-2026-111497": {
 "first": "2026-10-25",
@@ -184,6 +204,11 @@
 "last": "2026-11-27",
 "max_points": 400
 },
+"argmin.net/p/cryptopocalypse": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 427
+},
 "arkm.com/explorer/entity/21a94755-f604-45e5-9501-6542e23005e8": {
 "first": "2026-10-30",
 "last": "2026-10-31",
@@ -268,6 +293,11 @@
 "first": "2026-11-04",
 "last": "2026-11-04",
 "max_points": 283
+},
+"astral.sh/blog/ty-1.0": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 359
 },
 "atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf": {
 "first": "2026-11-01",
@@ -1219,6 +1249,11 @@
 "last": "2026-11-03",
 "max_points": 163
 },
+"blog.cloudflare.com/open-clairic": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 295
+},
 "blog.cloudflare.com/quad9-withdrawal-from-france": {
 "first": "2026-11-18",
 "last": "2026-11-19",
@@ -1429,6 +1464,11 @@
 "last": "2026-10-20",
 "max_points": 143
 },
+"bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 256
+},
 "bugmenot.com/": {
 "first": "2026-11-17",
 "last": "2026-11-17",
@@ -1518,6 +1558,11 @@
 "first": "2026-11-18",
 "last": "2026-11-18",
 "max_points": 338
+},
+"cirg.org/statements/1": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 799
 },
 "claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3": {
 "first": "2026-11-24",
@@ -4526,8 +4571,8 @@
 },
 "crowdgpt.net/": {
 "first": "2026-12-01",
-"last": "2026-12-01",
-"max_points": 225
+"last": "2026-12-02",
+"max_points": 584
 },
 "crystl.dev/guides/tmux-for-ai-agents": {
 "first": "2026-10-20",
@@ -4593,6 +4638,11 @@
 "first": "2026-12-01",
 "last": "2026-12-01",
 "max_points": 312
+},
+"deadline.com/2026/12/michael-caine-dead-2-1237237066": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 407
 },
 "deepmind.google/blog/genie-4-a-new-generation-of-world-simulation": {
 "first": "2026-10-28",
@@ -5289,6 +5339,11 @@
 "last": "2026-11-07",
 "max_points": 1554
 },
+"github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 311
+},
 "github.com/anthropics/formal-math/tree/main/vp-vnp": {
 "first": "2026-11-25",
 "last": "2026-11-25",
@@ -5739,6 +5794,11 @@
 "last": "2026-11-02",
 "max_points": 217
 },
+"hetzner.com/ai/inference-api": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 526
+},
 "hightouch.com/blog/llm-judges-identity-resolution": {
 "first": "2026-11-07",
 "last": "2026-11-07",
@@ -5758,6 +5818,11 @@
 "first": "2026-11-05",
 "last": "2026-11-05",
 "max_points": 413
+},
+"hugo0.com/micromorts": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 284
 },
 "hugovk.dev/blog/2026/lock-github-actions": {
 "first": "2026-11-13",
@@ -6014,6 +6079,11 @@
 "last": "2026-11-22",
 "max_points": 741
 },
+"lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 374
+},
 "lemonde.fr/en/opinion/article/2026/11/22/as-science-increasingly-shows-the-role-chemical-substances-play-in-lifestyle-diseases-europe-weakens-its-regulations_6786595_23.html": {
 "first": "2026-11-23",
 "last": "2026-11-23",
@@ -6073,6 +6143,11 @@
 "first": "2026-11-13",
 "last": "2026-11-13",
 "max_points": 165
+},
+"lucumr.pocoo.org/2026/11/28/bob": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 482
 },
 "lwn.net/Articles/1101143": {
 "first": "2026-10-20",
@@ -6934,6 +7009,11 @@
 "last": "2026-10-19",
 "max_points": 626
 },
+"requesty.ai/blog/claude-5-minute-prompt-cache": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 309
+},
 "research.google/blog/supercharging-transformer-residual-connections": {
 "first": "2026-11-29",
 "last": "2026-11-29",
@@ -7789,6 +7869,11 @@
 "last": "2026-10-22",
 "max_points": 197
 },
+"usb2shell.com/": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 363
+},
 "vanityfair.com/story/jared-kushner-hacked-phone-secret-negotiations": {
 "first": "2026-10-23",
 "last": "2026-10-23",
@@ -7803,6 +7888,11 @@
 "first": "2026-11-20",
 "last": "2026-11-20",
 "max_points": 371
+},
+"vinniefalco.com/p/c-needs-to-catch-up-and-fast": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 301
 },
 "virtuallyfun.com/2026/10/29/my-favourite-powermac-is-a-nintendo-wii": {
 "first": "2026-10-31",
@@ -7858,6 +7948,11 @@
 "first": "2026-12-01",
 "last": "2026-12-01",
 "max_points": 459
+},
+"weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 429
 },
 "wiki.alpinebsd.org/": {
 "first": "2026-10-29",
