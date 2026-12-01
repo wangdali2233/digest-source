@@ -344,6 +344,11 @@
 "last": "2026-10-24",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c5rmy84np001o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-27",
 "last": "2026-10-27",
@@ -507,6 +512,11 @@
 "bbc.co.uk/news/articles/cdd29v8mp9jo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-25",
 "last": "2026-11-25",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-02",
+"last": "2026-12-02",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cj62p32k90wyo?at_medium=RSS&at_campaign=rss": {
@@ -864,6 +874,11 @@
 "last": "2026-11-27",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cqy8ljkle97ro?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-25",
 "last": "2026-10-25",
@@ -952,6 +967,11 @@
 "bbc.co.uk/news/articles/cw1m4d8vjvppo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-10",
 "last": "2026-11-10",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-02",
+"last": "2026-12-02",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss": {
@@ -1351,7 +1371,7 @@
 },
 "bls.gov/bls": {
 "first": "2026-10-20",
-"last": "2026-11-21",
+"last": "2026-12-02",
 "max_points": 0
 },
 "boredhackerblog.info/2026/10/plex-vulnerabilities-being-exploited-in.html": {
@@ -4129,9 +4149,24 @@
 "last": "2026-12-01",
 "max_points": 0
 },
+"cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 0
+},
+"cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 0
+},
 "cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html": {
 "first": "2026-12-01",
 "last": "2026-12-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html": {
+"first": "2026-12-02",
+"last": "2026-12-02",
 "max_points": 0
 },
 "cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html": {
@@ -4139,14 +4174,29 @@
 "last": "2026-12-01",
 "max_points": 0
 },
+"cnbc.com/2026/12/01/job-openings-report-october-2026.html": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 0
+},
 "cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html": {
 "first": "2026-12-01",
 "last": "2026-12-01",
 "max_points": 0
 },
+"cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html": {
+"first": "2026-12-02",
+"last": "2026-12-02",
+"max_points": 0
+},
 "cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html": {
 "first": "2026-12-01",
 "last": "2026-12-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html": {
+"first": "2026-12-02",
+"last": "2026-12-02",
 "max_points": 0
 },
 "cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html": {
@@ -4157,6 +4207,11 @@
 "cnbc.com/2026/12/01/treasury-yields-bonds-fed.html": {
 "first": "2026-12-01",
 "last": "2026-12-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html": {
+"first": "2026-12-02",
+"last": "2026-12-02",
 "max_points": 0
 },
 "cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html": {
