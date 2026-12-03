@@ -514,6 +514,11 @@
 "last": "2026-10-23",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c87470q4w21o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-12",
 "last": "2026-11-12",
@@ -827,6 +832,11 @@
 "bbc.co.uk/news/articles/cq772vk664yvo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-26",
 "last": "2026-11-26",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-03",
+"last": "2026-12-03",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cqdjv8xllvyyo?at_medium=RSS&at_campaign=rss": {
@@ -4344,6 +4354,11 @@
 "last": "2026-12-03",
 "max_points": 0
 },
+"cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"max_points": 0
+},
 "cnbc.com/2026/12/02/jpmorgans-chief-climate-advisor-on-extreme-weather-and-real-estate.html": {
 "first": "2026-12-03",
 "last": "2026-12-03",
@@ -4364,6 +4379,11 @@
 "last": "2026-12-03",
 "max_points": 0
 },
+"cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"max_points": 0
+},
 "cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html": {
 "first": "2026-12-03",
 "last": "2026-12-03",
@@ -4379,7 +4399,47 @@
 "last": "2026-12-03",
 "max_points": 0
 },
+"cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"max_points": 0
+},
 "cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"max_points": 0
+},
+"cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"max_points": 0
+},
+"cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"max_points": 0
+},
+"cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"max_points": 0
+},
+"cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"max_points": 0
+},
+"cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"max_points": 0
+},
+"cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"max_points": 0
+},
+"cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html": {
 "first": "2026-12-03",
 "last": "2026-12-03",
 "max_points": 0
