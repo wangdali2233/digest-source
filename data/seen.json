@@ -74,6 +74,11 @@
 "last": "2026-12-02",
 "max_points": 369
 },
+"ai-killchain.airwars.org/": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 529
+},
 "aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cve-2026-111497": {
 "first": "2026-10-25",
 "last": "2026-10-25",
@@ -1288,6 +1293,11 @@
 "first": "2026-12-02",
 "last": "2026-12-02",
 "max_points": 295
+},
+"blog.cloudflare.com/project-quantum-leap": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 717
 },
 "blog.cloudflare.com/quad9-withdrawal-from-france": {
 "first": "2026-11-18",
@@ -4769,6 +4779,11 @@
 "last": "2026-11-27",
 "max_points": 239
 },
+"community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 284
+},
 "community.letsencrypt.org/t/lets-encrypt-is-adding-two-additional-remote-perspectives-for-domain-validation/252166": {
 "first": "2026-10-20",
 "last": "2026-10-20",
@@ -4976,8 +4991,8 @@
 },
 "dwarkesh.com/p/no-internal-external-gap": {
 "first": "2026-12-03",
-"last": "2026-12-03",
-"max_points": 384
+"last": "2026-12-04",
+"max_points": 849
 },
 "e-means.github.io/": {
 "first": "2026-11-10",
@@ -5534,6 +5549,11 @@
 "last": "2026-10-27",
 "max_points": 228
 },
+"github.com/MiniMax-AI/MiniMax-M4": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 369
+},
 "github.com/NVIDIA/OpenShell": {
 "first": "2026-10-23",
 "last": "2026-10-23",
@@ -5769,6 +5789,11 @@
 "last": "2026-10-20",
 "max_points": 329
 },
+"github.com/laravel/go": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 296
+},
 "github.com/lonewolf-im/lonewolf/releases/tag/v0.3.0": {
 "first": "2026-11-14",
 "last": "2026-11-14",
@@ -5883,6 +5908,11 @@
 "first": "2026-10-22",
 "last": "2026-10-22",
 "max_points": 969
+},
+"github.com/pihedy/laravel-cobol": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 346
 },
 "github.com/pocketbase/pocketbase/issues/7872": {
 "first": "2026-11-30",
@@ -6048,6 +6078,11 @@
 "first": "2026-11-26",
 "last": "2026-11-26",
 "max_points": 386
+},
+"grilled.media/feed-a-bee": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 486
 },
 "groundworkcollaborative.org/news/amazons-decoy-deals-groundwork-investigation-reveals-nearly-1-in-3-black-friday-and-cyber-monday-deals-advertised-by-amazon-offered-no-savings-to-shoppers-nearly-1-in-10-w": {
 "first": "2026-11-17",
@@ -6411,8 +6446,8 @@
 },
 "lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html": {
 "first": "2026-12-03",
-"last": "2026-12-03",
-"max_points": 263
+"last": "2026-12-04",
+"max_points": 981
 },
 "loeffelholz-codex.org/en": {
 "first": "2026-10-26",
@@ -6501,8 +6536,8 @@
 },
 "marcarea.com/weblog/2026/11/04/ai-and-me": {
 "first": "2026-12-03",
-"last": "2026-12-03",
-"max_points": 265
+"last": "2026-12-04",
+"max_points": 612
 },
 "markblah.github.io/lemmings": {
 "first": "2026-11-06",
@@ -6839,6 +6874,11 @@
 "last": "2026-11-22",
 "max_points": 349
 },
+"nixos.org/blog/announcements/2026/nixos-2611": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 287
+},
 "noemamag.com/the-mythology-of-conscious-ai": {
 "first": "2026-11-23",
 "last": "2026-11-23",
@@ -6974,6 +7014,11 @@
 "last": "2026-11-06",
 "max_points": 376
 },
+"openai.com/index/joint-statement-post-quantum-cryptography": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 459
+},
 "openai.com/index/openai-models-google-cloud": {
 "first": "2026-10-22",
 "last": "2026-10-22",
@@ -7003,6 +7048,11 @@
 "first": "2026-11-17",
 "last": "2026-11-17",
 "max_points": 177
+},
+"openeurollm.eu/blog/prelude-announcement": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 703
 },
 "openmono.com/": {
 "first": "2026-12-03",
@@ -7469,6 +7519,11 @@
 "last": "2026-11-22",
 "max_points": 481
 },
+"science.org/content/blog-post/stop-it-just-stop-it": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 1224
+},
 "science.org/doi/10.1126/science.132.3436.1291": {
 "first": "2026-11-14",
 "last": "2026-11-14",
@@ -7513,6 +7568,11 @@
 "first": "2026-10-27",
 "last": "2026-10-27",
 "max_points": 769
+},
+"sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 451
 },
 "sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm": {
 "first": "2026-10-27",
@@ -7789,6 +7849,11 @@
 "last": "2026-11-23",
 "max_points": 558
 },
+"superlogical.com/updates/rex-available-to-everyone": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 552
+},
 "surgehq.ai/blog/dayjob-tax": {
 "first": "2026-10-29",
 "last": "2026-10-29",
@@ -7813,6 +7878,11 @@
 "first": "2026-11-29",
 "last": "2026-11-29",
 "max_points": 215
+},
+"tailscale.com/blog/pqc-key-exchange": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 237
 },
 "tailscale.com/ssh-investigation-update": {
 "first": "2026-10-28",
@@ -8104,6 +8174,11 @@
 "last": "2026-11-28",
 "max_points": 533
 },
+"twitter.com/Steve_Yegge/status/2127977854944288923": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 328
+},
 "twitter.com/TimSweeneyEpic/status/2126682647862862063": {
 "first": "2026-11-29",
 "last": "2026-11-29",
@@ -8346,8 +8421,8 @@
 },
 "words.filippo.io/nsa-advisory": {
 "first": "2026-12-03",
-"last": "2026-12-03",
-"max_points": 404
+"last": "2026-12-04",
+"max_points": 1115
 },
 "worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan": {
 "first": "2026-11-28",
@@ -8363,6 +8438,11 @@
 "first": "2026-11-12",
 "last": "2026-11-12",
 "max_points": 651
+},
+"wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236": {
+"first": "2026-12-04",
+"last": "2026-12-04",
+"max_points": 360
 },
 "wsj.com/tech/ai/anthropic-ipo-private-trust-188f41f7?st=RtdGHg&reflink=desktopwebshare_permalink": {
 "first": "2026-10-20",
