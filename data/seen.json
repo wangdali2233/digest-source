@@ -114,6 +114,11 @@
 "last": "2026-11-21",
 "max_points": 2244
 },
+"an.dywa.ng/ecc.html": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 677
+},
 "ankitg.me/blog/vibecoding-inference-chip": {
 "first": "2026-11-22",
 "last": "2026-11-22",
@@ -343,6 +348,11 @@
 "first": "2026-10-22",
 "last": "2026-10-22",
 "max_points": 107
+},
+"axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 396
 },
 "axios.com/2026/11/08/nvidia-ceo-jensen-huang-affair-email-to-company": {
 "first": "2026-11-09",
@@ -1274,6 +1284,11 @@
 "last": "2026-11-11",
 "max_points": 442
 },
+"blesswrong.com/": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 291
+},
 "block.xyz/dessa": {
 "first": "2026-10-24",
 "last": "2026-10-25",
@@ -1373,6 +1388,16 @@
 "first": "2026-11-07",
 "last": "2026-11-07",
 "max_points": 300
+},
+"blog.google/security/keeping-https-connections-safe-in-chrome": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 500
+},
+"blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 339
 },
 "blog.jsbarretto.com/post/understanding": {
 "first": "2026-11-30",
@@ -1539,6 +1564,11 @@
 "last": "2026-12-02",
 "max_points": 256
 },
+"bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 546
+},
 "bugmenot.com/": {
 "first": "2026-11-17",
 "last": "2026-11-17",
@@ -1653,6 +1683,11 @@
 "first": "2026-11-18",
 "last": "2026-11-18",
 "max_points": 275
+},
+"cleanyour.tv/": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 345
 },
 "cnbc.com/2026/10/18/anthropic-ai-public-benefit-fund.html": {
 "first": "2026-10-20",
@@ -5059,6 +5094,11 @@
 "last": "2026-10-22",
 "max_points": 245
 },
+"drawsolve.com/blog/building-with-ai": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 829
+},
 "dreamagainusa.org/": {
 "first": "2026-10-29",
 "last": "2026-10-29",
@@ -5518,6 +5558,11 @@
 "first": "2026-10-28",
 "last": "2026-10-28",
 "max_points": 271
+},
+"futurism.com/artificial-intelligence/openai-financial-trouble": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 356
 },
 "fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg": {
 "first": "2026-11-25",
@@ -6159,6 +6204,11 @@
 "last": "2026-10-26",
 "max_points": 120
 },
+"gotpqc.com/": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 289
+},
 "governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription": {
 "first": "2026-11-25",
 "last": "2026-11-25",
@@ -6224,6 +6274,11 @@
 "last": "2026-11-07",
 "max_points": 352
 },
+"hnjobs.mathieularose.com/": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 277
+},
 "home.cern/cern-and-mistral-join-forces-to-accelerate-ai-for-science": {
 "first": "2026-10-20",
 "last": "2026-10-20",
@@ -6233,6 +6288,11 @@
 "first": "2026-12-03",
 "last": "2026-12-03",
 "max_points": 871
+},
+"huggingface.co/Qwen/Qwen4-35B-A3B": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 964
 },
 "huggingface.co/blog/nvidia/nemotron-transcribe-granary": {
 "first": "2026-10-29",
@@ -6714,6 +6774,11 @@
 "last": "2026-10-19",
 "max_points": 591
 },
+"melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 620
+},
 "michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter": {
 "first": "2026-11-12",
 "last": "2026-11-12",
@@ -6988,6 +7053,11 @@
 "first": "2026-12-04",
 "last": "2026-12-04",
 "max_points": 287
+},
+"noemamag.com/intellectual-debt-after-generative-ai": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 441
 },
 "noemamag.com/the-mythology-of-conscious-ai": {
 "first": "2026-11-23",
@@ -7464,6 +7534,11 @@
 "last": "2026-11-02",
 "max_points": 180
 },
+"reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 548
+},
 "reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to": {
 "first": "2026-11-26",
 "last": "2026-11-26",
@@ -7889,6 +7964,11 @@
 "last": "2026-10-20",
 "max_points": 338
 },
+"spectrum.ieee.org/anthropic-ipo-security": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 249
+},
 "spectrum.ieee.org/wikipedia-wikiproject-ai-writing-cleanup": {
 "first": "2026-10-28",
 "last": "2026-10-28",
@@ -8001,8 +8081,8 @@
 },
 "tailscale.com/blog/pqc-key-exchange": {
 "first": "2026-12-04",
-"last": "2026-12-04",
-"max_points": 237
+"last": "2026-12-05",
+"max_points": 500
 },
 "tailscale.com/ssh-investigation-update": {
 "first": "2026-10-28",
@@ -8068,6 +8148,11 @@
 "first": "2026-11-30",
 "last": "2026-11-30",
 "max_points": 189
+},
+"teodordermendzhiev.com/writing/why-arent-we-working-less": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 334
 },
 "termsheetplease.com/": {
 "first": "2026-11-12",
@@ -8248,6 +8333,11 @@
 "first": "2026-11-15",
 "last": "2026-11-15",
 "max_points": 99
+},
+"tornikeo.com/avoiding-embarrassment": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 427
 },
 "torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege": {
 "first": "2026-11-30",
@@ -8538,6 +8628,11 @@
 "first": "2026-10-20",
 "last": "2026-10-20",
 "max_points": 643
+},
+"wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 357
 },
 "words.filippo.io/nsa-advisory": {
 "first": "2026-12-03",
