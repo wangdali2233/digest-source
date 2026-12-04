@@ -404,6 +404,11 @@
 "last": "2026-10-27",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c60qk573yzz8o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-24",
 "last": "2026-10-24",
@@ -877,6 +882,11 @@
 "bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-27",
 "last": "2026-11-27",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-05",
+"last": "2026-12-05",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cqgm37dv20e8o?at_medium=RSS&at_campaign=rss": {
@@ -4544,9 +4554,29 @@
 "last": "2026-12-04",
 "max_points": 0
 },
+"cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 0
+},
+"cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 0
+},
+"cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 0
+},
 "cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html": {
 "first": "2026-12-04",
 "last": "2026-12-04",
+"max_points": 0
+},
+"cnbc.com/2026/12/04/jobs-report-november-2026-.html": {
+"first": "2026-12-05",
+"last": "2026-12-05",
 "max_points": 0
 },
 "cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html": {
@@ -4562,6 +4592,16 @@
 "cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html": {
 "first": "2026-12-04",
 "last": "2026-12-04",
+"max_points": 0
+},
+"cnbc.com/2026/12/04/treasury-yields-bonds-fed.html": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 0
+},
+"cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html": {
+"first": "2026-12-05",
+"last": "2026-12-05",
 "max_points": 0
 },
 "cnbc.com/investingclub/2026/10/19/crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly.html": {
@@ -4697,6 +4737,11 @@
 "cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html": {
 "first": "2026-12-04",
 "last": "2026-12-04",
+"max_points": 0
+},
+"cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html": {
+"first": "2026-12-05",
+"last": "2026-12-05",
 "max_points": 0
 },
 "cnbc.com/make-it/2026/10/24/quit-marketing-job-walk-dogs.html": {
@@ -5172,6 +5217,11 @@
 "ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html": {
 "first": "2026-12-03",
 "last": "2026-12-03",
+"max_points": 0
+},
+"ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf": {
+"first": "2026-12-05",
+"last": "2026-12-05",
 "max_points": 0
 },
 "ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html": {
@@ -7712,6 +7762,16 @@
 "sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers": {
 "first": "2026-12-03",
 "last": "2026-12-03",
+"max_points": 0
+},
+"sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud": {
+"first": "2026-12-05",
+"last": "2026-12-05",
+"max_points": 0
+},
+"sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications": {
+"first": "2026-12-05",
+"last": "2026-12-05",
 "max_points": 0
 },
 "semafor.com/article/11/04/2026/us-voters-roundly-reject-data-centers-in-ballot-measures": {
