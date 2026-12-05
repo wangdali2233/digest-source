@@ -119,6 +119,11 @@
 "last": "2026-12-05",
 "max_points": 677
 },
+"andonlabs.com/evals/mmm-bench": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 264
+},
 "ankitg.me/blog/vibecoding-inference-chip": {
 "first": "2026-11-22",
 "last": "2026-11-22",
@@ -128,6 +133,11 @@
 "first": "2026-11-10",
 "last": "2026-11-10",
 "max_points": 967
+},
+"anthropic.com/news/joint-statement-cryptography": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 765
 },
 "anthropic.com/research/claude-black-hole-physics": {
 "first": "2026-11-20",
@@ -1364,6 +1374,11 @@
 "last": "2026-10-28",
 "max_points": 527
 },
+"blog.euhe.eu/posts/second-hand-router-backdoor": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 210
+},
 "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available": {
 "first": "2026-11-11",
 "last": "2026-11-11",
@@ -1484,6 +1499,11 @@
 "last": "2026-11-01",
 "max_points": 233
 },
+"blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 241
+},
 "blog.tymscar.com/posts/studiodisplayethernet": {
 "first": "2026-11-22",
 "last": "2026-11-22",
@@ -1584,6 +1604,11 @@
 "last": "2026-12-05",
 "max_points": 546
 },
+"bspicesim.com/": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 241
+},
 "bugmenot.com/": {
 "first": "2026-11-17",
 "last": "2026-11-17",
@@ -1624,6 +1649,11 @@
 "last": "2026-11-18",
 "max_points": 637
 },
+"calmatters.digitaldemocracy.org/bills/b-29278": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 628
+},
 "canarytokens.org/": {
 "first": "2026-10-23",
 "last": "2026-10-23",
@@ -1633,6 +1663,11 @@
 "first": "2026-11-23",
 "last": "2026-11-23",
 "max_points": 1162
+},
+"catpassword.com/": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 224
 },
 "cbc.ca/news/investigates/gambling-ads-restrictions-canada-9.7388888": {
 "first": "2026-10-23",
@@ -5064,6 +5099,11 @@
 "last": "2026-11-29",
 "max_points": 967
 },
+"consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 782
+},
 "contralabs.com/frontierdesign": {
 "first": "2026-11-20",
 "last": "2026-11-20",
@@ -5433,6 +5473,11 @@
 "first": "2026-10-30",
 "last": "2026-10-30",
 "max_points": 0
+},
+"echo.ls/dots-cwc": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 791
 },
 "ecohustler.com/article/one-corporation-to-pollute-them-all": {
 "first": "2026-11-21",
@@ -5949,6 +5994,11 @@
 "last": "2026-11-09",
 "max_points": 127
 },
+"github.com/eslint/eslint/discussions/21626": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 210
+},
 "github.com/expo/exact": {
 "first": "2026-11-11",
 "last": "2026-11-11",
@@ -6129,6 +6179,11 @@
 "last": "2026-10-19",
 "max_points": 172
 },
+"github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 252
+},
 "github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf": {
 "first": "2026-10-27",
 "last": "2026-10-28",
@@ -6148,6 +6203,11 @@
 "first": "2026-11-20",
 "last": "2026-11-20",
 "max_points": 334
+},
+"github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 504
 },
 "github.com/openssl/openssl/pull/33652": {
 "first": "2026-11-21",
@@ -6704,6 +6764,11 @@
 "last": "2026-11-07",
 "max_points": 180
 },
+"lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 206
+},
 "lesswrong.com/posts/WHEQps5PK8LrrcTAb/how-does-fable-5-1-hide-messages-in-images": {
 "first": "2026-10-24",
 "last": "2026-10-24",
@@ -6929,6 +6994,11 @@
 "last": "2026-11-18",
 "max_points": 308
 },
+"microsoft.github.io/FreeHand": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 371
+},
 "mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop": {
 "first": "2026-11-05",
 "last": "2026-11-05",
@@ -6963,6 +7033,11 @@
 "first": "2026-10-21",
 "last": "2026-10-21",
 "max_points": 525
+},
+"mistral.ai/products/vibe": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 279
 },
 "modaic.dev/blog/latency-doesnt-lie": {
 "first": "2026-11-27",
@@ -7129,6 +7204,11 @@
 "last": "2026-11-20",
 "max_points": 418
 },
+"newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 241
+},
 "newsletter.signoz.io/p/ai-isnt-replacing-sres-its-deskilling": {
 "first": "2026-10-31",
 "last": "2026-10-31",
@@ -7263,6 +7343,11 @@
 "first": "2026-11-28",
 "last": "2026-11-28",
 "max_points": 187
+},
+"oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 271
 },
 "oioannou.com/blog/ai-promised-less-work": {
 "first": "2026-10-28",
@@ -7804,6 +7889,11 @@
 "last": "2026-11-06",
 "max_points": 477
 },
+"schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 500
+},
 "science.org/content/article/bones-may-release-proteins-slow-aging-and-extend-life-span": {
 "first": "2026-11-03",
 "last": "2026-11-03",
@@ -7978,6 +8068,11 @@
 "first": "2026-11-09",
 "last": "2026-11-09",
 "max_points": 164
+},
+"sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 343
 },
 "shkspr.mobi/blog/2026/11/just-a-little-ai-resistance-as-a-treat": {
 "first": "2026-11-04",
@@ -8458,6 +8553,11 @@
 "first": "2026-12-05",
 "last": "2026-12-05",
 "max_points": 427
+},
+"tornikeo.com/your-attention-costs-100k": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"max_points": 956
 },
 "torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege": {
 "first": "2026-11-30",
