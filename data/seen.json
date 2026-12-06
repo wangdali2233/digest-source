@@ -1409,6 +1409,11 @@
 "last": "2026-12-06",
 "max_points": 210
 },
+"blog.everstrike.io/mt-gox-repayment-timeline": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 221
+},
 "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available": {
 "first": "2026-11-11",
 "last": "2026-11-11",
@@ -1493,6 +1498,11 @@
 "first": "2026-10-30",
 "last": "2026-10-30",
 "max_points": 235
+},
+"blog.ovalerio.net/archives/3359": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 441
 },
 "blog.raed.dev/posts/proton-loser-thinking": {
 "first": "2026-11-02",
@@ -5324,6 +5334,11 @@
 "last": "2026-10-22",
 "max_points": 245
 },
+"dogatekin.com/blog/zurich-cryptogram": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 362
+},
 "drawsolve.com/blog/building-with-ai": {
 "first": "2026-12-05",
 "last": "2026-12-05",
@@ -5343,6 +5358,11 @@
 "first": "2026-10-25",
 "last": "2026-10-25",
 "max_points": 153
+},
+"dreamstation.systems/personal/dkimdebian.html": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 239
 },
 "drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": {
 "first": "2026-11-29",
@@ -5664,6 +5684,11 @@
 "last": "2026-11-06",
 "max_points": 280
 },
+"esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 327
+},
 "ethanlowman.com/posts/jj-primer": {
 "first": "2026-11-21",
 "last": "2026-11-21",
@@ -5838,6 +5863,11 @@
 "first": "2026-10-28",
 "last": "2026-10-28",
 "max_points": 787
+},
+"gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 594
 },
 "gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce": {
 "first": "2026-10-30",
@@ -6279,6 +6309,11 @@
 "last": "2026-12-06",
 "max_points": 504
 },
+"github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 403
+},
 "github.com/openssl/openssl/pull/33652": {
 "first": "2026-11-21",
 "last": "2026-11-21",
@@ -6504,6 +6539,11 @@
 "last": "2026-11-02",
 "max_points": 964
 },
+"hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 543
+},
 "heistberlin.com/news/afd-leak-what-421-179-hacked-emails-show-about-the-german-far-right": {
 "first": "2026-10-21",
 "last": "2026-10-21",
@@ -6569,6 +6609,11 @@
 "last": "2026-11-08",
 "max_points": 396
 },
+"hy.tencent.ai/research/hymath?langVersion=en": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 715
+},
 "hypercritical.co/2026/11/23/jetty-pro": {
 "first": "2026-11-25",
 "last": "2026-11-25",
@@ -6613,6 +6658,11 @@
 "first": "2026-11-19",
 "last": "2026-11-19",
 "max_points": 573
+},
+"int08h.com/post/how-cooked-are-your-keys": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 402
 },
 "intruder.io/research/taking-over-us-treasury-subdomains-for-3-each": {
 "first": "2026-11-26",
@@ -6668,6 +6718,11 @@
 "first": "2026-11-20",
 "last": "2026-11-20",
 "max_points": 115
+},
+"johndcook.com/blog/2026/12/05/dlp-attack": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 264
 },
 "jordankrueger.com/blog/better-open-source-not-more-apps": {
 "first": "2026-11-18",
@@ -7064,6 +7119,11 @@
 "last": "2026-11-18",
 "max_points": 308
 },
+"microsoft.ai/news/mai-transcribe-2-5": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 400
+},
 "microsoft.github.io/FreeHand": {
 "first": "2026-12-06",
 "last": "2026-12-06",
@@ -7203,6 +7263,11 @@
 "first": "2026-11-28",
 "last": "2026-11-29",
 "max_points": 657
+},
+"newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 306
 },
 "news.cornell.edu/stories/2026/10/sheep-grazing-solar-fields-offers-farmers-economic-ecological-gains": {
 "first": "2026-11-18",
@@ -7424,6 +7489,11 @@
 "last": "2026-10-28",
 "max_points": 620
 },
+"oleksgorpynich.com/blog/claude-drone": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 318
+},
 "open3dlab.com/news/roblox-downloaded-145-gb-of-models-from-our-sites": {
 "first": "2026-10-28",
 "last": "2026-10-28",
@@ -7498,6 +7568,11 @@
 "first": "2026-11-04",
 "last": "2026-11-04",
 "max_points": 264
+},
+"openbridge.no/": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 502
 },
 "opencode.ai/product/browse": {
 "first": "2026-11-17",
@@ -7703,6 +7778,11 @@
 "first": "2026-11-21",
 "last": "2026-11-21",
 "max_points": 372
+},
+"potluria.com/blog/local-models-are-good-enough-now": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 476
 },
 "prismml.com/news/bonsai-2-5-27b": {
 "first": "2026-11-25",
@@ -8599,6 +8679,11 @@
 "last": "2026-11-11",
 "max_points": 201
 },
+"tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 295
+},
 "today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers": {
 "first": "2026-12-03",
 "last": "2026-12-03",
@@ -8618,6 +8703,11 @@
 "first": "2026-11-15",
 "last": "2026-11-15",
 "max_points": 99
+},
+"toolbox.rss.here.now/": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 344
 },
 "tornikeo.com/avoiding-embarrassment": {
 "first": "2026-12-05",
@@ -8719,6 +8809,11 @@
 "last": "2026-10-25",
 "max_points": 485
 },
+"twitter.com/ns123abc/status/2128911006709457268": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 330
+},
 "twitter.com/opencode/status/2111516673953935833": {
 "first": "2026-10-19",
 "last": "2026-10-19",
@@ -8813,6 +8908,11 @@
 "first": "2026-11-01",
 "last": "2026-11-01",
 "max_points": 308
+},
+"viva.pressbooks.pub/openmusictheory": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 246
 },
 "vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts": {
 "first": "2026-11-26",
