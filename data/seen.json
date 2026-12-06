@@ -1144,6 +1144,11 @@
 "last": "2026-11-03",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cwn8d7g29vd9o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-27",
 "last": "2026-10-27",
@@ -4829,6 +4834,26 @@
 "last": "2026-12-06",
 "max_points": 0
 },
+"cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 0
+},
+"cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 0
+},
+"cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 0
+},
+"cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html": {
+"first": "2026-12-07",
+"last": "2026-12-07",
+"max_points": 0
+},
 "cnbc.com/investingclub/2026/10/19/crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly.html": {
 "first": "2026-10-20",
 "last": "2026-10-20",
@@ -4972,6 +4997,11 @@
 "cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html": {
 "first": "2026-12-06",
 "last": "2026-12-06",
+"max_points": 0
+},
+"cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html": {
+"first": "2026-12-07",
+"last": "2026-12-07",
 "max_points": 0
 },
 "cnbc.com/make-it/2026/10/24/quit-marketing-job-walk-dogs.html": {
