@@ -854,6 +854,11 @@
 "last": "2026-11-11",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cmly0lg3w5x2o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-22",
 "last": "2026-10-22",
@@ -872,6 +877,11 @@
 "bbc.co.uk/news/articles/cmvg2ex7j30lo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-20",
 "last": "2026-11-20",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-08",
+"last": "2026-12-08",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss": {
@@ -4889,6 +4899,11 @@
 "last": "2026-12-07",
 "max_points": 0
 },
+"cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 0
+},
 "cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html": {
 "first": "2026-12-07",
 "last": "2026-12-07",
@@ -4897,6 +4912,26 @@
 "cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html": {
 "first": "2026-12-07",
 "last": "2026-12-07",
+"max_points": 0
+},
+"cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 0
+},
+"cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 0
+},
+"cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 0
+},
+"cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html": {
+"first": "2026-12-08",
+"last": "2026-12-08",
 "max_points": 0
 },
 "cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html": {
@@ -4909,9 +4944,24 @@
 "last": "2026-12-07",
 "max_points": 0
 },
+"cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 0
+},
+"cnbc.com/2026/12/07/space-weapons-china-test-orbit.html": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 0
+},
 "cnbc.com/2026/12/07/spacex-shares-trump-accounts.html": {
 "first": "2026-12-07",
 "last": "2026-12-07",
+"max_points": 0
+},
+"cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html": {
+"first": "2026-12-08",
+"last": "2026-12-08",
 "max_points": 0
 },
 "cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html": {
@@ -8262,6 +8312,16 @@
 "sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications": {
 "first": "2026-12-05",
 "last": "2026-12-05",
+"max_points": 0
+},
+"sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 0
+},
+"sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme": {
+"first": "2026-12-08",
+"last": "2026-12-08",
 "max_points": 0
 },
 "semafor.com/article/11/04/2026/us-voters-roundly-reject-data-centers-in-ballot-measures": {
