@@ -1779,6 +1779,11 @@
 "last": "2026-11-25",
 "max_points": 137
 },
+"chetaslua.github.io/pelican-ride": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 686
+},
 "chillphysicsenjoyer.substack.com/p/chemistry-is-actually-geometry": {
 "first": "2026-11-18",
 "last": "2026-11-18",
@@ -5669,6 +5674,11 @@
 "last": "2026-10-30",
 "max_points": 0
 },
+"ecdlp.live/": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 292
+},
 "echo.ls/dots-cwc": {
 "first": "2026-12-06",
 "last": "2026-12-06",
@@ -5854,6 +5864,11 @@
 "last": "2026-11-21",
 "max_points": 286
 },
+"fig.blue/posts/they-are-vibecoding-in-the-field": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 374
+},
 "filfre.net/2026/11/deus-ex": {
 "first": "2026-11-07",
 "last": "2026-11-07",
@@ -5903,6 +5918,11 @@
 "first": "2026-11-03",
 "last": "2026-11-03",
 "max_points": 379
+},
+"ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 292
 },
 "ft.com/content/59383c7f-8d82-493f-bf01-d2e862a1018f": {
 "first": "2026-10-31",
@@ -6018,6 +6038,11 @@
 "first": "2026-11-23",
 "last": "2026-11-23",
 "max_points": 175
+},
+"github.com/FreeCAD/FreeCAD/releases/tag/26.3": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 316
 },
 "github.com/FrigadeHQ/yogurt": {
 "first": "2026-11-12",
@@ -6769,6 +6794,11 @@
 "last": "2026-12-07",
 "max_points": 402
 },
+"int08h.com/post/p-256-obituary": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 314
+},
 "intruder.io/research/taking-over-us-treasury-subdomains-for-3-each": {
 "first": "2026-11-26",
 "last": "2026-11-26",
@@ -6793,6 +6823,11 @@
 "first": "2026-11-17",
 "last": "2026-11-17",
 "max_points": 318
+},
+"jakobmaier.at/posts/off-grid-lora-in-the-alps": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 479
 },
 "jakub.jankiewicz.org/blog/ai-code-open-source": {
 "first": "2026-11-16",
@@ -7149,6 +7184,21 @@
 "last": "2026-10-21",
 "max_points": 417
 },
+"matduggan.com/so-all-software-is-free-as-in-money-now": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 455
+},
+"materia-ui.com/": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 684
+},
+"math.ias.edu/~bhatt/resolutions/index.html": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 484
+},
 "math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh": {
 "first": "2026-11-21",
 "last": "2026-11-21",
@@ -7371,8 +7421,8 @@
 },
 "newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi": {
 "first": "2026-12-07",
-"last": "2026-12-07",
-"max_points": 306
+"last": "2026-12-08",
+"max_points": 739
 },
 "news.cornell.edu/stories/2026/10/sheep-grazing-solar-fields-offers-farmers-economic-ecological-gains": {
 "first": "2026-11-18",
@@ -7438,6 +7488,16 @@
 "first": "2026-12-01",
 "last": "2026-12-01",
 "max_points": 677
+},
+"news.ycombinator.com/item?id=50795410": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 501
+},
+"news.ycombinator.com/item?id=50798828": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 522
 },
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
@@ -7703,6 +7763,11 @@
 "first": "2026-11-27",
 "last": "2026-11-27",
 "max_points": 407
+},
+"openwall.com/lists/oss-security/2026/12/07/3": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 279
 },
 "orcasairband.com/": {
 "first": "2026-11-14",
@@ -8068,6 +8133,11 @@
 "first": "2026-11-15",
 "last": "2026-11-15",
 "max_points": 340
+},
+"reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 471
 },
 "revscope.co/blog/search-seo-geo-2026": {
 "first": "2026-11-19",
@@ -8584,6 +8654,11 @@
 "last": "2026-10-31",
 "max_points": 236
 },
+"teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 506
+},
 "techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist": {
 "first": "2026-11-02",
 "last": "2026-11-02",
@@ -8904,6 +8979,11 @@
 "last": "2026-11-15",
 "max_points": 211
 },
+"twitter.com/game00dev/status/2129709935953076495": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 571
+},
 "twitter.com/jaredkushner/status/2113376217415958767": {
 "first": "2026-10-24",
 "last": "2026-10-24",
@@ -8933,6 +9013,11 @@
 "first": "2026-10-19",
 "last": "2026-10-19",
 "max_points": 965
+},
+"twitter.com/rohanpaul_ai/status/2128994665320079536": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 304
 },
 "twitter.com/shanemelaugh/status/2119192075505893695": {
 "first": "2026-11-10",
@@ -9034,6 +9119,11 @@
 "last": "2026-11-26",
 "max_points": 418
 },
+"vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 239
+},
 "vox.com/politics/508526/patrick-stewart-jean-luc-picard-star-trek-liberalism": {
 "first": "2026-11-02",
 "last": "2026-11-02",
@@ -9048,6 +9138,11 @@
 "first": "2026-11-08",
 "last": "2026-11-08",
 "max_points": 144
+},
+"wasmdroid.dev/": {
+"first": "2026-12-08",
+"last": "2026-12-08",
+"max_points": 294
 },
 "webkit.org/blog/18541/introducing-adaptive-dark-mode": {
 "first": "2026-11-04",
