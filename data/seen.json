@@ -1444,6 +1444,11 @@
 "last": "2026-12-03",
 "max_points": 339
 },
+"blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 316
+},
 "blog.enlyth.com/posts/oldest-windows-gui-app-win-11": {
 "first": "2026-10-28",
 "last": "2026-10-28",
@@ -1478,6 +1483,11 @@
 "first": "2026-11-19",
 "last": "2026-11-19",
 "max_points": 519
+},
+"blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 747
 },
 "blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma": {
 "first": "2026-12-03",
@@ -1518,6 +1528,11 @@
 "first": "2026-11-24",
 "last": "2026-11-24",
 "max_points": 312
+},
+"blog.klabbet.com/2026/12/07/local-llm-development-is-here": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 202
 },
 "blog.ktz.me/black-friday-hard-drive-prices-are-messed-up": {
 "first": "2026-11-28",
@@ -5344,6 +5359,11 @@
 "last": "2026-10-27",
 "max_points": 257
 },
+"cohere.com/blog/transcribe-2": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 434
+},
 "colo.to/cyberspace.html": {
 "first": "2026-10-20",
 "last": "2026-10-20",
@@ -5514,6 +5534,11 @@
 "last": "2026-11-18",
 "max_points": 650
 },
+"developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 190
+},
 "devnull.land/amd-specific-llama-cpp": {
 "first": "2026-11-27",
 "last": "2026-11-27",
@@ -5523,6 +5548,11 @@
 "first": "2026-10-28",
 "last": "2026-10-28",
 "max_points": 255
+},
+"discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 742
 },
 "discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028": {
 "first": "2026-11-12",
@@ -5933,6 +5963,11 @@
 "first": "2026-11-19",
 "last": "2026-11-19",
 "max_points": 81
+},
+"experimental-history.com/p/life-has-seven-secrets-but-i-can": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 161
 },
 "experimental-history.com/p/we-need-more-goat-sacrifices": {
 "first": "2026-11-12",
@@ -6859,6 +6894,11 @@
 "last": "2026-11-24",
 "max_points": 172
 },
+"ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 533
+},
 "ign.com/articles/nintendo-takes-down-switch-emulators-and-mod-chip-firmware-in-massive-github-dmca-sweep": {
 "first": "2026-11-13",
 "last": "2026-11-13",
@@ -7143,6 +7183,11 @@
 "first": "2026-10-24",
 "last": "2026-10-24",
 "max_points": 195
+},
+"lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 582
 },
 "lexifina.com/blog/git-for-the-us-code": {
 "first": "2026-10-29",
@@ -7459,6 +7504,11 @@
 "last": "2026-11-06",
 "max_points": 410
 },
+"mrbruh.com/zoom": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 314
+},
 "mtsoukalos.eu/2026/11/why-zig-over-c-for-systems-programming": {
 "first": "2026-11-14",
 "last": "2026-11-14",
@@ -7599,10 +7649,25 @@
 "last": "2026-12-08",
 "max_points": 501
 },
+"news.ycombinator.com/item?id=50797973": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 956
+},
 "news.ycombinator.com/item?id=50798828": {
 "first": "2026-12-08",
-"last": "2026-12-08",
-"max_points": 522
+"last": "2026-12-09",
+"max_points": 1249
+},
+"news.ycombinator.com/item?id=50805617": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 1389
+},
+"news.ycombinator.com/item?id=50808749": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 545
 },
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
@@ -7864,6 +7929,11 @@
 "last": "2026-11-23",
 "max_points": 277
 },
+"openrouter.ai/state-of-ai/2026": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 256
+},
 "openwall.com/lists/oss-security/2026/11/25/9": {
 "first": "2026-11-27",
 "last": "2026-11-27",
@@ -7871,8 +7941,13 @@
 },
 "openwall.com/lists/oss-security/2026/12/07/3": {
 "first": "2026-12-08",
-"last": "2026-12-08",
-"max_points": 279
+"last": "2026-12-09",
+"max_points": 750
+},
+"orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 358
 },
 "orcasairband.com/": {
 "first": "2026-11-14",
@@ -8779,6 +8854,11 @@
 "last": "2026-11-02",
 "max_points": 187
 },
+"techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 347
+},
 "techdirt.com/2026/10/20/accident-or-not-the-no-kings-takedown-is-why-you-shouldnt-rent-your-megaphone-from-zuck": {
 "first": "2026-10-22",
 "last": "2026-10-22",
@@ -8969,6 +9049,11 @@
 "last": "2026-11-07",
 "max_points": 283
 },
+"thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 565
+},
 "tilschuenemann.de/job-loss-cortisone-mania": {
 "first": "2026-10-24",
 "last": "2026-10-24",
@@ -9078,6 +9163,11 @@
 "first": "2026-11-29",
 "last": "2026-11-29",
 "max_points": 537
+},
+"twitter.com/__alpoge__/status/2130080183470411888": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 726
 },
 "twitter.com/boneGPT/status/2114035719853265264": {
 "first": "2026-10-26",
