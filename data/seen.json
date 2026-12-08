@@ -769,6 +769,11 @@
 "last": "2026-11-29",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-23",
 "last": "2026-11-23",
@@ -1616,7 +1621,7 @@
 },
 "bls.gov/bls": {
 "first": "2026-10-20",
-"last": "2026-12-02",
+"last": "2026-12-09",
 "max_points": 0
 },
 "boredhackerblog.info/2026/10/plex-vulnerabilities-being-exploited-in.html": {
@@ -4994,9 +4999,19 @@
 "last": "2026-12-08",
 "max_points": 0
 },
+"cnbc.com/2026/12/08/401k-alts-rule-labor-department.html": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 0
+},
 "cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html": {
 "first": "2026-12-08",
 "last": "2026-12-08",
+"max_points": 0
+},
+"cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html": {
+"first": "2026-12-09",
+"last": "2026-12-09",
 "max_points": 0
 },
 "cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html": {
@@ -5004,9 +5019,19 @@
 "last": "2026-12-08",
 "max_points": 0
 },
+"cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 0
+},
 "cnbc.com/2026/12/08/china-trade-november-export-import.html": {
 "first": "2026-12-08",
 "last": "2026-12-08",
+"max_points": 0
+},
+"cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html": {
+"first": "2026-12-09",
+"last": "2026-12-09",
 "max_points": 0
 },
 "cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html": {
@@ -5014,9 +5039,29 @@
 "last": "2026-12-08",
 "max_points": 0
 },
+"cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 0
+},
+"cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 0
+},
+"cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 0
+},
 "cnbc.com/2026/12/08/state-department-cybersecurity-hack.html": {
 "first": "2026-12-08",
 "last": "2026-12-08",
+"max_points": 0
+},
+"cnbc.com/2026/12/08/steven-cheung-trump-white-house.html": {
+"first": "2026-12-09",
+"last": "2026-12-09",
 "max_points": 0
 },
 "cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html": {
@@ -8452,6 +8497,16 @@
 "sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme": {
 "first": "2026-12-08",
 "last": "2026-12-08",
+"max_points": 0
+},
+"sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american": {
+"first": "2026-12-09",
+"last": "2026-12-09",
+"max_points": 0
+},
+"sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets": {
+"first": "2026-12-09",
+"last": "2026-12-09",
 "max_points": 0
 },
 "semafor.com/article/11/04/2026/us-voters-roundly-reject-data-centers-in-ballot-measures": {
