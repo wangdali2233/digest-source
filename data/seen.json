@@ -1101,7 +1101,7 @@
 },
 "bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-30",
-"last": "2026-10-30",
+"last": "2026-12-10",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cr5yn9zwnp3qo?at_medium=RSS&at_campaign=rss": {
@@ -1234,10 +1234,20 @@
 "last": "2026-10-21",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
 "bbc.co.uk/news/live/c6zjry11v8w1t": {
 "first": "2026-11-13",
 "last": "2026-11-13",
 "max_points": 168
+},
+"bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
 },
 "bbc.co.uk/news/videos/c6jd7yj4ve9xo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-27",
@@ -5114,6 +5124,31 @@
 "last": "2026-12-09",
 "max_points": 0
 },
+"cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
+"cnbc.com/2026/12/09/crypto-market-today.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
+"cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
+"cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
+"cnbc.com/2026/12/09/house-senate-government-shutdown.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
 "cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html": {
 "first": "2026-12-09",
 "last": "2026-12-09",
@@ -5297,6 +5332,11 @@
 "cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html": {
 "first": "2026-12-09",
 "last": "2026-12-09",
+"max_points": 0
+},
+"cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
 "max_points": 0
 },
 "cnbc.com/make-it/2026/10/24/quit-marketing-job-walk-dogs.html": {
@@ -5824,6 +5864,11 @@
 "last": "2026-12-04",
 "max_points": 0
 },
+"ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
 "ecb.europa.eu//press/pr/date/2026/html/ecb.pr261023~a3d201c97c.en.html": {
 "first": "2026-10-23",
 "last": "2026-10-23",
@@ -6052,6 +6097,16 @@
 "federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm": {
 "first": "2026-11-25",
 "last": "2026-11-25",
+"max_points": 0
+},
+"federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
+"federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm": {
+"first": "2026-12-10",
+"last": "2026-12-10",
 "max_points": 0
 },
 "felixrieseberg.com/hunger-beats-tenure-advice-for-junior-engineers": {
