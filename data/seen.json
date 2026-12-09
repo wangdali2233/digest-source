@@ -89,6 +89,11 @@
 "last": "2026-12-01",
 "max_points": 322
 },
+"aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 246
+},
 "alfie.wtf/programming/why-i-am-a-programmer.html": {
 "first": "2026-10-26",
 "last": "2026-10-27",
@@ -1354,6 +1359,11 @@
 "last": "2026-10-30",
 "max_points": 164
 },
+"bbc.com/news/articles/cmg46px4gee7o": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 199
+},
 "bbc.com/news/articles/cvze7de86pk3o": {
 "first": "2026-11-22",
 "last": "2026-11-22",
@@ -1838,6 +1848,11 @@
 "first": "2026-11-24",
 "last": "2026-11-24",
 "max_points": 256
+},
+"claude.com/changelog/cyber-safeguards-cryptanalysis": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 227
 },
 "claude.com/product/claude-duet": {
 "first": "2026-10-22",
@@ -5634,6 +5649,11 @@
 "last": "2026-11-18",
 "max_points": 650
 },
+"developers.cloudflare.com/changelog/post/2026-12-08-general-availability": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 262
+},
 "developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update": {
 "first": "2026-12-09",
 "last": "2026-12-09",
@@ -5648,6 +5668,11 @@
 "first": "2026-10-28",
 "last": "2026-10-28",
 "max_points": 255
+},
+"discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 350
 },
 "discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844": {
 "first": "2026-12-09",
@@ -6534,6 +6559,11 @@
 "last": "2026-11-26",
 "max_points": 421
 },
+"github.com/google/anneal": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 739
+},
 "github.com/gulivan/worker755": {
 "first": "2026-11-23",
 "last": "2026-11-23",
@@ -7214,6 +7244,11 @@
 "last": "2026-10-24",
 "max_points": 713
 },
+"kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 473
+},
 "korindiehacker.bloffy.blog/en/removing-nextjs-got-my-blog-to-100-on-every-lighthouse-category": {
 "first": "2026-10-27",
 "last": "2026-10-27",
@@ -7624,6 +7659,11 @@
 "last": "2026-12-09",
 "max_points": 314
 },
+"msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 222
+},
 "mtsoukalos.eu/2026/11/why-zig-over-c-for-systems-programming": {
 "first": "2026-11-14",
 "last": "2026-11-14",
@@ -7784,6 +7824,16 @@
 "last": "2026-12-09",
 "max_points": 545
 },
+"news.ycombinator.com/item?id=50820868": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 226
+},
+"news.ycombinator.com/item?id=50822944": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 702
+},
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
 "last": "2026-11-20",
@@ -7818,6 +7868,11 @@
 "first": "2026-11-19",
 "last": "2026-11-19",
 "max_points": 94
+},
+"nianticspatial.com/blog/vega": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 489
 },
 "nicholas.carlini.com/writing/2026/algorithmic-improvements-chess.html": {
 "first": "2026-11-04",
@@ -8046,8 +8101,8 @@
 },
 "openrouter.ai/state-of-ai/2026": {
 "first": "2026-12-09",
-"last": "2026-12-09",
-"max_points": 256
+"last": "2026-12-10",
+"max_points": 608
 },
 "openwall.com/lists/oss-security/2026/11/25/9": {
 "first": "2026-11-27",
@@ -8529,6 +8584,11 @@
 "last": "2026-11-01",
 "max_points": 816
 },
+"science.org/content/blog-post/after-lead-detonation-iowa": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 368
+},
 "science.org/content/blog-post/detonating-huge-pile-lead-azide-really": {
 "first": "2026-11-22",
 "last": "2026-11-22",
@@ -8783,6 +8843,11 @@
 "first": "2026-10-30",
 "last": "2026-10-30",
 "max_points": 314
+},
+"soghoian.net/blog/internet-needs-new-locks": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 588
 },
 "solidjs.com/blog/solid-2-0-the-long-hold": {
 "first": "2026-11-18",
@@ -9114,6 +9179,11 @@
 "last": "2026-11-05",
 "max_points": 586
 },
+"theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 287
+},
 "thesoapbox.email/archive/3": {
 "first": "2026-11-28",
 "last": "2026-11-28",
@@ -9254,6 +9324,11 @@
 "last": "2026-12-01",
 "max_points": 634
 },
+"twitter.com/ID_AA_Carmack/status/2130364067005251907": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 484
+},
 "twitter.com/LibreOffice/status/2121205272479998268": {
 "first": "2026-11-14",
 "last": "2026-11-14",
@@ -9303,6 +9378,11 @@
 "first": "2026-12-08",
 "last": "2026-12-08",
 "max_points": 571
+},
+"twitter.com/i/trending/2130681329087906197": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 442
 },
 "twitter.com/jaredkushner/status/2113376217415958767": {
 "first": "2026-10-24",
@@ -9464,6 +9544,11 @@
 "last": "2026-12-08",
 "max_points": 294
 },
+"web.eecs.umich.edu/~paulgrub/essay.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 491
+},
 "webkit.org/blog/18541/introducing-adaptive-dark-mode": {
 "first": "2026-11-04",
 "last": "2026-11-04",
@@ -9478,6 +9563,11 @@
 "first": "2026-12-01",
 "last": "2026-12-01",
 "max_points": 459
+},
+"weightspacelabs.ai/theta": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 453
 },
 "weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year": {
 "first": "2026-12-02",
@@ -9498,6 +9588,11 @@
 "first": "2026-11-08",
 "last": "2026-11-08",
 "max_points": 224
+},
+"windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 487
 },
 "winedroid.soham.sh/demo": {
 "first": "2026-11-22",
