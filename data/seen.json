@@ -1249,6 +1249,11 @@
 "last": "2026-11-13",
 "max_points": 168
 },
+"bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
 "bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-10",
 "last": "2026-12-10",
@@ -5134,12 +5139,42 @@
 "last": "2026-12-08",
 "max_points": 0
 },
+"cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
+"cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
 "cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html": {
 "first": "2026-12-09",
 "last": "2026-12-09",
 "max_points": 0
 },
 "cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
+"cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
+"cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
+"cnbc.com/2026/12/09/cpi-inflation-november-2026.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
+"cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html": {
 "first": "2026-12-10",
 "last": "2026-12-10",
 "max_points": 0
@@ -5174,6 +5209,16 @@
 "last": "2026-12-09",
 "max_points": 0
 },
+"cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
+"cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
 "cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html": {
 "first": "2026-12-09",
 "last": "2026-12-09",
@@ -5187,6 +5232,16 @@
 "cnbc.com/2026/12/09/us-china-tech-industrial-policy.html": {
 "first": "2026-12-09",
 "last": "2026-12-09",
+"max_points": 0
+},
+"cnbc.com/2026/12/10/china-us-ai-race-costs.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
+"max_points": 0
+},
+"cnbc.com/2026/12/10/tsmcs-trade-surge-november.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
 "max_points": 0
 },
 "cnbc.com/investingclub/2026/10/19/crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly.html": {
@@ -5797,6 +5852,11 @@
 "ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html": {
 "first": "2026-12-08",
 "last": "2026-12-08",
+"max_points": 0
+},
+"ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html": {
+"first": "2026-12-10",
+"last": "2026-12-10",
 "max_points": 0
 },
 "ecb.europa.eu//press/key/date/2026/html/ecb.sp.261102~70003226e9.en.html": {
