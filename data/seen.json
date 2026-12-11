@@ -1406,8 +1406,8 @@
 },
 "bbc.com/news/articles/cvj6lg1nk2p2o": {
 "first": "2026-12-11",
-"last": "2026-12-11",
-"max_points": 206
+"last": "2026-12-12",
+"max_points": 445
 },
 "bbc.com/news/articles/cvze7de86pk3o": {
 "first": "2026-11-22",
@@ -1519,10 +1519,15 @@
 "last": "2026-10-21",
 "max_points": 344
 },
+"blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 719
+},
 "blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance": {
 "first": "2026-12-11",
-"last": "2026-12-11",
-"max_points": 295
+"last": "2026-12-12",
+"max_points": 767
 },
 "blog.dera.page/posts/gta-6-weaponization-of-copyright": {
 "first": "2026-12-03",
@@ -1653,6 +1658,11 @@
 "first": "2026-12-07",
 "last": "2026-12-07",
 "max_points": 441
+},
+"blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 418
 },
 "blog.raed.dev/posts/proton-loser-thinking": {
 "first": "2026-11-02",
@@ -5804,6 +5814,11 @@
 "last": "2026-12-02",
 "max_points": 584
 },
+"cryptography-letter.ai/": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 306
+},
 "crystl.dev/guides/tmux-for-ai-agents": {
 "first": "2026-10-20",
 "last": "2026-10-20",
@@ -6008,6 +6023,11 @@
 "first": "2026-11-10",
 "last": "2026-11-10",
 "max_points": 314
+},
+"eaton-works.com/2026/12/10/god-mode-at-the-border": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 455
 },
 "ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html": {
 "first": "2026-11-27",
@@ -6403,6 +6423,11 @@
 "first": "2026-10-29",
 "last": "2026-10-29",
 "max_points": 115
+},
+"ff.bio/ui/evangelion": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 1036
 },
 "ffmpeg.org/download.html": {
 "first": "2026-11-21",
@@ -7344,6 +7369,11 @@
 "last": "2026-10-26",
 "max_points": 361
 },
+"impidev.substack.com/p/anthropic-ceo-dario-amodei-wants": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 1736
+},
 "inceptionlabs.ai/blog/introducing-mercury-3": {
 "first": "2026-10-20",
 "last": "2026-10-20",
@@ -7428,6 +7458,11 @@
 "first": "2026-11-23",
 "last": "2026-11-23",
 "max_points": 165
+},
+"jetgirl.art/bring-back-netbooks-please": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 584
 },
 "jimmyhmiller.com/magic-of-partial-evaluation": {
 "first": "2026-11-20",
@@ -7783,6 +7818,11 @@
 "first": "2026-12-08",
 "last": "2026-12-08",
 "max_points": 455
+},
+"matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 392
 },
 "materia-ui.com/": {
 "first": "2026-12-08",
@@ -8176,8 +8216,8 @@
 },
 "nickalexander.org/attention-really-is-all-you-need.html": {
 "first": "2026-12-11",
-"last": "2026-12-11",
-"max_points": 205
+"last": "2026-12-12",
+"max_points": 796
 },
 "nicolasbouliane.com/blog/death-by-ai": {
 "first": "2026-11-19",
@@ -8349,6 +8389,11 @@
 "last": "2026-11-18",
 "max_points": 1152
 },
+"openai.com/index/introducing-gpt-6-3-astra": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 913
+},
 "openai.com/index/introducing-images-2-6": {
 "first": "2026-11-06",
 "last": "2026-11-06",
@@ -8398,6 +8443,11 @@
 "first": "2026-12-04",
 "last": "2026-12-04",
 "max_points": 703
+},
+"openface.co/": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 833
 },
 "openmono.com/": {
 "first": "2026-12-03",
@@ -9209,6 +9259,11 @@
 "last": "2026-11-16",
 "max_points": 1650
 },
+"spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 377
+},
 "spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability": {
 "first": "2026-11-05",
 "last": "2026-11-05",
@@ -9263,6 +9318,11 @@
 "first": "2026-11-12",
 "last": "2026-11-12",
 "max_points": 504
+},
+"statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 365
 },
 "status.bunny.net/incidents/p6gf1by9kr7m": {
 "first": "2026-10-31",
@@ -9644,6 +9704,11 @@
 "last": "2026-11-17",
 "max_points": 347
 },
+"trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 1082
+},
 "tube.kockatoo.org/w/fFinNHfanLT7aBEb2B8y4c": {
 "first": "2026-11-15",
 "last": "2026-11-15",
@@ -9658,6 +9723,11 @@
 "first": "2026-12-01",
 "last": "2026-12-01",
 "max_points": 634
+},
+"twitter.com/GergelyOrosz/status/2131369752366821563": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 359
 },
 "twitter.com/ID_AA_Carmack/status/2130364067005251907": {
 "first": "2026-12-10",
@@ -9704,10 +9774,20 @@
 "last": "2026-11-30",
 "max_points": 550
 },
+"twitter.com/echinaceous/status/2130878499208724658": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 514
+},
 "twitter.com/flightradar24/status/2121347654714077605": {
 "first": "2026-11-15",
 "last": "2026-11-15",
 "max_points": 211
+},
+"twitter.com/franzbruckhoff/status/2130839147124519241": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 918
 },
 "twitter.com/game00dev/status/2129709935953076495": {
 "first": "2026-12-08",
@@ -9723,6 +9803,11 @@
 "first": "2026-10-24",
 "last": "2026-10-24",
 "max_points": 288
+},
+"twitter.com/jcenters/status/2131159012800626885": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 279
 },
 "twitter.com/jiahaoshao1/status/2116475922190922088": {
 "first": "2026-11-01",
