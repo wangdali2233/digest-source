@@ -424,6 +424,11 @@
 "last": "2026-12-04",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-07",
 "last": "2026-12-07",
@@ -5374,14 +5379,49 @@
 "last": "2026-12-11",
 "max_points": 0
 },
+"cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
+"cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
 "cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html": {
 "first": "2026-12-11",
 "last": "2026-12-11",
 "max_points": 0
 },
+"cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
+"cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
 "cnbc.com/2026/12/11/oil-price-today-wti-brent.html": {
 "first": "2026-12-11",
 "last": "2026-12-11",
+"max_points": 0
+},
+"cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
+"cnbc.com/2026/12/11/private-credit-refinancing-2027.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
+"cnbc.com/2026/12/11/the-tech-download-nscale-financing.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
 "max_points": 0
 },
 "cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html": {
@@ -5557,6 +5597,11 @@
 "cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html": {
 "first": "2026-12-11",
 "last": "2026-12-11",
+"max_points": 0
+},
+"cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
 "max_points": 0
 },
 "cnbc.com/make-it/2026/10/24/quit-marketing-job-walk-dogs.html": {
@@ -9032,6 +9077,21 @@
 "sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel": {
 "first": "2026-12-11",
 "last": "2026-12-11",
+"max_points": 0
+},
+"sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
+"sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
+"sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions": {
+"first": "2026-12-12",
+"last": "2026-12-12",
 "max_points": 0
 },
 "semafor.com/article/11/04/2026/us-voters-roundly-reject-data-centers-in-ballot-measures": {
