@@ -414,6 +414,11 @@
 "last": "2026-11-04",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c3qjnwye0ep5o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-24",
 "last": "2026-10-24",
@@ -1222,6 +1227,11 @@
 "bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-27",
 "last": "2026-11-27",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-12",
+"last": "2026-12-12",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cwj34gdmnly4o?at_medium=RSS&at_campaign=rss": {
@@ -5399,12 +5409,42 @@
 "last": "2026-12-12",
 "max_points": 0
 },
+"cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
+"cnbc.com/2026/12/11/government-shutdown-senate.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
+"cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
 "cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html": {
 "first": "2026-12-11",
 "last": "2026-12-11",
 "max_points": 0
 },
+"cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
+"cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
 "cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
+"cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html": {
 "first": "2026-12-12",
 "last": "2026-12-12",
 "max_points": 0
@@ -5424,7 +5464,17 @@
 "last": "2026-12-12",
 "max_points": 0
 },
+"cnbc.com/2026/12/11/principal-401k-outage-company-notices.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
 "cnbc.com/2026/12/11/private-credit-refinancing-2027.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
+"cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html": {
 "first": "2026-12-12",
 "last": "2026-12-12",
 "max_points": 0
@@ -5437,6 +5487,16 @@
 "cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html": {
 "first": "2026-12-11",
 "last": "2026-12-11",
+"max_points": 0
+},
+"cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
+"max_points": 0
+},
+"cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html": {
+"first": "2026-12-12",
+"last": "2026-12-12",
 "max_points": 0
 },
 "cnbc.com/investingclub/2026/10/19/crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly.html": {
