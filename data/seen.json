@@ -264,6 +264,11 @@
 "last": "2026-11-04",
 "max_points": 452
 },
+"artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 495
+},
 "artificialanalysis.ai/models/claude-fable-5-2": {
 "first": "2026-11-10",
 "last": "2026-11-10",
@@ -323,6 +328,11 @@
 "first": "2026-11-04",
 "last": "2026-11-04",
 "max_points": 283
+},
+"asteriskmag.com/issues/15/how-diplomats-see-the-world": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 612
 },
 "astral.sh/blog/ty-1.0": {
 "first": "2026-12-02",
@@ -5894,6 +5904,11 @@
 "last": "2026-11-28",
 "max_points": 672
 },
+"consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 462
+},
 "consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks": {
 "first": "2026-11-29",
 "last": "2026-11-29",
@@ -5993,6 +6008,11 @@
 "first": "2026-11-24",
 "last": "2026-11-24",
 "max_points": 312
+},
+"danshapiro.com/blog/2026/12/search-smuggling": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 691
 },
 "darioamodei.com/post/we-must-pace-the-frontier-part-2": {
 "first": "2026-12-01",
@@ -6654,6 +6674,11 @@
 "last": "2026-11-12",
 "max_points": 384
 },
+"gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 253
+},
 "gdmunion.co.uk/": {
 "first": "2026-11-20",
 "last": "2026-11-20",
@@ -6789,6 +6814,11 @@
 "last": "2026-10-27",
 "max_points": 228
 },
+"github.com/McFredward/TableTop-Beamer": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 233
+},
 "github.com/MiniMax-AI/MiniMax-M4": {
 "first": "2026-12-04",
 "last": "2026-12-04",
@@ -6898,6 +6928,11 @@
 "first": "2026-11-12",
 "last": "2026-11-12",
 "max_points": 735
+},
+"github.com/charmbracelet/crush/releases/tag/v1.0.0": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 260
 },
 "github.com/convex/convex-backend-skill/issues/64": {
 "first": "2026-11-28",
@@ -7029,6 +7064,11 @@
 "last": "2026-11-02",
 "max_points": 173
 },
+"github.com/jart/cosmopolitan/releases/tag/5.0.0": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 400
+},
 "github.com/johncassil/dontallow": {
 "first": "2026-10-30",
 "last": "2026-10-30",
@@ -7124,6 +7164,11 @@
 "last": "2026-10-28",
 "max_points": 778
 },
+"github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 434
+},
 "github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf": {
 "first": "2026-11-26",
 "last": "2026-11-26",
@@ -7188,6 +7233,11 @@
 "first": "2026-12-04",
 "last": "2026-12-04",
 "max_points": 346
+},
+"github.com/plainprince/pwb": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 199
 },
 "github.com/pocketbase/pocketbase/issues/7872": {
 "first": "2026-11-30",
@@ -7553,6 +7603,11 @@
 "first": "2026-11-16",
 "last": "2026-11-16",
 "max_points": 1100
+},
+"jank-lang.org/blog/2026-12-11-clojurenative": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 453
 },
 "janlukas.blog/posts/ai-self-hosting": {
 "first": "2026-11-28",
@@ -8094,6 +8149,11 @@
 "last": "2026-11-15",
 "max_points": 467
 },
+"moreisdifferent.blog/p/detecting-random-number-generator": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 488
+},
 "motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition": {
 "first": "2026-11-21",
 "last": "2026-11-21",
@@ -8153,6 +8213,11 @@
 "first": "2026-11-11",
 "last": "2026-11-11",
 "max_points": 699
+},
+"neilmacintyre.com/posts/trace-act": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 341
 },
 "nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry": {
 "first": "2026-12-01",
@@ -8283,6 +8348,11 @@
 "first": "2026-12-10",
 "last": "2026-12-10",
 "max_points": 702
+},
+"news.ycombinator.com/item?id=50856923": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 258
 },
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
@@ -8589,6 +8659,11 @@
 "last": "2026-12-09",
 "max_points": 750
 },
+"openwall.com/lists/oss-security/2026/12/12/5": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 243
+},
 "orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets": {
 "first": "2026-12-09",
 "last": "2026-12-09",
@@ -8763,6 +8838,11 @@
 "first": "2026-11-21",
 "last": "2026-11-21",
 "max_points": 750
+},
+"portablemarkdown.com/": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 556
 },
 "postalpro.usps.com/zcb": {
 "first": "2026-11-10",
@@ -9394,6 +9474,11 @@
 "last": "2026-12-05",
 "max_points": 249
 },
+"spectrum.ieee.org/human-vs-machine-rights": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 180
+},
 "spectrum.ieee.org/wikipedia-wikiproject-ai-writing-cleanup": {
 "first": "2026-10-28",
 "last": "2026-10-28",
@@ -9493,6 +9578,11 @@
 "first": "2026-10-24",
 "last": "2026-10-24",
 "max_points": 315
+},
+"swissre.com/reinsurance/insights/waymo-safety.html": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 209
 },
 "synthanatomy.com/2026/11/ai-is-turning-apples-app-review-process-into-a-nightmare-for-developers.html": {
 "first": "2026-11-13",
@@ -9844,6 +9934,11 @@
 "last": "2026-12-12",
 "max_points": 359
 },
+"twitter.com/GergelyOrosz/status/2131474363119800642": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 451
+},
 "twitter.com/ID_AA_Carmack/status/2130364067005251907": {
 "first": "2026-12-10",
 "last": "2026-12-10",
@@ -9998,6 +10093,11 @@
 "first": "2026-10-22",
 "last": "2026-10-22",
 "max_points": 197
+},
+"unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"max_points": 251
 },
 "usb2shell.com/": {
 "first": "2026-12-02",
