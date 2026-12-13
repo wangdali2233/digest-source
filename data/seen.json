@@ -64,6 +64,11 @@
 "last": "2026-11-30",
 "max_points": 261
 },
+"adriankrebs.ch/blog/white-christmas": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 371
+},
 "adventofcode.com/2026": {
 "first": "2026-12-02",
 "last": "2026-12-02",
@@ -253,6 +258,11 @@
 "first": "2026-10-29",
 "last": "2026-10-29",
 "max_points": 130
+},
+"arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 452
 },
 "arstechnica.com/security/2026/10/code-execution-flaw-in-uefi-firmware-threatens-most-servers-on-planet-earth": {
 "first": "2026-10-29",
@@ -1753,6 +1763,11 @@
 "first": "2026-11-12",
 "last": "2026-11-12",
 "max_points": 418
+},
+"blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 315
 },
 "bloomberg.com/features/2026-police-phone-tracking-advertising-tech": {
 "first": "2026-11-09",
@@ -6084,6 +6099,11 @@
 "last": "2026-12-01",
 "max_points": 312
 },
+"david.alvarezrosa.com/posts/first-steps-on-a-new-server": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 351
+},
 "deadline.com/2026/12/michael-caine-dead-2-1237237066": {
 "first": "2026-12-02",
 "last": "2026-12-02",
@@ -6444,6 +6464,11 @@
 "last": "2026-11-10",
 "max_points": 472
 },
+"economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 161
+},
 "ed.ac.uk/news/heart-attack-and-stroke-risk-detectable-decades-in-advance": {
 "first": "2026-11-26",
 "last": "2026-11-26",
@@ -6729,6 +6754,11 @@
 "last": "2026-11-25",
 "max_points": 941
 },
+"fzakaria.com/2026/12/11/qemu-is-wasting-your-time": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 181
+},
 "garymarcus.substack.com/p/breaking-eli-lilly-ceo-becomes-latest": {
 "first": "2026-11-14",
 "last": "2026-11-14",
@@ -6903,6 +6933,11 @@
 "first": "2026-11-14",
 "last": "2026-11-14",
 "max_points": 134
+},
+"github.com/Pauli1Go/a12z-linux": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 150
 },
 "github.com/PrivSec-dev/banking-apps-compat-report/issues/105": {
 "first": "2026-11-07",
@@ -7299,6 +7334,11 @@
 "last": "2026-12-04",
 "max_points": 346
 },
+"github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 227
+},
 "github.com/plainprince/pwb": {
 "first": "2026-12-13",
 "last": "2026-12-13",
@@ -7318,6 +7358,11 @@
 "first": "2026-11-07",
 "last": "2026-11-07",
 "max_points": 686
+},
+"github.com/rokartur/rscode": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 169
 },
 "github.com/saragordic/window-sweaters": {
 "first": "2026-11-06",
@@ -7378,6 +7423,11 @@
 "first": "2026-11-13",
 "last": "2026-11-13",
 "max_points": 140
+},
+"github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 185
 },
 "github.com/xoxorwr/pw-loudness-eq": {
 "first": "2026-11-26",
@@ -7469,6 +7519,11 @@
 "last": "2026-10-25",
 "max_points": 616
 },
+"gravitylinux.org/blog/m4-release": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 255
+},
 "greydanus.github.io/2026/11/12/pengpt": {
 "first": "2026-11-26",
 "last": "2026-11-26",
@@ -7518,6 +7573,11 @@
 "first": "2026-12-05",
 "last": "2026-12-05",
 "max_points": 277
+},
+"home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 275
 },
 "home.cern/cern-and-mistral-join-forces-to-accelerate-ai-for-science": {
 "first": "2026-10-20",
@@ -7583,6 +7643,11 @@
 "first": "2026-12-09",
 "last": "2026-12-09",
 "max_points": 533
+},
+"iforgot.apple.com/": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 362
 },
 "ign.com/articles/nintendo-takes-down-switch-emulators-and-mod-chip-firmware-in-massive-github-dmca-sweep": {
 "first": "2026-11-13",
@@ -8194,6 +8259,11 @@
 "last": "2026-12-06",
 "max_points": 279
 },
+"mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 320
+},
 "modaic.dev/blog/latency-doesnt-lie": {
 "first": "2026-11-27",
 "last": "2026-11-27",
@@ -8418,6 +8488,16 @@
 "first": "2026-12-13",
 "last": "2026-12-13",
 "max_points": 258
+},
+"news.ycombinator.com/item?id=50872798": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 582
+},
+"news.ycombinator.com/item?id=50876124": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 151
 },
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
@@ -8819,6 +8899,11 @@
 "last": "2026-11-15",
 "max_points": 144
 },
+"pet-the-cat.pages.dev/": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 503
+},
 "peter.eisentraut.org/blog/2026/10/09/the-reverts-will-continue-until-morale-improves": {
 "first": "2026-10-20",
 "last": "2026-10-20",
@@ -9174,6 +9259,11 @@
 "last": "2026-11-26",
 "max_points": 166
 },
+"safe-c-project.github.io/": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 331
+},
 "safedep.io/litellm-pypi-compromise-credential-stealer-backdoor": {
 "first": "2026-10-22",
 "last": "2026-10-22",
@@ -9193,6 +9283,11 @@
 "first": "2026-12-06",
 "last": "2026-12-06",
 "max_points": 500
+},
+"science.caseyhandmer.com/alzheimers": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 709
 },
 "science.org/content/article/bones-may-release-proteins-slow-aging-and-extend-life-span": {
 "first": "2026-11-03",
@@ -9433,6 +9528,11 @@
 "first": "2026-11-10",
 "last": "2026-11-10",
 "max_points": 602
+},
+"sid.ai/research/llm-output-vs-human-text": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 281
 },
 "siderolabs.com/talos-linux": {
 "first": "2026-11-19",
