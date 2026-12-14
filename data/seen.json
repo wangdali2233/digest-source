@@ -184,6 +184,11 @@
 "last": "2026-10-19",
 "max_points": 585
 },
+"api-docs.deepseek.com/zh-cn/updates": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 1768
+},
 "apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again": {
 "first": "2026-11-08",
 "last": "2026-11-09",
@@ -253,6 +258,11 @@
 "first": "2026-11-24",
 "last": "2026-11-24",
 "max_points": 735
+},
+"arm.jonpalmisc.com/?date=20261214": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 618
 },
 "arstechnica.com/ai/2026/10/google-ai-gets-cagey-when-asked-who-won-the-2020-elections": {
 "first": "2026-10-29",
@@ -393,6 +403,11 @@
 "first": "2026-11-09",
 "last": "2026-11-09",
 "max_points": 382
+},
+"azure.status.microsoft/en-us/status": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 266
 },
 "backblaze.com/company/policy/privacy": {
 "first": "2026-11-22",
@@ -1663,6 +1678,11 @@
 "first": "2026-11-07",
 "last": "2026-11-07",
 "max_points": 300
+},
+"blog.google/products-and-platforms/products/google-fi-wireless/super-network": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 273
 },
 "blog.google/security/keeping-https-connections-safe-in-chrome": {
 "first": "2026-12-05",
@@ -6699,6 +6719,11 @@
 "last": "2026-11-21",
 "max_points": 197
 },
+"ethanmarcotte.com/wrote/no-home": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 257
+},
 "eugenrochko.com/robots": {
 "first": "2026-12-03",
 "last": "2026-12-03",
@@ -6898,6 +6923,11 @@
 "first": "2026-12-11",
 "last": "2026-12-11",
 "max_points": 253
+},
+"gemini.google/overview/agent": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 352
 },
 "getlazarus.org/dynamic": {
 "first": "2026-10-20",
@@ -7213,6 +7243,11 @@
 "first": "2026-10-21",
 "last": "2026-10-21",
 "max_points": 135
+},
+"github.com/google-antigravity/antigravity-cli/issues/1641": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 462
 },
 "github.com/google-antigravity/antigravity-cli/issues/1890": {
 "first": "2026-11-30",
@@ -7636,8 +7671,8 @@
 },
 "gravitylinux.org/blog/m4-release": {
 "first": "2026-12-14",
-"last": "2026-12-14",
-"max_points": 255
+"last": "2026-12-15",
+"max_points": 653
 },
 "greydanus.github.io/2026/11/12/pengpt": {
 "first": "2026-11-26",
@@ -7974,6 +8009,11 @@
 "last": "2026-11-07",
 "max_points": 195
 },
+"kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 565
+},
 "kimi.ai/blog/kimi-k3-1-pro": {
 "first": "2026-10-24",
 "last": "2026-10-24",
@@ -8083,6 +8123,11 @@
 "first": "2026-11-28",
 "last": "2026-11-28",
 "max_points": 550
+},
+"lighthousereports.com/investigation/hidden-exploits": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 186
 },
 "linebender.org/blog/next-100-guis": {
 "first": "2026-11-23",
@@ -8459,6 +8504,11 @@
 "last": "2026-10-20",
 "max_points": 326
 },
+"nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 219
+},
 "neil.fraser.name/news/2026/11/10": {
 "first": "2026-11-11",
 "last": "2026-11-11",
@@ -8614,6 +8664,16 @@
 "last": "2026-12-14",
 "max_points": 151
 },
+"news.ycombinator.com/item?id=50880426": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 367
+},
+"news.ycombinator.com/item?id=50890747": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 485
+},
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
 "last": "2026-11-20",
@@ -8718,6 +8778,11 @@
 "first": "2026-10-23",
 "last": "2026-10-23",
 "max_points": 332
+},
+"nvd.nist.gov/vuln/detail/cve-2026-146431": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 323
 },
 "nvidianews.nvidia.com/news/a-message-to-our-company": {
 "first": "2026-11-10",
@@ -8849,6 +8914,11 @@
 "last": "2026-12-04",
 "max_points": 459
 },
+"openai.com/index/meet-skydive": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 857
+},
 "openai.com/index/openai-models-google-cloud": {
 "first": "2026-10-22",
 "last": "2026-10-22",
@@ -8938,6 +9008,11 @@
 "first": "2026-11-23",
 "last": "2026-11-24",
 "max_points": 794
+},
+"osaidefense.org/campaigns/stop-the-trace-act": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 377
 },
 "osservatorionessuno.org/blog/2026/05/demystifying-phone-unlocking-tools-a-technical-overview": {
 "first": "2026-11-15",
@@ -9821,8 +9896,13 @@
 },
 "status.cloud.microsoft/": {
 "first": "2026-11-13",
-"last": "2026-11-13",
+"last": "2026-12-15",
 "max_points": 576
+},
+"status.hashicorp.com/": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 517
 },
 "status.northflank.com/": {
 "first": "2026-10-31",
@@ -9883,6 +9963,11 @@
 "first": "2026-11-29",
 "last": "2026-11-29",
 "max_points": 215
+},
+"tadhglewis.dev/github-sponsors-not-paid": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 1631
 },
 "tailscale.com/blog/pqc-key-exchange": {
 "first": "2026-12-04",
@@ -10453,6 +10538,11 @@
 "first": "2026-11-11",
 "last": "2026-11-11",
 "max_points": 274
+},
+"vurt.org/articles/leaving-canonical": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 594
 },
 "washingtonpost.com/technology/2026/11/06/after-courting-trump-corporate-america-faces-democratic-reckoning": {
 "first": "2026-11-08",
