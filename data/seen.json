@@ -559,6 +559,11 @@
 "last": "2026-11-23",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c6n049gg75r4o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-22",
 "last": "2026-10-22",
@@ -1152,6 +1157,11 @@
 "bbc.co.uk/news/articles/cr0j05vxlwjzo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-29",
 "last": "2026-10-29",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-14",
+"last": "2026-12-14",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cr0qk25p1yeno?at_medium=RSS&at_campaign=rss": {
@@ -5619,7 +5629,57 @@
 "last": "2026-12-14",
 "max_points": 0
 },
+"cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 0
+},
 "cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/treasury-yields-bonds-fed.html": {
+"first": "2026-12-14",
+"last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html": {
 "first": "2026-12-14",
 "last": "2026-12-14",
 "max_points": 0
