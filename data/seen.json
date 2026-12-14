@@ -659,6 +659,11 @@
 "last": "2026-11-21",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cdd29v8mp9jo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-25",
 "last": "2026-11-25",
@@ -1372,6 +1377,11 @@
 "bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-29",
 "last": "2026-11-29",
+"max_points": 0
+},
+"bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-15",
+"last": "2026-12-15",
 "max_points": 0
 },
 "bbc.co.uk/news/videos/cmx295lz17wzo?at_medium=RSS&at_campaign=rss": {
@@ -5649,9 +5659,19 @@
 "last": "2026-12-14",
 "max_points": 0
 },
+"cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 0
+},
 "cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html": {
 "first": "2026-12-14",
 "last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
 "max_points": 0
 },
 "cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html": {
@@ -5659,9 +5679,24 @@
 "last": "2026-12-14",
 "max_points": 0
 },
+"cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 0
+},
 "cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html": {
 "first": "2026-12-14",
 "last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
 "max_points": 0
 },
 "cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html": {
@@ -5672,6 +5707,16 @@
 "cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html": {
 "first": "2026-12-14",
 "last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
 "max_points": 0
 },
 "cnbc.com/2026/12/14/treasury-yields-bonds-fed.html": {
@@ -6492,6 +6537,16 @@
 "ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html": {
 "first": "2026-12-02",
 "last": "2026-12-02",
+"max_points": 0
+},
+"ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 0
+},
+"ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
 "max_points": 0
 },
 "ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261029~5c5ffe99e5.en.html": {
@@ -9557,6 +9612,11 @@
 "sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions": {
 "first": "2026-12-12",
 "last": "2026-12-12",
+"max_points": 0
+},
+"sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee": {
+"first": "2026-12-15",
+"last": "2026-12-15",
 "max_points": 0
 },
 "semafor.com/article/11/04/2026/us-voters-roundly-reject-data-centers-in-ballot-measures": {
