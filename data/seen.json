@@ -1614,6 +1614,11 @@
 "last": "2026-10-21",
 "max_points": 344
 },
+"blog.comma.ai/openpilot1.0": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 448
+},
 "blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act": {
 "first": "2026-12-12",
 "last": "2026-12-12",
@@ -6821,8 +6826,8 @@
 },
 "ethanmarcotte.com/wrote/no-home": {
 "first": "2026-12-15",
-"last": "2026-12-15",
-"max_points": 257
+"last": "2026-12-16",
+"max_points": 538
 },
 "eugenrochko.com/robots": {
 "first": "2026-12-03",
@@ -7299,6 +7304,11 @@
 "last": "2026-11-09",
 "max_points": 127
 },
+"github.com/ds-kimi/keytremor": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 456
+},
 "github.com/eslint/eslint/discussions/21626": {
 "first": "2026-12-06",
 "last": "2026-12-06",
@@ -7368,6 +7378,11 @@
 "first": "2026-12-10",
 "last": "2026-12-10",
 "max_points": 739
+},
+"github.com/gradiated/grad": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 220
 },
 "github.com/gulivan/worker755": {
 "first": "2026-11-23",
@@ -7449,6 +7464,11 @@
 "last": "2026-11-14",
 "max_points": 132
 },
+"github.com/lostfnm/hotd0g": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 1573
+},
 "github.com/lsernau/grh-lean": {
 "first": "2026-11-27",
 "last": "2026-11-27",
@@ -7503,6 +7523,11 @@
 "first": "2026-10-19",
 "last": "2026-10-19",
 "max_points": 172
+},
+"github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 157
 },
 "github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
 "first": "2026-12-06",
@@ -7649,6 +7674,11 @@
 "last": "2026-11-09",
 "max_points": 372
 },
+"github.com/tenderlove/zruby": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 181
+},
 "github.com/thisisme6598/gemini_files": {
 "first": "2026-11-10",
 "last": "2026-11-10",
@@ -7729,6 +7759,11 @@
 "last": "2026-11-06",
 "max_points": 387
 },
+"go.dev/blog/llm-era": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 278
+},
 "google.github.io/styleguide/rustguide.html": {
 "first": "2026-10-22",
 "last": "2026-10-22",
@@ -7798,6 +7833,11 @@
 "first": "2026-12-07",
 "last": "2026-12-07",
 "max_points": 543
+},
+"health100.com/phr_privacy_policy": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 193
 },
 "heistberlin.com/news/afd-leak-what-421-179-hacked-emails-show-about-the-german-far-right": {
 "first": "2026-10-21",
@@ -8019,10 +8059,20 @@
 "last": "2026-11-20",
 "max_points": 115
 },
+"jo3-l.dev/posts/chonky-sdk": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 139
+},
 "johndcook.com/blog/2026/12/05/dlp-attack": {
 "first": "2026-12-07",
 "last": "2026-12-07",
 "max_points": 264
+},
+"jonathannen.com/principles-of-loop-engineering": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 499
 },
 "jordankrueger.com/blog/better-open-source-not-more-apps": {
 "first": "2026-11-18",
@@ -8564,6 +8614,11 @@
 "last": "2026-12-09",
 "max_points": 314
 },
+"mrlokans.work/posts/towards-a-more-secure-local-environment": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 420
+},
 "msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s": {
 "first": "2026-12-10",
 "last": "2026-12-10",
@@ -8773,6 +8828,16 @@
 "first": "2026-12-15",
 "last": "2026-12-15",
 "max_points": 485
+},
+"news.ycombinator.com/item?id=50906074": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 518
+},
+"news.ycombinator.com/item?id=50908326": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 185
 },
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
@@ -9299,6 +9364,11 @@
 "last": "2026-12-07",
 "max_points": 476
 },
+"presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 306
+},
 "prismml.com/news/bonsai-2-5-27b": {
 "first": "2026-11-25",
 "last": "2026-11-26",
@@ -9488,6 +9558,11 @@
 "first": "2026-11-19",
 "last": "2026-11-19",
 "max_points": 691
+},
+"rfd.shared.oxide.computer/rfd/0801": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 503
 },
 "ricursive.com/ripple": {
 "first": "2026-11-05",
@@ -9844,6 +9919,11 @@
 "last": "2026-10-23",
 "max_points": 507
 },
+"simonwillison.net/2026/Dec/13/astra-is-a-beast": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 894
+},
 "simonwillison.net/2026/Nov/2/census-bureau-super-intelligence": {
 "first": "2026-11-03",
 "last": "2026-11-03",
@@ -10073,6 +10153,11 @@
 "first": "2026-12-15",
 "last": "2026-12-15",
 "max_points": 1631
+},
+"taggart-tech.com/edge": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 203
 },
 "tailscale.com/blog/pqc-key-exchange": {
 "first": "2026-12-04",
@@ -10429,6 +10514,11 @@
 "last": "2026-11-03",
 "max_points": 125
 },
+"twitter.com/ProtonVPN/status/2132843995231666445": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 183
+},
 "twitter.com/RealAstropulse/status/2126119408997466389": {
 "first": "2026-11-28",
 "last": "2026-11-28",
@@ -10518,6 +10608,11 @@
 "first": "2026-10-19",
 "last": "2026-10-19",
 "max_points": 965
+},
+"twitter.com/paulg/status/2132515722815316160": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"max_points": 325
 },
 "twitter.com/rohanpaul_ai/status/2128994665320079536": {
 "first": "2026-12-08",
