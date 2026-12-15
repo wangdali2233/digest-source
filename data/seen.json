@@ -519,6 +519,11 @@
 "last": "2026-12-06",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c65y1qqw3kjxo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-24",
 "last": "2026-11-24",
@@ -882,6 +887,11 @@
 "bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-07",
 "last": "2026-12-07",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-15",
+"last": "2026-12-15",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss": {
@@ -5719,6 +5729,11 @@
 "last": "2026-12-15",
 "max_points": 0
 },
+"cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 0
+},
 "cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html": {
 "first": "2026-12-14",
 "last": "2026-12-14",
@@ -5727,6 +5742,21 @@
 "cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html": {
 "first": "2026-12-14",
 "last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 0
+},
+"cnbc.com/2026/12/14/principal-outage-401k.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
 "max_points": 0
 },
 "cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html": {
@@ -5739,6 +5769,11 @@
 "last": "2026-12-15",
 "max_points": 0
 },
+"cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 0
+},
 "cnbc.com/2026/12/14/treasury-yields-bonds-fed.html": {
 "first": "2026-12-14",
 "last": "2026-12-14",
@@ -5747,6 +5782,21 @@
 "cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html": {
 "first": "2026-12-14",
 "last": "2026-12-14",
+"max_points": 0
+},
+"cnbc.com/2026/12/15/china-economy-retail-sales-november.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 0
+},
+"cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
+"max_points": 0
+},
+"cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html": {
+"first": "2026-12-15",
+"last": "2026-12-15",
 "max_points": 0
 },
 "cnbc.com/investingclub/2026/10/19/crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly.html": {
