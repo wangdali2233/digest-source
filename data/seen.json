@@ -109,6 +109,11 @@
 "last": "2026-11-06",
 "max_points": 312
 },
+"allstate.com/serviceupdate": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 384
+},
 "allthingsdistributed.com/2026/11/aws-emulator-and-the-engineers-job-when-agents-write-the-code.html": {
 "first": "2026-11-13",
 "last": "2026-11-13",
@@ -138,6 +143,11 @@
 "first": "2026-11-22",
 "last": "2026-11-22",
 "max_points": 171
+},
+"annas-archive.gl/": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 1903
 },
 "anthropic.com/claude-fable-and-mythos-5-2": {
 "first": "2026-11-10",
@@ -218,6 +228,11 @@
 "first": "2026-10-29",
 "last": "2026-10-29",
 "max_points": 506
+},
+"apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 392
 },
 "apps.metaebene.me/en/kugelblitz": {
 "first": "2026-11-07",
@@ -1631,8 +1646,8 @@
 },
 "blog.comma.ai/openpilot1.0": {
 "first": "2026-12-16",
-"last": "2026-12-16",
-"max_points": 448
+"last": "2026-12-17",
+"max_points": 1093
 },
 "blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act": {
 "first": "2026-12-12",
@@ -1673,6 +1688,16 @@
 "first": "2026-11-11",
 "last": "2026-11-11",
 "max_points": 276
+},
+"blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 606
+},
+"blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 603
 },
 "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1": {
 "first": "2026-12-11",
@@ -2083,6 +2108,11 @@
 "first": "2026-12-05",
 "last": "2026-12-05",
 "max_points": 345
+},
+"cloud-lab-lovis.vercel.app/": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 429
 },
 "cnbc.com/2026/10/18/anthropic-ai-public-benefit-fund.html": {
 "first": "2026-10-20",
@@ -6449,6 +6479,11 @@
 "last": "2026-12-14",
 "max_points": 351
 },
+"dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 267
+},
 "deadline.com/2026/12/michael-caine-dead-2-1237237066": {
 "first": "2026-12-02",
 "last": "2026-12-02",
@@ -6974,6 +7009,11 @@
 "last": "2026-11-12",
 "max_points": 191
 },
+"fast.ai/posts/2026-12-09-problem-finding": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 320
+},
 "federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm": {
 "first": "2026-10-29",
 "last": "2026-10-29",
@@ -7083,6 +7123,11 @@
 "first": "2026-10-31",
 "last": "2026-10-31",
 "max_points": 285
+},
+"ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 403
 },
 "ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf": {
 "first": "2026-11-18",
@@ -7754,6 +7799,11 @@
 "last": "2026-12-14",
 "max_points": 169
 },
+"github.com/saadkamal/opensky": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 392
+},
 "github.com/saragordic/window-sweaters": {
 "first": "2026-11-06",
 "last": "2026-11-06",
@@ -8154,6 +8204,11 @@
 "last": "2026-11-30",
 "max_points": 573
 },
+"jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 620
+},
 "jeffgeerling.com/blog/2026/i-joined-the-ntp-pool": {
 "first": "2026-11-23",
 "last": "2026-11-23",
@@ -8303,6 +8358,11 @@
 "first": "2026-11-28",
 "last": "2026-11-28",
 "max_points": 334
+},
+"krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 499
 },
 "krthr.co/paper-folds-and-whats-new-in-fanzines-app": {
 "first": "2026-11-20",
@@ -8951,8 +9011,8 @@
 },
 "news.ycombinator.com/item?id=50908326": {
 "first": "2026-12-16",
-"last": "2026-12-16",
-"max_points": 185
+"last": "2026-12-17",
+"max_points": 411
 },
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
@@ -9244,6 +9304,11 @@
 "last": "2026-12-12",
 "max_points": 833
 },
+"openintelligence.foundation/protect-open-models": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 1156
+},
 "openmono.com/": {
 "first": "2026-12-03",
 "last": "2026-12-03",
@@ -9313,6 +9378,11 @@
 "first": "2026-11-20",
 "last": "2026-11-20",
 "max_points": 444
+},
+"ownyourphone.org/": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 489
 },
 "panamericandispatch.org/p/meta-employees-denounce-interference": {
 "first": "2026-10-28",
@@ -9549,6 +9619,11 @@
 "last": "2026-11-17",
 "max_points": 855
 },
+"radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 558
+},
 "radar.cloudflare.com/post-quantum": {
 "first": "2026-12-01",
 "last": "2026-12-01",
@@ -9628,6 +9703,11 @@
 "first": "2026-11-20",
 "last": "2026-11-20",
 "max_points": 791
+},
+"reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 535
 },
 "reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24": {
 "first": "2026-11-25",
@@ -10789,6 +10869,11 @@
 "last": "2026-12-13",
 "max_points": 251
 },
+"upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 323
+},
 "usb2shell.com/": {
 "first": "2026-12-02",
 "last": "2026-12-02",
@@ -11048,6 +11133,11 @@
 "first": "2026-11-16",
 "last": "2026-11-16",
 "max_points": 108
+},
+"youtube.com/watch?v=1Lka-hNXP74": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 992
 },
 "youtube.com/watch?v=7_JF3etiAv8": {
 "first": "2026-11-16",
