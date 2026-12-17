@@ -589,6 +589,11 @@
 "last": "2026-11-20",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c6gel2dlyxvyo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-20",
 "last": "2026-10-20",
@@ -607,6 +612,11 @@
 "bbc.co.uk/news/articles/c6jre7gpdw13o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-23",
 "last": "2026-11-23",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-18",
+"last": "2026-12-18",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss": {
@@ -6039,6 +6049,46 @@
 "last": "2026-12-17",
 "max_points": 0
 },
+"cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
 "cnbc.com/2026/12/17/singapore-nodx-exports-trade.html": {
 "first": "2026-12-17",
 "last": "2026-12-17",
@@ -6834,6 +6884,11 @@
 "last": "2026-12-10",
 "max_points": 0
 },
+"ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
 "ecb.europa.eu//press/pr/date/2026/html/ecb.pr261023~a3d201c97c.en.html": {
 "first": "2026-10-23",
 "last": "2026-10-23",
@@ -6887,6 +6942,11 @@
 "ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261029~5c5ffe99e5.en.html": {
 "first": "2026-10-30",
 "last": "2026-10-30",
+"max_points": 0
+},
+"ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
 "max_points": 0
 },
 "ecdlp.live/": {
