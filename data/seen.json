@@ -146,13 +146,18 @@
 },
 "annas-archive.gl/": {
 "first": "2026-12-17",
-"last": "2026-12-17",
-"max_points": 1903
+"last": "2026-12-18",
+"max_points": 3847
 },
 "anthropic.com/claude-fable-and-mythos-5-2": {
 "first": "2026-11-10",
 "last": "2026-11-10",
 "max_points": 967
+},
+"anthropic.com/conjectures": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 422
 },
 "anthropic.com/news/joint-statement-cryptography": {
 "first": "2026-12-06",
@@ -2038,6 +2043,11 @@
 "first": "2026-12-06",
 "last": "2026-12-06",
 "max_points": 628
+},
+"canarics.com/blog/google-suspended-our-gcp-project": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 381
 },
 "canarytokens.org/": {
 "first": "2026-10-23",
@@ -6591,8 +6601,8 @@
 },
 "dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass": {
 "first": "2026-12-17",
-"last": "2026-12-17",
-"max_points": 267
+"last": "2026-12-18",
+"max_points": 566
 },
 "deadline.com/2026/12/michael-caine-dead-2-1237237066": {
 "first": "2026-12-02",
@@ -8839,6 +8849,11 @@
 "last": "2026-10-27",
 "max_points": 416
 },
+"mistral.ai/news/mistral-5": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 782
+},
 "mistral.ai/news/mistral-large-4": {
 "first": "2026-10-23",
 "last": "2026-10-23",
@@ -9134,6 +9149,26 @@
 "last": "2026-12-17",
 "max_points": 411
 },
+"news.ycombinator.com/item?id=50927814": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 1797
+},
+"news.ycombinator.com/item?id=50927980": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 2424
+},
+"news.ycombinator.com/item?id=50933107": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 680
+},
+"news.ycombinator.com/item?id=50936177": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 592
+},
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
 "last": "2026-11-20",
@@ -9238,6 +9273,11 @@
 "first": "2026-10-23",
 "last": "2026-10-23",
 "max_points": 332
+},
+"nvd.nist.gov/vuln/detail/cve-2026-127227": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 203
 },
 "nvd.nist.gov/vuln/detail/cve-2026-146431": {
 "first": "2026-12-15",
@@ -9409,6 +9449,11 @@
 "last": "2026-12-07",
 "max_points": 502
 },
+"opencode.ai/changelog/v2.6.0": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 752
+},
 "opencode.ai/product/browse": {
 "first": "2026-11-17",
 "last": "2026-11-17",
@@ -9428,6 +9473,11 @@
 "first": "2026-12-17",
 "last": "2026-12-17",
 "max_points": 1156
+},
+"openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 1166
 },
 "openmono.com/": {
 "first": "2026-12-03",
@@ -9501,8 +9551,8 @@
 },
 "ownyourphone.org/": {
 "first": "2026-12-17",
-"last": "2026-12-17",
-"max_points": 489
+"last": "2026-12-18",
+"max_points": 1723
 },
 "panamericandispatch.org/p/meta-employees-denounce-interference": {
 "first": "2026-10-28",
@@ -9798,6 +9848,11 @@
 "first": "2026-10-19",
 "last": "2026-10-19",
 "max_points": 626
+},
+"redis.io/blog/security-incident-redis-development-systems-122026": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 422
 },
 "requesty.ai/blog/claude-5-minute-prompt-cache": {
 "first": "2026-12-02",
@@ -10194,6 +10249,11 @@
 "last": "2026-12-17",
 "max_points": 0
 },
+"seclists.org/oss-sec/2026/q4/1214": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 633
+},
 "semafor.com/article/11/04/2026/us-voters-roundly-reject-data-centers-in-ballot-measures": {
 "first": "2026-11-05",
 "last": "2026-11-05",
@@ -10368,6 +10428,11 @@
 "first": "2026-11-25",
 "last": "2026-11-25",
 "max_points": 684
+},
+"standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 373
 },
 "stanforddaily.com/2026/10/27/professors-books-pirated-to-train-claude": {
 "first": "2026-10-28",
@@ -10568,6 +10633,11 @@
 "first": "2026-11-12",
 "last": "2026-11-12",
 "max_points": 196
+},
+"terra.security/blog/1leak-1password-autofill-leak": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 253
 },
 "terrytao.wordpress.com/2026/11/02/egoless-mathematics-in-the-ai-era": {
 "first": "2026-11-03",
@@ -11129,6 +11199,11 @@
 "last": "2026-12-10",
 "max_points": 487
 },
+"windscribe.com/blog/windscribe-is-leaving-canada": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 847
+},
 "winedroid.soham.sh/demo": {
 "first": "2026-11-22",
 "last": "2026-11-22",
@@ -11158,6 +11233,11 @@
 "first": "2026-10-28",
 "last": "2026-10-28",
 "max_points": 799
+},
+"wisdomtable.ai/": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 475
 },
 "wiz.io/blog/cve-2026-119618-rce-apache-http-server-vulnerability": {
 "first": "2026-11-13",
@@ -11238,6 +11318,11 @@
 "first": "2026-11-29",
 "last": "2026-11-29",
 "max_points": 878
+},
+"xkcd.com/3338": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 1539
 },
 "xusheng.dev/posts/windows-coding-agent-telemetry": {
 "first": "2026-11-17",
