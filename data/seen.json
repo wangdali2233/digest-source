@@ -469,6 +469,11 @@
 "last": "2026-11-04",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-12",
 "last": "2026-12-12",
@@ -522,6 +527,11 @@
 "bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-06",
 "last": "2026-12-06",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-17",
+"last": "2026-12-17",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/c62kep355q02o?at_medium=RSS&at_campaign=rss": {
@@ -1092,6 +1102,11 @@
 "bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-03",
 "last": "2026-12-03",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-17",
+"last": "2026-12-17",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cqdjv8xllvyyo?at_medium=RSS&at_campaign=rss": {
@@ -5934,12 +5949,32 @@
 "last": "2026-12-16",
 "max_points": 0
 },
+"cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 0
+},
 "cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html": {
 "first": "2026-12-17",
 "last": "2026-12-17",
 "max_points": 0
 },
+"cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 0
+},
 "cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 0
+},
+"cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 0
+},
+"cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html": {
 "first": "2026-12-17",
 "last": "2026-12-17",
 "max_points": 0
@@ -5984,6 +6019,11 @@
 "last": "2026-12-17",
 "max_points": 0
 },
+"cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 0
+},
 "cnbc.com/2026/12/16/us-export-more-chips-china.html": {
 "first": "2026-12-16",
 "last": "2026-12-16",
@@ -5992,6 +6032,26 @@
 "cnbc.com/2026/12/16/us-treasurys-bonds-yields.html": {
 "first": "2026-12-16",
 "last": "2026-12-16",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/singapore-nodx-exports-trade.html": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html": {
+"first": "2026-12-17",
+"last": "2026-12-17",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html": {
+"first": "2026-12-17",
+"last": "2026-12-17",
 "max_points": 0
 },
 "cnbc.com/investingclub/2026/10/19/crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly.html": {
