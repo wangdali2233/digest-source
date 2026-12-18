@@ -1769,6 +1769,11 @@
 "last": "2026-11-19",
 "max_points": 519
 },
+"blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 556
+},
 "blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": {
 "first": "2026-12-09",
 "last": "2026-12-09",
@@ -1828,6 +1833,11 @@
 "first": "2026-11-28",
 "last": "2026-11-28",
 "max_points": 547
+},
+"blog.magnolia-ca.eu/hello": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 525
 },
 "blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up": {
 "first": "2026-11-03",
@@ -2029,6 +2039,11 @@
 "last": "2026-10-24",
 "max_points": 193
 },
+"bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 446
+},
 "burntsushi.net/jiff": {
 "first": "2026-11-17",
 "last": "2026-11-17",
@@ -2079,6 +2094,11 @@
 "last": "2026-11-23",
 "max_points": 1162
 },
+"carette.xyz/posts/money_vs_justice": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 289
+},
 "catpassword.com/": {
 "first": "2026-12-06",
 "last": "2026-12-06",
@@ -2108,6 +2128,11 @@
 "first": "2026-10-26",
 "last": "2026-10-26",
 "max_points": 351
+},
+"chalmovsky.com/posts/contabo": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 305
 },
 "chalmovsky.com/posts/wtf-ubuntu": {
 "first": "2026-11-03",
@@ -7194,6 +7219,11 @@
 "last": "2026-11-15",
 "max_points": 307
 },
+"enshittification.peng.ly/": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 795
+},
 "entropicthoughts.com/nixos-is-making-me-less-afraid": {
 "first": "2026-10-21",
 "last": "2026-10-21",
@@ -7669,6 +7699,11 @@
 "last": "2026-11-25",
 "max_points": 357
 },
+"github.com/anthropics/rattle": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 520
+},
 "github.com/antonpictures/youtube-punisher": {
 "first": "2026-11-27",
 "last": "2026-11-28",
@@ -7843,6 +7878,11 @@
 "first": "2026-10-30",
 "last": "2026-10-30",
 "max_points": 104
+},
+"github.com/jonathanmuller/NoModem": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 654
 },
 "github.com/jquery/jquery/releases/tag/4.1.0": {
 "first": "2026-11-18",
@@ -8238,6 +8278,11 @@
 "first": "2026-11-02",
 "last": "2026-11-02",
 "max_points": 964
+},
+"hamel.dev/blog/posts/benchmarks": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 453
 },
 "hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
 "first": "2026-12-07",
@@ -8719,6 +8764,11 @@
 "last": "2026-12-04",
 "max_points": 981
 },
+"livingmechanisms.com/blog/piaf-in-shenzhen": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 317
+},
 "loeffelholz-codex.org/en": {
 "first": "2026-10-26",
 "last": "2026-10-26",
@@ -8899,6 +8949,11 @@
 "last": "2026-10-31",
 "max_points": 276
 },
+"meet.hn/": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 818
+},
 "meidasnews.com/news/zuckerbergs-meta-takes-down-no-kings-instagram-during-massive-protest-day": {
 "first": "2026-10-19",
 "last": "2026-10-19",
@@ -8966,8 +9021,8 @@
 },
 "mistral.ai/news/mistral-5": {
 "first": "2026-12-18",
-"last": "2026-12-18",
-"max_points": 782
+"last": "2026-12-19",
+"max_points": 1642
 },
 "mistral.ai/news/mistral-large-4": {
 "first": "2026-10-23",
@@ -9063,6 +9118,11 @@
 "first": "2026-11-09",
 "last": "2026-11-09",
 "max_points": 286
+},
+"murugappan.com/long-live-annas-archive": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 1090
 },
 "music.apple.com/this-url-doesnt-exist": {
 "first": "2026-10-24",
@@ -9284,6 +9344,11 @@
 "last": "2026-12-18",
 "max_points": 592
 },
+"news.ycombinator.com/item?id=50950472": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 304
+},
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
 "last": "2026-11-20",
@@ -9391,8 +9456,8 @@
 },
 "nvd.nist.gov/vuln/detail/cve-2026-127227": {
 "first": "2026-12-18",
-"last": "2026-12-18",
-"max_points": 203
+"last": "2026-12-19",
+"max_points": 466
 },
 "nvd.nist.gov/vuln/detail/cve-2026-146431": {
 "first": "2026-12-15",
@@ -9518,6 +9583,11 @@
 "first": "2026-12-12",
 "last": "2026-12-12",
 "max_points": 913
+},
+"openai.com/index/introducing-gpt-live-1-2": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 370
 },
 "openai.com/index/introducing-images-2-6": {
 "first": "2026-11-06",
@@ -9678,6 +9748,11 @@
 "first": "2026-10-26",
 "last": "2026-10-26",
 "max_points": 468
+},
+"pangram.com/blog/false-positive-bounty-update-2026": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 311
 },
 "parameter.ai/labs/we-found-a-gap-at-openai": {
 "first": "2026-11-01",
@@ -9858,6 +9933,11 @@
 "first": "2026-11-27",
 "last": "2026-11-27",
 "max_points": 286
+},
+"project-elyx.github.io/ATor": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 777
 },
 "pub.cba.mit.edu/863.26/site": {
 "first": "2026-11-17",
@@ -10756,8 +10836,8 @@
 },
 "terra.security/blog/1leak-1password-autofill-leak": {
 "first": "2026-12-18",
-"last": "2026-12-18",
-"max_points": 253
+"last": "2026-12-19",
+"max_points": 567
 },
 "terrytao.wordpress.com/2026/11/02/egoless-mathematics-in-the-ai-era": {
 "first": "2026-11-03",
@@ -10833,6 +10913,11 @@
 "first": "2026-11-07",
 "last": "2026-11-07",
 "max_points": 302
+},
+"therecord.media/british-tax-agency-hacked-and-never-told-victims": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 306
 },
 "theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831": {
 "first": "2026-11-27",
