@@ -504,6 +504,11 @@
 "last": "2026-12-07",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-02",
 "last": "2026-12-02",
@@ -517,6 +522,11 @@
 "bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-05",
 "last": "2026-12-05",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-18",
+"last": "2026-12-18",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/c60qk573yzz8o?at_medium=RSS&at_campaign=rss": {
@@ -1272,6 +1282,11 @@
 "bbc.co.uk/news/articles/cr0qkve1x224o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-03",
 "last": "2026-11-03",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-18",
+"last": "2026-12-18",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss": {
@@ -6069,12 +6084,37 @@
 "last": "2026-12-18",
 "max_points": 0
 },
+"cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
 "cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html": {
 "first": "2026-12-18",
 "last": "2026-12-18",
 "max_points": 0
 },
 "cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html": {
 "first": "2026-12-18",
 "last": "2026-12-18",
 "max_points": 0
@@ -6112,6 +6152,16 @@
 "cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html": {
 "first": "2026-12-17",
 "last": "2026-12-17",
+"max_points": 0
+},
+"cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
 "max_points": 0
 },
 "cnbc.com/investingclub/2026/10/19/crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly.html": {
@@ -6302,6 +6352,11 @@
 "cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html": {
 "first": "2026-12-16",
 "last": "2026-12-16",
+"max_points": 0
+},
+"cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
 "max_points": 0
 },
 "cnbc.com/make-it/2026/10/24/quit-marketing-job-walk-dogs.html": {
@@ -6947,6 +7002,11 @@
 "ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html": {
 "first": "2026-12-15",
 "last": "2026-12-15",
+"max_points": 0
+},
+"ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html": {
+"first": "2026-12-18",
+"last": "2026-12-18",
 "max_points": 0
 },
 "ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261029~5c5ffe99e5.en.html": {
