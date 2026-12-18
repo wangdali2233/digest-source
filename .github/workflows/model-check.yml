@@ -27,10 +27,14 @@ jobs:
       - name: 探测模型清单
         id: probe
         env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: |
-          if [ -z "${DEEPSEEK_API_KEY:-}" ]; then
-            echo "未配置 DEEPSEEK_API_KEY，跳过探测"
+          # 探测哪个 provider 由 config.toml 的默认值决定；密钥变量名也从配置里取，
+          # 不写死 DEEPSEEK_API_KEY——换成 OpenRouter 后曾因此连续失败。
+          KEY_ENV=$(python3 -c "from pipeline import config, classify; print(classify.profile(config.load())['key_env'])")
+          if [ -z "${!KEY_ENV:-}" ]; then
+            echo "未配置 ${KEY_ENV}（默认 provider 的密钥），跳过探测"
             echo "code=0" >> "$GITHUB_OUTPUT"
             exit 0
           fi
