@@ -989,6 +989,11 @@
 "last": "2026-10-30",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-01",
 "last": "2026-12-01",
@@ -6194,9 +6199,19 @@
 "last": "2026-12-19",
 "max_points": 0
 },
+"cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 0
+},
 "cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html": {
 "first": "2026-12-18",
 "last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html": {
+"first": "2026-12-19",
+"last": "2026-12-19",
 "max_points": 0
 },
 "cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html": {
@@ -6214,9 +6229,34 @@
 "last": "2026-12-19",
 "max_points": 0
 },
+"cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 0
+},
 "cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html": {
 "first": "2026-12-18",
 "last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 0
+},
+"cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 0
+},
+"cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 0
+},
+"cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html": {
+"first": "2026-12-19",
+"last": "2026-12-19",
 "max_points": 0
 },
 "cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html": {
@@ -6229,12 +6269,22 @@
 "last": "2026-12-19",
 "max_points": 0
 },
+"cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 0
+},
 "cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html": {
 "first": "2026-12-19",
 "last": "2026-12-19",
 "max_points": 0
 },
 "cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 0
+},
+"cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html": {
 "first": "2026-12-19",
 "last": "2026-12-19",
 "max_points": 0
@@ -6432,6 +6482,11 @@
 "cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html": {
 "first": "2026-12-18",
 "last": "2026-12-18",
+"max_points": 0
+},
+"cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html": {
+"first": "2026-12-19",
+"last": "2026-12-19",
 "max_points": 0
 },
 "cnbc.com/make-it/2026/10/24/quit-marketing-job-walk-dogs.html": {
@@ -10445,6 +10500,11 @@
 "max_points": 0
 },
 "sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings": {
+"first": "2026-12-19",
+"last": "2026-12-19",
+"max_points": 0
+},
+"sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e": {
 "first": "2026-12-19",
 "last": "2026-12-19",
 "max_points": 0
