@@ -159,6 +159,11 @@
 "last": "2026-12-18",
 "max_points": 422
 },
+"anthropic.com/news/expanding-safeguards-ai-research": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 744
+},
 "anthropic.com/news/joint-statement-cryptography": {
 "first": "2026-12-06",
 "last": "2026-12-06",
@@ -1963,6 +1968,11 @@
 "first": "2026-10-20",
 "last": "2026-12-16",
 "max_points": 0
+},
+"bongo.cat/": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 401
 },
 "boredhackerblog.info/2026/10/plex-vulnerabilities-being-exploited-in.html": {
 "first": "2026-10-20",
@@ -6639,6 +6649,11 @@
 "last": "2026-11-10",
 "max_points": 289
 },
+"cockroachlabs.com/blog/source-code-protection": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 447
+},
 "codeandcake.dev/posts/2026-10-22-docker-is-weird": {
 "first": "2026-10-24",
 "last": "2026-10-24",
@@ -6848,6 +6863,11 @@
 "first": "2026-11-25",
 "last": "2026-11-25",
 "max_points": 465
+},
+"dev.meta.ai/models/muse-glimmer": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 738
 },
 "developer.apple.com/system-status": {
 "first": "2026-11-18",
@@ -7739,6 +7759,11 @@
 "last": "2026-11-22",
 "max_points": 307
 },
+"github.com/V3sr/chonk.cpp": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 409
+},
 "github.com/Vaibhaav-Tiwari/deepseek-v3-jax": {
 "first": "2026-11-15",
 "last": "2026-11-15",
@@ -7833,6 +7858,11 @@
 "first": "2026-12-16",
 "last": "2026-12-16",
 "max_points": 456
+},
+"github.com/emberian/swarmholler": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 353
 },
 "github.com/eslint/eslint/discussions/21626": {
 "first": "2026-12-06",
@@ -8214,6 +8244,11 @@
 "last": "2026-12-16",
 "max_points": 181
 },
+"github.com/the-shop/mitnc": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 1537
+},
 "github.com/thisisme6598/gemini_files": {
 "first": "2026-11-10",
 "last": "2026-11-10",
@@ -8584,6 +8619,11 @@
 "last": "2026-12-17",
 "max_points": 620
 },
+"jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 277
+},
 "jeffgeerling.com/blog/2026/i-joined-the-ntp-pool": {
 "first": "2026-11-23",
 "last": "2026-11-23",
@@ -8713,6 +8753,11 @@
 "first": "2026-10-24",
 "last": "2026-10-24",
 "max_points": 713
+},
+"knoxcall.com/blog/article/redis-github-breach-package-signing-key": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 350
 },
 "kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation": {
 "first": "2026-12-10",
@@ -9149,6 +9194,11 @@
 "last": "2026-10-23",
 "max_points": 254
 },
+"modulovalue.com/blog/bugs-in-a-verified-parser": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 559
+},
 "momentic.ai/": {
 "first": "2026-11-03",
 "last": "2026-11-03",
@@ -9434,6 +9484,26 @@
 "last": "2026-12-19",
 "max_points": 304
 },
+"news.ycombinator.com/item?id=50960937": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 397
+},
+"news.ycombinator.com/item?id=50962809": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 1033
+},
+"news.ycombinator.com/item?id=50968353": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 899
+},
+"news.ycombinator.com/item?id=50968901": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 311
+},
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
 "last": "2026-11-20",
@@ -9523,6 +9593,11 @@
 "first": "2026-11-26",
 "last": "2026-11-26",
 "max_points": 223
+},
+"npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 319
 },
 "nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation": {
 "first": "2026-12-03",
@@ -9728,6 +9803,11 @@
 "first": "2026-11-17",
 "last": "2026-11-17",
 "max_points": 177
+},
+"opendingo.com/research/2026-11-popular-websites": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 356
 },
 "openeurollm.eu/blog/prelude-announcement": {
 "first": "2026-12-04",
@@ -9978,6 +10058,11 @@
 "first": "2026-12-13",
 "last": "2026-12-13",
 "max_points": 556
+},
+"portwatch-vi.xyz/": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 684
 },
 "postalpro.usps.com/zcb": {
 "first": "2026-11-10",
@@ -10824,6 +10909,11 @@
 "last": "2026-11-29",
 "max_points": 215
 },
+"tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 404
+},
 "tadhglewis.dev/github-sponsors-not-paid": {
 "first": "2026-12-15",
 "last": "2026-12-15",
@@ -11284,6 +11374,11 @@
 "last": "2026-10-25",
 "max_points": 485
 },
+"twitter.com/mark_k/status/2134189805395120497": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 1813
+},
 "twitter.com/ns123abc/status/2128911006709457268": {
 "first": "2026-12-07",
 "last": "2026-12-07",
@@ -11468,6 +11563,11 @@
 "first": "2026-12-10",
 "last": "2026-12-10",
 "max_points": 453
+},
+"weirdware.io/aurora/cyberpunk-performance.html": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"max_points": 421
 },
 "weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year": {
 "first": "2026-12-02",
