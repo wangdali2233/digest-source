@@ -159,6 +159,11 @@
 "last": "2026-11-10",
 "max_points": 967
 },
+"anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 825
+},
 "anthropic.com/conjectures": {
 "first": "2026-12-18",
 "last": "2026-12-18",
@@ -203,6 +208,11 @@
 "first": "2026-11-10",
 "last": "2026-11-10",
 "max_points": 291
+},
+"antigravity.google/blog/antigravity-mobile": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 313
 },
 "api-docs.deepseek.com/guides/search": {
 "first": "2026-10-19",
@@ -1994,6 +2004,11 @@
 "last": "2026-11-12",
 "max_points": 418
 },
+"blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 410
+},
 "blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps": {
 "first": "2026-12-14",
 "last": "2026-12-14",
@@ -2148,6 +2163,11 @@
 "first": "2026-12-06",
 "last": "2026-12-06",
 "max_points": 628
+},
+"cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 300
 },
 "canarics.com/blog/google-suspended-our-gcp-project": {
 "first": "2026-12-18",
@@ -6371,8 +6391,8 @@
 },
 "cnbc.com/2026/12/20/anthropic-ai-claude.html": {
 "first": "2026-12-21",
-"last": "2026-12-21",
-"max_points": 0
+"last": "2026-12-22",
+"max_points": 563
 },
 "cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html": {
 "first": "2026-12-21",
@@ -6988,6 +7008,11 @@
 "first": "2026-10-21",
 "last": "2026-10-21",
 "max_points": 122
+},
+"danclark.org/blog/anthropic-verified-ai-guardrails": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 596
 },
 "daniellitt.com/research-preview": {
 "first": "2026-12-21",
@@ -8874,6 +8899,11 @@
 "last": "2026-12-07",
 "max_points": 264
 },
+"jonat.li/writing/share-your-traces": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 386
+},
 "jonathannen.com/principles-of-loop-engineering": {
 "first": "2026-12-16",
 "last": "2026-12-16",
@@ -9339,6 +9369,11 @@
 "last": "2026-11-25",
 "max_points": 864
 },
+"micjm.com/blog/fable-5-2-and-opus-5-5": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 588
+},
 "micjm.com/blog/gemini-4-neon-looks-like-a-top-model": {
 "first": "2026-11-20",
 "last": "2026-11-20",
@@ -9749,6 +9784,11 @@
 "last": "2026-12-21",
 "max_points": 308
 },
+"news.ycombinator.com/item?id=50993690": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 278
+},
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
 "last": "2026-11-20",
@@ -9808,6 +9848,11 @@
 "first": "2026-11-22",
 "last": "2026-11-22",
 "max_points": 349
+},
+"nitter.ip6arpa.uk/coldniko/status/2134318279757865235": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 393
 },
 "nixos.org/blog/announcements/2026/nixos-2611": {
 "first": "2026-12-04",
@@ -9969,6 +10014,11 @@
 "last": "2026-11-26",
 "max_points": 350
 },
+"openai.com/index/gpt-ada-physics": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 311
+},
 "openai.com/index/how-much-water-and-electricity-does-ai-use": {
 "first": "2026-12-11",
 "last": "2026-12-11",
@@ -10033,6 +10083,16 @@
 "first": "2026-11-04",
 "last": "2026-11-04",
 "max_points": 264
+},
+"openai.com/index/voyager": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 494
+},
+"openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 559
 },
 "openbridge.no/": {
 "first": "2026-12-07",
@@ -10171,8 +10231,8 @@
 },
 "paul.koeck.dev/writeups/gemini-chat-titles": {
 "first": "2026-12-21",
-"last": "2026-12-21",
-"max_points": 258
+"last": "2026-12-22",
+"max_points": 843
 },
 "payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy": {
 "first": "2026-11-10",
@@ -10258,6 +10318,11 @@
 "first": "2026-11-18",
 "last": "2026-11-18",
 "max_points": 308
+},
+"pi.dev/roam": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 616
 },
 "piefed.world/post/1503394": {
 "first": "2026-11-01",
@@ -10629,6 +10694,11 @@
 "last": "2026-12-11",
 "max_points": 420
 },
+"schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 447
+},
 "schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html": {
 "first": "2026-12-06",
 "last": "2026-12-06",
@@ -10928,6 +10998,11 @@
 "first": "2026-10-23",
 "last": "2026-10-23",
 "max_points": 507
+},
+"simmsreeve.com/blog/lucky": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 855
 },
 "simonwillison.net/2026/Dec/13/astra-is-a-beast": {
 "first": "2026-12-16",
@@ -11569,6 +11644,11 @@
 "last": "2026-12-09",
 "max_points": 726
 },
+"twitter.com/arthurmensch/status/2134902728568774739": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 1292
+},
 "twitter.com/boneGPT/status/2114035719853265264": {
 "first": "2026-10-26",
 "last": "2026-10-26",
@@ -11598,6 +11678,11 @@
 "first": "2026-12-08",
 "last": "2026-12-08",
 "max_points": 571
+},
+"twitter.com/hanoverr56/status/2134663585133412667": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 569
 },
 "twitter.com/i/trending/2130681329087906197": {
 "first": "2026-12-10",
@@ -11733,6 +11818,11 @@
 "first": "2026-11-20",
 "last": "2026-11-20",
 "max_points": 371
+},
+"verne.sh/goodbye-anthropic": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 1696
 },
 "vinniefalco.com/p/c-needs-to-catch-up-and-fast": {
 "first": "2026-12-02",
