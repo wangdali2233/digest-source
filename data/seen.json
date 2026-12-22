@@ -864,6 +864,11 @@
 "last": "2026-12-21",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-20",
 "last": "2026-12-20",
@@ -897,6 +902,11 @@
 "bbc.co.uk/news/articles/ckpdg3ql4169o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-02",
 "last": "2026-11-02",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-22",
+"last": "2026-12-22",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss": {
@@ -1267,6 +1277,11 @@
 "bbc.co.uk/news/articles/cqkgmy2nxy4lo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-11-22",
 "last": "2026-11-22",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-22",
+"last": "2026-12-22",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cqm24j9y9zn7o?at_medium=RSS&at_campaign=rss": {
@@ -6454,7 +6469,22 @@
 "last": "2026-12-22",
 "max_points": 0
 },
+"cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 0
+},
+"cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 0
+},
 "cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 0
+},
+"cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html": {
 "first": "2026-12-22",
 "last": "2026-12-22",
 "max_points": 0
@@ -6497,6 +6527,31 @@
 "cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html": {
 "first": "2026-12-21",
 "last": "2026-12-21",
+"max_points": 0
+},
+"cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 0
+},
+"cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 0
+},
+"cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 0
+},
+"cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"max_points": 0
+},
+"cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html": {
+"first": "2026-12-22",
+"last": "2026-12-22",
 "max_points": 0
 },
 "cnbc.com/investingclub/2026/10/19/crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly.html": {
