@@ -424,6 +424,11 @@
 "last": "2026-11-24",
 "max_points": 629
 },
+"aurorasilicon.org/": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 708
+},
 "av.github.io/safe-sand": {
 "first": "2026-11-12",
 "last": "2026-11-12",
@@ -2273,6 +2278,16 @@
 "first": "2026-11-24",
 "last": "2026-11-24",
 "max_points": 256
+},
+"claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 2817
+},
+"claude.com/changelog/claude-opus-5-6-data-retention": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 609
 },
 "claude.com/changelog/cyber-safeguards-cryptanalysis": {
 "first": "2026-12-10",
@@ -6979,6 +6994,11 @@
 "last": "2026-10-20",
 "max_points": 281
 },
+"comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 1670
+},
 "comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F": {
 "first": "2026-11-26",
 "last": "2026-11-26",
@@ -6988,6 +7008,11 @@
 "first": "2026-11-27",
 "last": "2026-11-27",
 "max_points": 239
+},
+"commontraces.org/": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 928
 },
 "community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778": {
 "first": "2026-12-04",
@@ -7193,6 +7218,11 @@
 "first": "2026-11-18",
 "last": "2026-11-18",
 "max_points": 650
+},
+"developer.bosch-homecomfortgroup.com/": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 451
 },
 "developers.cloudflare.com/changelog/post/2026-12-08-general-availability": {
 "first": "2026-12-10",
@@ -8834,6 +8864,11 @@
 "last": "2026-11-13",
 "max_points": 326
 },
+"humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 266
+},
 "hunch.net/?p=13764006": {
 "first": "2026-11-08",
 "last": "2026-11-08",
@@ -8918,6 +8953,11 @@
 "first": "2026-12-08",
 "last": "2026-12-08",
 "max_points": 314
+},
+"intechopen.com/chapters/1241764": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 474
 },
 "intruder.io/research/taking-over-us-treasury-subdomains-for-3-each": {
 "first": "2026-11-26",
@@ -9011,8 +9051,8 @@
 },
 "jonat.li/writing/share-your-traces": {
 "first": "2026-12-22",
-"last": "2026-12-22",
-"max_points": 386
+"last": "2026-12-23",
+"max_points": 813
 },
 "jonathannen.com/principles-of-loop-engineering": {
 "first": "2026-12-16",
@@ -9113,6 +9153,11 @@
 "first": "2026-10-24",
 "last": "2026-10-24",
 "max_points": 713
+},
+"kimi.ai/blog/kimi-k3-2-flash": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 886
 },
 "knoxcall.com/blog/article/redis-github-breach-package-signing-key": {
 "first": "2026-12-20",
@@ -9534,6 +9579,11 @@
 "last": "2026-12-19",
 "max_points": 1642
 },
+"mistral.ai/news/mistral-discovery": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 1214
+},
 "mistral.ai/news/mistral-large-4": {
 "first": "2026-10-23",
 "last": "2026-10-23",
@@ -9643,6 +9693,11 @@
 "first": "2026-10-24",
 "last": "2026-10-24",
 "max_points": 583
+},
+"mutable.cc/blog/deepseek-is-crushing-anthropic": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 1181
 },
 "nbcnews.com/news/us-news/faa-orders-nationwide-ground-stop-departing-flights-reasons-safety-rcna609247": {
 "first": "2026-11-14",
@@ -9898,6 +9953,36 @@
 "first": "2026-12-22",
 "last": "2026-12-22",
 "max_points": 278
+},
+"news.ycombinator.com/item?id=51000903": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 833
+},
+"news.ycombinator.com/item?id=51002896": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 1250
+},
+"news.ycombinator.com/item?id=51002983": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 1248
+},
+"news.ycombinator.com/item?id=51004044": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 1241
+},
+"news.ycombinator.com/item?id=51008888": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 335
+},
+"news.ycombinator.com/item?id=51010756": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 464
 },
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
@@ -10253,6 +10338,11 @@
 "first": "2026-11-23",
 "last": "2026-11-23",
 "max_points": 277
+},
+"openrouter.ai/blog/announcements/verified-zdr": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 287
 },
 "openrouter.ai/state-of-ai/2026": {
 "first": "2026-12-09",
@@ -11178,6 +11268,11 @@
 "first": "2026-10-25",
 "last": "2026-10-25",
 "max_points": 278
+},
+"space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 821
 },
 "space.com/space-exploration/launches-spacecraft/ula-vulcan-centaur-return-to-flight-amazon-leo-internet-satellite-launch": {
 "first": "2026-11-16",
