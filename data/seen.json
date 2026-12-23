@@ -69,6 +69,11 @@
 "last": "2026-12-14",
 "max_points": 371
 },
+"adriankrebs.ch/hn-lab-sentiment": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 303
+},
 "adventofcode.com/2026": {
 "first": "2026-12-02",
 "last": "2026-12-02",
@@ -1903,6 +1908,11 @@
 "first": "2026-12-03",
 "last": "2026-12-03",
 "max_points": 303
+},
+"blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 479
 },
 "blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie": {
 "first": "2026-11-19",
@@ -7094,6 +7104,11 @@
 "last": "2026-10-24",
 "max_points": 824
 },
+"codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 177
+},
 "cohere.com/blog/concerning-behaviour-popular-open-weight-ai-model": {
 "first": "2026-10-27",
 "last": "2026-10-27",
@@ -7744,6 +7759,11 @@
 "last": "2026-11-15",
 "max_points": 473
 },
+"eieio.games/shellvetica": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 870
+},
 "elect.horse/": {
 "first": "2026-10-31",
 "last": "2026-10-31",
@@ -8034,6 +8054,11 @@
 "last": "2026-12-14",
 "max_points": 181
 },
+"garygitton.com/notes/rattle-lineage-audit": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 237
+},
 "garymarcus.substack.com/p/breaking-eli-lilly-ceo-becomes-latest": {
 "first": "2026-11-14",
 "last": "2026-11-14",
@@ -8289,6 +8314,11 @@
 "last": "2026-11-30",
 "max_points": 188
 },
+"github.com/anomalyco/blood": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 598
+},
 "github.com/anomalyco/rune": {
 "first": "2026-11-07",
 "last": "2026-11-07",
@@ -8368,6 +8398,11 @@
 "first": "2026-12-20",
 "last": "2026-12-20",
 "max_points": 353
+},
+"github.com/erfanzar/inferrex": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 293
 },
 "github.com/eslint/eslint/discussions/21626": {
 "first": "2026-12-06",
@@ -8568,6 +8603,11 @@
 "first": "2026-11-24",
 "last": "2026-11-24",
 "max_points": 205
+},
+"github.com/minimaxir/hacker-news-undocumented": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 524
 },
 "github.com/mitmproxy/mitmproxy/commit/169234499088fc2c414644a67efaed3d64ae2e3b": {
 "first": "2026-10-23",
@@ -8779,6 +8819,11 @@
 "last": "2026-11-13",
 "max_points": 140
 },
+"github.com/utmapp/UTM/releases/tag/v5.0.8": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 349
+},
 "github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md": {
 "first": "2026-12-14",
 "last": "2026-12-14",
@@ -8973,6 +9018,11 @@
 "first": "2026-11-05",
 "last": "2026-11-05",
 "max_points": 413
+},
+"huggingface.co/zai-org/GLM-5.4": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 328
 },
 "hugo0.com/micromorts": {
 "first": "2026-12-02",
@@ -9724,6 +9774,11 @@
 "last": "2026-10-21",
 "max_points": 525
 },
+"mistral.ai/pricing": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 398
+},
 "mistral.ai/products/vibe": {
 "first": "2026-12-06",
 "last": "2026-12-06",
@@ -10104,6 +10159,26 @@
 "last": "2026-12-23",
 "max_points": 464
 },
+"news.ycombinator.com/item?id=51016411": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 808
+},
+"news.ycombinator.com/item?id=51019938": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 1573
+},
+"news.ycombinator.com/item?id=51020354": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 512
+},
+"news.ycombinator.com/item?id=51027707": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 312
+},
 "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients": {
 "first": "2026-11-20",
 "last": "2026-11-20",
@@ -10189,6 +10264,11 @@
 "last": "2026-11-02",
 "max_points": 309
 },
+"notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 564
+},
 "notion.com/help/security-incident-involving-a-third-party-ai-vendor": {
 "first": "2026-11-11",
 "last": "2026-11-11",
@@ -10268,6 +10348,11 @@
 "first": "2026-11-18",
 "last": "2026-11-18",
 "max_points": 1196
+},
+"nytimes.com/2026/12/22/movies/clint-eastwood-dead.html": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 895
 },
 "nyx.net/": {
 "first": "2026-11-24",
@@ -10668,6 +10753,11 @@
 "first": "2026-11-07",
 "last": "2026-11-07",
 "max_points": 212
+},
+"platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 467
 },
 "po-ru.com/2026/10/18/why-im-no-longer-updating-this-repository": {
 "first": "2026-10-20",
@@ -11391,8 +11481,8 @@
 },
 "space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
 "first": "2026-12-23",
-"last": "2026-12-23",
-"max_points": 821
+"last": "2026-12-24",
+"max_points": 1668
 },
 "space.com/space-exploration/launches-spacecraft/ula-vulcan-centaur-return-to-flight-amazon-leo-internet-satellite-launch": {
 "first": "2026-11-16",
@@ -12138,6 +12228,11 @@
 "first": "2026-11-25",
 "last": "2026-11-25",
 "max_points": 313
+},
+"vectorware.com/blog/beating-cuda-with-ordinary-rust": {
+"first": "2026-12-24",
+"last": "2026-12-24",
+"max_points": 272
 },
 "verialabs.com/ruby2shell": {
 "first": "2026-11-20",
