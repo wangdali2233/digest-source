@@ -724,6 +724,11 @@
 "last": "2026-12-06",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c6x29g1nlr51o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-10-28",
 "last": "2026-10-28",
@@ -1444,6 +1449,11 @@
 "last": "2026-10-31",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-11",
 "last": "2026-12-11",
@@ -1547,6 +1557,11 @@
 "bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-10",
 "last": "2026-12-10",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-23",
+"last": "2026-12-23",
 "max_points": 0
 },
 "bbc.co.uk/news/live/c6zjry11v8w1t": {
@@ -6569,7 +6584,17 @@
 "last": "2026-12-23",
 "max_points": 0
 },
+"cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 0
+},
 "cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 0
+},
+"cnbc.com/2026/12/22/israel-eisenkot-trump.html": {
 "first": "2026-12-23",
 "last": "2026-12-23",
 "max_points": 0
@@ -6577,6 +6602,11 @@
 "cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html": {
 "first": "2026-12-22",
 "last": "2026-12-22",
+"max_points": 0
+},
+"cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html": {
+"first": "2026-12-23",
+"last": "2026-12-23",
 "max_points": 0
 },
 "cnbc.com/2026/12/22/nvidia-nvda-downgrade.html": {
@@ -6604,6 +6634,11 @@
 "last": "2026-12-23",
 "max_points": 0
 },
+"cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 0
+},
 "cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html": {
 "first": "2026-12-23",
 "last": "2026-12-23",
@@ -6612,6 +6647,31 @@
 "cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html": {
 "first": "2026-12-22",
 "last": "2026-12-22",
+"max_points": 0
+},
+"cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 0
+},
+"cnbc.com/2026/12/23/japan-bank-india-economy-invest.html": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 0
+},
+"cnbc.com/2026/12/23/nvidia-investment-spree-2026.html": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 0
+},
+"cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"max_points": 0
+},
+"cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html": {
+"first": "2026-12-23",
+"last": "2026-12-23",
 "max_points": 0
 },
 "cnbc.com/investingclub/2026/10/19/crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly.html": {
