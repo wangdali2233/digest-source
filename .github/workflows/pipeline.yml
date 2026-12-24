@@ -27,6 +27,8 @@ on:
     secrets:
       DEEPSEEK_API_KEY:
         required: false
+      OPENROUTER_API_KEY:
+        required: false
       SITE_DEPLOY_KEY:
         required: true
 
@@ -39,9 +41,9 @@ env:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    # 按栏目+时段分组：财经晨报和技术日报互不干扰，也不会互相取消
+    # 全局串行：多个栏目都会更新去重状态并 push 到 main，串行可避免竞争
     concurrency:
-      group: ${{ inputs.profile }}-${{ inputs.slot || 'daily' }}
+      group: digest-publish
       cancel-in-progress: false
 
     steps:
@@ -80,14 +82,26 @@ jobs:
           set -euo pipefail
           git config user.name  "digest-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add source/_posts data/seen.json
+          git add source/_posts data/seen-*.json data/seen.json
           if git diff --cached --quiet; then
             echo "无内容变更，跳过提交"
           else
             DAY="${DIGEST_DATE:-$(TZ=Asia/Shanghai date +%F)}"
             LABEL="$DIGEST_PROFILE${DIGEST_SLOT:+-$DIGEST_SLOT}"
             git commit -m "digest($LABEL): $DAY"
-            git push origin HEAD:main
+            ok=false
+            for i in 1 2 3; do
+              if git pull --rebase origin main && git push origin HEAD:main; then
+                ok=true
+                break
+              fi
+              echo "push 失败，重试($i/3)..." >&2
+              sleep 2
+            done
+            if [ "$ok" != "true" ]; then
+              echo "push 最终失败" >&2
+              exit 1
+            fi
           fi
 
       - name: 构建站点

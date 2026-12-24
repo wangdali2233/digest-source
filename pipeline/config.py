@@ -70,6 +70,9 @@ def load(profile: str = "tech", path: str | pathlib.Path | None = None, slot: st
     output["content_dir"] = str(output.get("content_dir", "source/_posts")).replace(
         "{profile}", profile
     )
+    output["state_file"] = str(output.get("state_file", "data/seen.json")).replace(
+        "{profile}", profile
+    )
     cfg["output"] = output
 
     # --- sections / sources：栏目独有 ---

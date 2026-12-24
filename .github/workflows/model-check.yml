@@ -72,6 +72,6 @@ jobs:
             echo "已有未关闭的提醒（#$existing），不重复创建"
           else
             gh issue create \
-              --title "模型清单变化（需确认 sources.toml 的 model）" \
+              --title "模型清单变化（需确认 config.toml 的 model）" \
               --body-file /tmp/body.md
           fi

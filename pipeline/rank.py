@@ -10,6 +10,7 @@ import json
 import time
 
 from . import classify, merge
+from .merge import OTHER
 
 
 def select(cfg: dict, items: list[dict], sections_cfg: list[dict], quota: dict) -> tuple[list[dict], str]:
@@ -17,18 +18,18 @@ def select(cfg: dict, items: list[dict], sections_cfg: list[dict], quota: dict) 
     strategy = str((cfg.get("profile") or {}).get("rank", "percentile"))
 
     if strategy == "llm":
-        return _llm(cfg, items, quota)
+        return _llm(cfg, items, sections_cfg, quota)
 
     weights = {src["id"]: float(src.get("weight", 0.7)) for src in cfg.get("sources", [])}
     scored = merge.score(items, weights)
     return merge.select(scored, sections_cfg, quota), "按分数选品"
 
 
-def _llm(cfg: dict, items: list[dict], quota: dict) -> tuple[list[dict], str]:
+def _llm(cfg: dict, items: list[dict], sections_cfg: list[dict], quota: dict) -> tuple[list[dict], str]:
     want = int(quota.get("daily", 6))
     creds = classify.credentials(cfg)
     if not creds:
-        return _recent(items, want), "没有模型凭据，按时间取最新"
+        return _cap_sections(_recent(items, want), sections_cfg, quota), "没有模型凭据，按时间取最新"
 
     profile, key, label = creds
     plan = classify.budget(cfg)
@@ -70,6 +71,7 @@ def _llm(cfg: dict, items: list[dict], quota: dict) -> tuple[list[dict], str]:
         picks, dup_groups = parsed
         chosen = [candidates[i] for i in picks if 0 <= i < len(candidates)]
         chosen = _ensure_diversity(chosen[:want], candidates, want)
+        chosen = _cap_sections(chosen, sections_cfg, quota)
         return chosen, (
             f"模型选品（{label}）：{len(candidates)} 条候选挑 {len(chosen)} 条，"
             f"来源 {len({x['source'] for x in chosen})} 个，"
@@ -77,7 +79,28 @@ def _llm(cfg: dict, items: list[dict], quota: dict) -> tuple[list[dict], str]:
         )
 
     reason = f"{type(last).__name__}：{str(last)[:120]}" if last else "未知原因"
-    return _recent(items, want), f"模型选品失败（{reason}），按时间取最新"
+    return _cap_sections(_recent(items, want), sections_cfg, quota), f"模型选品失败（{reason}），按时间取最新"
+
+
+def _cap_sections(items: list[dict], sections_cfg: list[dict], quota: dict) -> list[dict]:
+    """按分节配额做兜底裁剪（保留原有顺序）。LLM 选品也应遵守 profile 配额。"""
+    per_section = int(quota.get("per_section", quota.get("daily", len(items))))
+    other_cap = int(quota.get("max_other", per_section))
+    known = {s["id"] for s in sections_cfg}
+    counts: dict[str, int] = {}
+    out = []
+    for item in items:
+        sec = item.get("section") or OTHER
+        if sec not in known:
+            sec = OTHER
+        cap = other_cap if sec == OTHER else per_section
+        if counts.get(sec, 0) >= cap:
+            continue
+        counts[sec] = counts.get(sec, 0) + 1
+        out.append(item)
+        if len(out) >= int(quota.get("daily", len(out))):
+            break
+    return out
 
 
 def _ensure_diversity(chosen: list[dict], candidates: list[dict], want: int) -> list[dict]:

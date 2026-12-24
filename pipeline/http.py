@@ -6,15 +6,60 @@
 
 from __future__ import annotations
 
+import ipaddress
 import json
 import pathlib
+import socket
 import urllib.error
+import urllib.parse
 import urllib.request
 
 from .config import ROOT
 
 CACHE_DIR = ROOT / "data" / "cache"
 UA = "digest-bot/1.0 (+https://github.com/wangdali2233/digest-source)"
+MAX_BYTES = 2_000_000
+
+
+def _is_blocked_ip(ip: str) -> bool:
+    addr = ipaddress.ip_address(ip)
+    return (
+        addr.is_private
+        or addr.is_loopback
+        or addr.is_link_local
+        or addr.is_multicast
+        or addr.is_reserved
+        or addr.is_unspecified
+    )
+
+
+def validate_url(url: str) -> str:
+    """只允许公网 http(s) URL，阻断 file:// 与内网/本机地址（基础 SSRF 防护）。"""
+    parts = urllib.parse.urlsplit((url or "").strip())
+    scheme = (parts.scheme or "").lower()
+    if scheme not in {"http", "https"}:
+        raise ValueError(f"不允许的 URL scheme: {scheme!r}")
+    host = parts.hostname
+    if not host:
+        raise ValueError("URL 缺少主机名")
+    host_l = host.lower()
+    if host_l in {"localhost"} or host_l.endswith(".localhost") or host_l.endswith(".local"):
+        raise ValueError(f"不允许的主机名: {host}")
+    try:
+        infos = socket.getaddrinfo(host, parts.port or (443 if scheme == "https" else 80), type=socket.SOCK_STREAM)
+    except socket.gaierror as exc:
+        raise ValueError(f"无法解析主机名: {host}") from exc
+    for info in infos:
+        ip = info[4][0]
+        if _is_blocked_ip(ip):
+            raise ValueError(f"不允许访问内网/本机地址: {host} -> {ip}")
+    return url
+
+
+class _SafeRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        validate_url(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
 def _cache_path(key: str) -> pathlib.Path:
@@ -22,7 +67,14 @@ def _cache_path(key: str) -> pathlib.Path:
     return CACHE_DIR / f"{safe}.json"
 
 
-def get(url: str, cache_key: str | None = None, timeout: int = 25, ua: str | None = None) -> bytes:
+def get(
+    url: str,
+    cache_key: str | None = None,
+    timeout: int = 25,
+    ua: str | None = None,
+    max_bytes: int = MAX_BYTES,
+) -> bytes:
+    validate_url(url)
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
     cached: dict = {}
@@ -42,8 +94,11 @@ def get(url: str, cache_key: str | None = None, timeout: int = 25, ua: str | Non
 
     req = urllib.request.Request(url, headers=headers)
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            body = resp.read()
+        opener = urllib.request.build_opener(_SafeRedirect)
+        with opener.open(req, timeout=timeout) as resp:
+            body = resp.read(max_bytes + 1)
+            if len(body) > max_bytes:
+                raise ValueError(f"响应超过大小上限 {max_bytes} bytes: {url}")
             if cache_key:
                 _cache_path(cache_key).write_text(
                     json.dumps(

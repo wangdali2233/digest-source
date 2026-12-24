@@ -20,7 +20,7 @@ import re
 import time
 import urllib.request
 
-from . import classify
+from . import classify, http
 
 UA = "digest-bot/1.0 (+https://github.com/wangdali2233/digest-source)"
 
@@ -96,10 +96,12 @@ def extract_text(html: str, limit: int = 1200) -> str:
 
 
 def fetch_article(url: str, timeout: int, max_bytes: int) -> str | None:
+    http.validate_url(url)
     request = urllib.request.Request(
         url, headers={"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,*/*"}
     )
-    with urllib.request.urlopen(request, timeout=timeout) as resp:
+    opener = urllib.request.build_opener(http._SafeRedirect)
+    with opener.open(request, timeout=timeout) as resp:
         ctype = (resp.headers.get("Content-Type") or "").lower()
         if ctype and "html" not in ctype and "text" not in ctype:
             return None
@@ -154,7 +156,7 @@ def _build_prompt(
         "5. k 是该条标题的前 8 个字符（原样照抄，不要改写），用于校验编号有没有对错",
     ]
     if rules:
-        lines.append(f"5. {rules}")
+        lines.append(f"6. {rules}")
     lines += ["", "条目："]
     for index, item in enumerate(items):
         lines.append(f'{index}. 标题：{item["title"]}')

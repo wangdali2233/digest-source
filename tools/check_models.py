@@ -87,7 +87,7 @@ def to_markdown(report: dict) -> str:
         "当前可用：",
         *[f"- `{m}`" for m in report["current"]],
         "",
-        f"配置在 `sources.toml` 的 `[llm] model`，当前值 `{report['configured']}`。",
+        f"配置在 `config.toml` 的 `[llm.<provider>] model`（或全局 `[llm]`），当前值 `{report['configured']}`。",
         "原则：继续选**低价档**（`-flash`），除非分类质量明显不够用。",
     ]
     return "\n".join(lines)
@@ -151,7 +151,7 @@ def main(argv: list[str] | None = None) -> int:
         print("上次快照  :", ", ".join(report["previous"]) or "（无）")
         print("当前可用  :", ", ".join(current))
         if report["configured_missing"]:
-            print("!! 配置的模型不在列表里，需要更新 sources.toml")
+            print("!! 配置的模型不在列表里，需要更新 config.toml")
         print("判定:", "有变化" if changed else "无变化")
 
     return 2 if changed else 0

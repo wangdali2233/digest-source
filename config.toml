@@ -11,7 +11,8 @@ window_guard_minutes = 5   # 窗口右边界之后至少过几分钟才允许出
 [output]
 # 每个栏目一个子目录，避免同一天文件名相撞
 content_dir = "source/_posts/{profile}"
-state_file = "data/seen.json"
+# 去重状态按栏目隔离（{profile} 占位符），避免跨栏目互相抑制/竞争
+state_file = "data/seen-{profile}.json"
 
 # 受控词表（核心层，所有栏目共用）：模型只能从这里选标签。
 # 栏目可以在 profiles/*.toml 的 [tags].extra 里追加自己的词。

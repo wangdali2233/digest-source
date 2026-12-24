@@ -42,19 +42,18 @@ pipeline/
   __main__.py   CLI：串起整条流水线
   config.py     加载 global + profile 并合并
   rank.py       选品策略：percentile / llm
-  config.py     sources.toml 加载
   http.py       带 ETag 条件请求的极简客户端
   fetch.py      hn_algolia / rss 两种抓取器
   normalize.py  URL 归一化、标题分词、Jaccard
   merge.py      归一化 → 去重 → 打分 → 选品
   render.py     → Markdown
-  state.py      data/seen.json 跨天去重
+  state.py      data/seen-{profile}.json 跨天去重
 source/_posts/tech/2026/10/19.md              每天一篇，文件名只留「日」
 source/_posts/finance/2026/10/20-morning.md   每天两篇，带时段后缀
   tags/         标签页（type: tags）
   archives/     归档页（type: archives）
 data/
-  seen.json     已收录链接的指纹与首末出现日期
+  seen-{profile}.json  已收录链接的指纹与首末出现日期（按栏目隔离）
   fixtures/     离线演示数据
 _config.yml     站点配置（标题「每日信息」）
 _config.next.yml  主题（NexT）配置
@@ -184,12 +183,12 @@ key_env  = "DEEPSEEK_API_KEY"
 发布由服务器上的对账巡检触发（每 10 分钟），不依赖 GitHub 的定时任务——
 后者实测延迟达 8 小时以上。巡检落在什么时段就按什么时段算预算；手动触发也一样。
 日志里会打印 `LLM 分类（deepseek-chat，高峰省流，max_tokens=800）` 或 `（…，错峰，…）`。
-配置在 `sources.toml` 的 `[llm.budget]`。
+配置在 `config.toml` 的 `[llm.budget]`。
 
 ### 标签：受控词表
 
 分类之外，同一次调用还会给每条打 **1–3 个标签**，但**只能从受控词表里选**
-（`sources.toml` 的 `[tags] vocab`，现在 24 个词）。
+（`config.toml` 的 `[tags] vocab`，现在 24 个词）。
 
 为什么要受控：自由打标会立刻退化——`M3.1`、`gsbase`、`Apple Silicon` 这类词每天新增几十个，
 标签页会变成几百个只含一条内容的碎页。词表外的一律丢弃，大小写归一，去重后取前 3 个。
@@ -250,9 +249,9 @@ DIGEST_LLM_FAKE=data/fixtures/llm_fake.json \
 
 ## 已知限制
 
-- **目前只启用 Hacker News 一个源**。加 RSS 源的方式见 `sources.toml` 末尾的注释。
+- **源按栏目配置**（`profiles/*.toml`）：技术栏默认使用 Hacker News；财经栏使用多家官方/媒体 RSS 源。新增源可在对应 profile 的 `[[sources]]` 中添加。
 - **分类优先走 LLM**，没配 key 时退回关键词 + 域名（单源实测约 64% 会落进「其他」，
-  所以 `max_other` 放宽到 4）。
+  所以各栏目按实际情况设置 `max_other`）。
 - **摘要有赖于 LLM**。没配 key 时只有标题和元信息，`summary` 字段为空。
 - **每天只采集一次**。HN 用 Algolia 的全天窗口查询兜底；若 RSS 源日更量超过 feed 容量，
   需要加一个只做采集、写 `data/raw/` 的高频 workflow。

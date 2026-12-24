@@ -4,7 +4,7 @@
 --------
 * 一次请求搞定全部候选，不做 per-item 调用（成本与延迟都在一个量级内）。
 * 只认「OpenAI 兼容端点」这一种协议，端点/模型/密钥变量名全部可配，
-  换服务商只改 sources.toml 三行，不动代码。
+  换服务商只改 config.toml 里的 [llm] 配置，不动代码。
 * 任何失败都不抛错、不阻断构建——分类是增强，不是依赖。
 * 输出必须能被严格校验：分节 id 不在表里就丢弃，摘要超长就丢弃。
 """
@@ -25,7 +25,7 @@ LAST_USAGE: dict = {}
 EXAMPLE = '{"items":[{"i":0,"section":"ai","tags":["ai","llm"],"summary":"模型发布，上下文扩到 1M"}]}'
 
 # 默认指向 DeepSeek。任何 OpenAI 兼容服务（Moonshot / 智谱 / 硅基流动 / 自建 vLLM）
-# 都能通过 sources.toml 的 [llm] 覆盖这三个值
+# 都能通过 config.toml 的 [llm] 覆盖这三个值
 DEFAULTS = {
     "endpoint": "https://api.deepseek.com/chat/completions",
     "model": "deepseek-chat",
