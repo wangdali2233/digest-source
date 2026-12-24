@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Senate approves AI chip export control bills amid Nvidia scandal, sends to House](<https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html>)
-2. [Anthropic to block Claude from being used to pretrain new AI models](<https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html>)
-3. [Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it](<https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html>)
+1. [Senate approves AI chip export control bills amid Nvidia scandal, sends to House](<https://www.cnbc.com/amp/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html>)
+2. [Anthropic to block Claude from being used to pretrain new AI models](<https://www.cnbc.com/amp/2026/12/20/anthropic-ai-claude.html>)
+3. [Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it](<https://www.cnbc.com/amp/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027](<https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html>)
+### [Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027](<https://www.cnbc.com/amp/2026/12/20/dividend-stocks-to-watch-2027.html>)
 
 cnbc.com · CNBC
 
@@ -30,7 +30,7 @@ Dividend stocks outperformed the S&P 500 this year with higher returns and incom
 
 ## 公司
 
-### [New Berkshire buys push its Delta stake above 10%](<https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html>)
+### [New Berkshire buys push its Delta stake above 10%](<https://www.cnbc.com/amp/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html>)
 
 cnbc.com · CNBC
 
@@ -40,7 +40,7 @@ Berkshire increased its Delta Air Lines stake to over 10%, triggering SEC report
 
 ## 政策与监管
 
-### [Senate approves AI chip export control bills amid Nvidia scandal, sends to House](<https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html>)
+### [Senate approves AI chip export control bills amid Nvidia scandal, sends to House](<https://www.cnbc.com/amp/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html>)
 
 cnbc.com · CNBC
 
@@ -48,7 +48,7 @@ Senate passed export control bills targeting China's AI chip access amid Nvidia 
 
 `#policy` `#regulation`
 
-### [Anthropic to block Claude from being used to pretrain new AI models](<https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html>)
+### [Anthropic to block Claude from being used to pretrain new AI models](<https://www.cnbc.com/amp/2026/12/20/anthropic-ai-claude.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ Anthropic will block Claude from pretraining new AI models to prevent unsafe adv
 
 `#policy` `#regulation`
 
-### [Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says](<https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html>)
+### [Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says](<https://www.cnbc.com/amp/2026/12/20/houthis-strike-saudi-gas-company.html>)
 
 cnbc.com · CNBC
 
@@ -74,7 +74,7 @@ Iran banned GTA 6 sales due to violence, nudity, and sexual content deemed unsui
 
 ## 其他
 
-### [Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it](<https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html>)
+### [Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it](<https://www.cnbc.com/amp/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html>)
 
 cnbc.com · CNBC
 

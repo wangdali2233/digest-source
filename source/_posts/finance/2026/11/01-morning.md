@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Qatari mediators held talks in Tehran aimed at restarting direct U.S.-Iran negotiations, source says](<https://www.cnbc.com/2026/10/31/qatar-iran-us-talks-mediation.html>)
-2. [Trump promised to slash energy costs  — but gasoline, diesel and jet fuel all soared instead](<https://www.cnbc.com/2026/10/31/trump-gas-diesel-price-midterm-election.html>)
-3. [Berkshire ekes out some new highs, but October rally stalls](<https://www.cnbc.com/2026/10/31/berkshire-ekes-out-some-new-highs-but-october-rally-stalls.html>)
+1. [Qatari mediators held talks in Tehran aimed at restarting direct U.S.-Iran negotiations, source says](<https://www.cnbc.com/amp/2026/10/31/qatar-iran-us-talks-mediation.html>)
+2. [Trump promised to slash energy costs  — but gasoline, diesel and jet fuel all soared instead](<https://www.cnbc.com/amp/2026/10/31/trump-gas-diesel-price-midterm-election.html>)
+3. [Berkshire ekes out some new highs, but October rally stalls](<https://www.cnbc.com/amp/2026/10/31/berkshire-ekes-out-some-new-highs-but-october-rally-stalls.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Trump promised to slash energy costs  — but gasoline, diesel and jet fuel all soared instead](<https://www.cnbc.com/2026/10/31/trump-gas-diesel-price-midterm-election.html>)
+### [Trump promised to slash energy costs  — but gasoline, diesel and jet fuel all soared instead](<https://www.cnbc.com/amp/2026/10/31/trump-gas-diesel-price-midterm-election.html>)
 
 cnbc.com · CNBC
 
@@ -30,7 +30,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Berkshire ekes out some new highs, but October rally stalls](<https://www.cnbc.com/2026/10/31/berkshire-ekes-out-some-new-highs-but-october-rally-stalls.html>)
+### [Berkshire ekes out some new highs, but October rally stalls](<https://www.cnbc.com/amp/2026/10/31/berkshire-ekes-out-some-new-highs-but-october-rally-stalls.html>)
 
 cnbc.com · CNBC
 
@@ -48,7 +48,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Anthropic's path to the Nasdaq just got a lot bumpier](<https://www.cnbc.com/2026/10/31/anthropic-ipo-ai-spending.html>)
+### [Anthropic's path to the Nasdaq just got a lot bumpier](<https://www.cnbc.com/amp/2026/10/31/anthropic-ipo-ai-spending.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ Anthropic提交IPO招股书当周，微软谷歌亚马逊等大厂财报引发AI
 
 `#business` `#startup`
 
-### [Automakers like Rivian and Ford are ‘democratizing 3D printing’ to reduce costs and increase speed](<https://www.cnbc.com/2026/10/31/automakers-3d-printing-ford-rivian-gm.html>)
+### [Automakers like Rivian and Ford are ‘democratizing 3D printing’ to reduce costs and increase speed](<https://www.cnbc.com/amp/2026/10/31/automakers-3d-printing-ford-rivian-gm.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ Lindsey Carter凭2万美元信用卡债务创业，如今公司年销售额突�
 
 `#business` `#startup`
 
-### [OpenAI pares fundraising goal, now seeking up to $20 billion in latest round](<https://www.cnbc.com/2026/10/31/openai-fundraising-20-billion-valuation.html>)
+### [OpenAI pares fundraising goal, now seeking up to $20 billion in latest round](<https://www.cnbc.com/amp/2026/10/31/openai-fundraising-20-billion-valuation.html>)
 
 cnbc.com · CNBC
 
@@ -82,7 +82,7 @@ OpenAI将募资目标从30亿美元削减至20亿美元，募资进程受阻，�
 
 ## 政策与监管
 
-### [Qatari mediators held talks in Tehran aimed at restarting direct U.S.-Iran negotiations, source says](<https://www.cnbc.com/2026/10/31/qatar-iran-us-talks-mediation.html>)
+### [Qatari mediators held talks in Tehran aimed at restarting direct U.S.-Iran negotiations, source says](<https://www.cnbc.com/amp/2026/10/31/qatar-iran-us-talks-mediation.html>)
 
 cnbc.com · CNBC
 
@@ -90,7 +90,7 @@ cnbc.com · CNBC
 
 `#policy` `#regulation`
 
-### [‘Pop-up’ super PACs pour $637 million into 2026 midterm races](<https://www.cnbc.com/2026/10/31/2026-midterm-election-super-pacs-donor-disclosure.html>)
+### [‘Pop-up’ super PACs pour $637 million into 2026 midterm races](<https://www.cnbc.com/amp/2026/10/31/2026-midterm-election-super-pacs-donor-disclosure.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ cnbc.com · CNBC
 
 `#policy` `#regulation`
 
-### [Binance, crypto and hacks: What to know about keeping coin safe as cyber criminals advance](<https://www.cnbc.com/2026/10/31/binance-crypto-hack-safety.html>)
+### [Binance, crypto and hacks: What to know about keeping coin safe as cyber criminals advance](<https://www.cnbc.com/amp/2026/10/31/binance-crypto-hack-safety.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ cnbc.com · CNBC
 
 `#security` `#regulation`
 
-### [Automatic 401(k) rollovers reduce cash-outs, research finds — but few accounts reach new employer plans](<https://www.cnbc.com/2026/10/31/401k-cash-outs-automatic-rollovers.html>)
+### [Automatic 401(k) rollovers reduce cash-outs, research finds — but few accounts reach new employer plans](<https://www.cnbc.com/amp/2026/10/31/401k-cash-outs-automatic-rollovers.html>)
 
 cnbc.com · CNBC
 
@@ -116,7 +116,7 @@ Vanguard研究显示，自动401(k)转移机制使低额账户现金退出比例
 
 ## 其他
 
-### [How to start an art collection on any budget](<https://www.cnbc.com/2026/10/31/how-to-invest-in-art-collecting.html>)
+### [How to start an art collection on any budget](<https://www.cnbc.com/amp/2026/10/31/how-to-invest-in-art-collecting.html>)
 
 cnbc.com · CNBC
 

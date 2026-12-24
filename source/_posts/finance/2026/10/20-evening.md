@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [U.S. bans DeepSeek from government agency systems amid AI rift with China](<https://www.cnbc.com/2026/10/20/us-deepseek-federal-agency-ban.html>)
-2. [Bank Indonesia faces mounting pressure to hike after MSCI threat fuels market rout](<https://www.cnbc.com/2026/10/20/indonesia-msci-inflation-interest-rate-.html>)
-3. [Copper is outshining gold this year. Investors say the rally can survive an AI correction](<https://www.cnbc.com/2026/10/20/copper-prices-ai-spending-demand.html>)
+1. [U.S. bans DeepSeek from government agency systems amid AI rift with China](<https://www.cnbc.com/amp/2026/10/20/us-deepseek-federal-agency-ban.html>)
+2. [Bank Indonesia faces mounting pressure to hike after MSCI threat fuels market rout](<https://www.cnbc.com/amp/2026/10/20/indonesia-msci-inflation-interest-rate-.html>)
+3. [Copper is outshining gold this year. Investors say the rally can survive an AI correction](<https://www.cnbc.com/amp/2026/10/20/copper-prices-ai-spending-demand.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Bank Indonesia faces mounting pressure to hike after MSCI threat fuels market rout](<https://www.cnbc.com/2026/10/20/indonesia-msci-inflation-interest-rate-.html>)
+### [Bank Indonesia faces mounting pressure to hike after MSCI threat fuels market rout](<https://www.cnbc.com/amp/2026/10/20/indonesia-msci-inflation-interest-rate-.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ MSCI警告引发市场抛售后，印尼央行面临加息压力。
 
 `#cbank` `#rates` `#fx`
 
-### [The world’s finance chiefs see new risks — and less China angst](<https://www.cnbc.com/2026/10/20/imf-debt-yields-russia-china-takeaway-.html>)
+### [The world’s finance chiefs see new risks — and less China angst](<https://www.cnbc.com/amp/2026/10/20/imf-debt-yields-russia-china-takeaway-.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ ecb.europa.eu · 欧洲央行
 
 ## 市场
 
-### [Copper is outshining gold this year. Investors say the rally can survive an AI correction](<https://www.cnbc.com/2026/10/20/copper-prices-ai-spending-demand.html>)
+### [Copper is outshining gold this year. Investors say the rally can survive an AI correction](<https://www.cnbc.com/amp/2026/10/20/copper-prices-ai-spending-demand.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 `#commodities`
 
-### [Stock investors are ready to move on from the AI rout. Credit investors are not](<https://www.cnbc.com/2026/10/19/coreweave-oracle-ai-credit-stress.html>)
+### [Stock investors are ready to move on from the AI rout. Credit investors are not](<https://www.cnbc.com/amp/2026/10/19/coreweave-oracle-ai-credit-stress.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ cnbc.com · CNBC
 
 `#earnings`
 
-### ['Cannot play hide and seek': Minister's warning over haze sends Singapore agricultural stocks lower](<https://www.cnbc.com/2026/10/20/singapore-haze-shanmugam-indonesia-malaysia.html>)
+### ['Cannot play hide and seek': Minister's warning over haze sends Singapore agricultural stocks lower](<https://www.cnbc.com/amp/2026/10/20/singapore-haze-shanmugam-indonesia-malaysia.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ cnbc.com · CNBC
 
 `#regulation`
 
-### [Saudi Arabia postpones big investor conference to 2027 as Iran-backed Houthis escalate attacks on kingdom](<https://www.cnbc.com/2026/10/19/saudi-arabia-postpones-fii-investor-conference-to-2027.html>)
+### [Saudi Arabia postpones big investor conference to 2027 as Iran-backed Houthis escalate attacks on kingdom](<https://www.cnbc.com/amp/2026/10/19/saudi-arabia-postpones-fii-investor-conference-to-2027.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [BlackRock, GIC among investors chasing Indian telecom major Jio's IPO as anchor bids top $26 billion](<https://www.cnbc.com/2026/10/20/jio-ipo-gic-blackrock-.html>)
+### [BlackRock, GIC among investors chasing Indian telecom major Jio's IPO as anchor bids top $26 billion](<https://www.cnbc.com/amp/2026/10/20/jio-ipo-gic-blackrock-.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [Apple announces product launch event for Oct. 28. Analysts expect touchscreen laptop](<https://www.cnbc.com/2026/10/19/apple-product-launch-event-oct-28-analysts-expect-touchscreen-laptop.html>)
+### [Apple announces product launch event for Oct. 28. Analysts expect touchscreen laptop](<https://www.cnbc.com/amp/2026/10/19/apple-product-launch-event-oct-28-analysts-expect-touchscreen-laptop.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ cnbc.com · CNBC
 
 `#hardware` `#release`
 
-### [‘Open your doors for AI’: German chancellor urges businesses to embrace AI as Nvidia announces new investments](<https://www.cnbc.com/2026/10/20/german-chancellor-urges-businesses-to-embrace-ai.html>)
+### [‘Open your doors for AI’: German chancellor urges businesses to embrace AI as Nvidia announces new investments](<https://www.cnbc.com/amp/2026/10/20/german-chancellor-urges-businesses-to-embrace-ai.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [U.S. bans DeepSeek from government agency systems amid AI rift with China](<https://www.cnbc.com/2026/10/20/us-deepseek-federal-agency-ban.html>)
+### [U.S. bans DeepSeek from government agency systems amid AI rift with China](<https://www.cnbc.com/amp/2026/10/20/us-deepseek-federal-agency-ban.html>)
 
 cnbc.com · CNBC
 

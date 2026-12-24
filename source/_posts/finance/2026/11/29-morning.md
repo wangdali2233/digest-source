@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [The Iran war could shatter rising expectations of surplus oil supply in coming months](<https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html>)
-2. [U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls](<https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html>)
-3. [AI data center boom strains construction labor across the U.S.](<https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html>)
+1. [The Iran war could shatter rising expectations of surplus oil supply in coming months](<https://www.cnbc.com/amp/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html>)
+2. [U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls](<https://www.cnbc.com/amp/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html>)
+3. [AI data center boom strains construction labor across the U.S.](<https://www.cnbc.com/amp/2026/11/28/ai-data-center-construction-worker-shortage-texas.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [The Iran war could shatter rising expectations of surplus oil supply in coming months](<https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html>)
+### [The Iran war could shatter rising expectations of surplus oil supply in coming months](<https://www.cnbc.com/amp/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ Crude oil prices dropped sharply in November as Middle East export recovery crea
 
 `#cbank` `#fx` `#commodities`
 
-### [U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls](<https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html>)
+### [U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls](<https://www.cnbc.com/amp/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ U.S. Central Command denied Iranian claims about the USS Abraham Lincoln strike 
 
 `#cbank` `#fx` `#commodities`
 
-### [Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%](<https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html>)
+### [Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%](<https://www.cnbc.com/amp/2026/11/28/trump-world-liberty-wlfi-token-binance.html>)
 
 cnbc.com · CNBC
 
@@ -52,7 +52,7 @@ Poundland's closure in a former mining town is a significant loss for the local 
 
 ## 公司
 
-### [AI data center boom strains construction labor across the U.S.](<https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html>)
+### [AI data center boom strains construction labor across the U.S.](<https://www.cnbc.com/amp/2026/11/28/ai-data-center-construction-worker-shortage-texas.html>)
 
 cnbc.com · CNBC
 
@@ -60,7 +60,7 @@ A nationwide shortage of skilled construction workers, including electricians an
 
 `#policy` `#rates`
 
-### [Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims](<https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html>)
+### [Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims](<https://www.cnbc.com/amp/2026/11/28/berkshire-utility-wildfire-claims.html>)
 
 cnbc.com · CNBC
 
@@ -68,7 +68,7 @@ Oregon's Supreme Court will review a 2023 jury verdict awarding over $1 billion 
 
 `#policy` `#rates`
 
-### [He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn](<https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html>)
+### [He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn](<https://www.cnbc.com/amp/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html>)
 
 cnbc.com · CNBC
 

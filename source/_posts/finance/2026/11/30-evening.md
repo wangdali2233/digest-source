@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [China's factory activity contracts for a second month in November as economy falters](<https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html>)
-2. [Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations](<https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html>)
-3. [Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting](<https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html>)
+1. [China's factory activity contracts for a second month in November as economy falters](<https://www.cnbc.com/amp/2026/11/30/china-economy-pmi-october-.html>)
+2. [Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations](<https://www.cnbc.com/amp/2026/11/30/japan-inflation-boj-kazuo-ueda.html>)
+3. [Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting](<https://www.cnbc.com/amp/2026/11/30/oil-prices-brent-wti-opec-iran-war.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [China's factory activity contracts for a second month in November as economy falters](<https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html>)
+### [China's factory activity contracts for a second month in November as economy falters](<https://www.cnbc.com/amp/2026/11/30/china-economy-pmi-october-.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#trade` `#inflation`
 
-### [Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations](<https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html>)
+### [Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations](<https://www.cnbc.com/amp/2026/11/30/japan-inflation-boj-kazuo-ueda.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#inflation` `#rates`
 
-### [Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting](<https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html>)
+### [Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting](<https://www.cnbc.com/amp/2026/11/30/oil-prices-brent-wti-opec-iran-war.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing](<https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html>)
+### [Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing](<https://www.cnbc.com/amp/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 `#startup`
 
-### [Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets](<https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html>)
+### [Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets](<https://www.cnbc.com/amp/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html>)
 
 cnbc.com · CNBC
 
@@ -74,7 +74,7 @@ Sakana AI CEO称基础模型是最快贬值资产
 
 ## 政策与监管
 
-### [China-U.S. AI gap could widen as Washington cracks down on chip access](<https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html>)
+### [China-U.S. AI gap could widen as Washington cracks down on chip access](<https://www.cnbc.com/amp/2026/11/30/us-chip-curbs-china-ai-models.html>)
 
 cnbc.com · CNBC
 
@@ -90,7 +90,7 @@ bbc.co.uk · BBC 商业
 
 `#policy`
 
-### [Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election](<https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html>)
+### [Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election](<https://www.cnbc.com/amp/2026/11/30/spain-election-feijoo-sanchez.html>)
 
 cnbc.com · CNBC
 
@@ -100,7 +100,7 @@ cnbc.com · CNBC
 
 ## 其他
 
-### [North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report](<https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html>)
+### [North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report](<https://www.cnbc.com/amp/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html>)
 
 cnbc.com · CNBC
 

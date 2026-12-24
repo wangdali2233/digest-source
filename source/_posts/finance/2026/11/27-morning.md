@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Spain’s Pablo Hernández de Cos set to lead European Central Bank](<https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html>)
-2. [Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher](<https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html>)
+1. [Spain’s Pablo Hernández de Cos set to lead European Central Bank](<https://www.cnbc.com/amp/2026/11/26/pablo-hernandez-de-cos-ecb-president.html>)
+2. [Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher](<https://www.cnbc.com/amp/2026/11/26/trump-gdp-revision-investigation.html>)
 3. [Norse Atlantic suspends all flights as it faces potential collapse](<https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_medium=RSS&at_campaign=rss>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Spain’s Pablo Hernández de Cos set to lead European Central Bank](<https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html>)
+### [Spain’s Pablo Hernández de Cos set to lead European Central Bank](<https://www.cnbc.com/amp/2026/11/26/pablo-hernandez-de-cos-ecb-president.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ Pablo Hernández de Cos will succeed Lagarde as ECB president after political ba
 
 `#cbank`
 
-### [Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher](<https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html>)
+### [Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher](<https://www.cnbc.com/amp/2026/11/26/trump-gdp-revision-investigation.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ ECB officials noted rising energy prices and debt‑financed AI investment risks
 
 ## 市场
 
-### [Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs](<https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html>)
+### [Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs](<https://www.cnbc.com/amp/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ Nvidia's sharp stock swings highlight the volatility risk of single‑stock leve
 
 `#earnings` `#business`
 
-### [Latin America has the copper and energy the AI build-out needs. Infrastructure is the test](<https://www.cnbc.com/2026/11/26/latin-america-copper-energy-ai-investment.html>)
+### [Latin America has the copper and energy the AI build-out needs. Infrastructure is the test](<https://www.cnbc.com/amp/2026/11/26/latin-america-copper-energy-ai-investment.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ Norse Atlantic halted all flights due to a severe financial crisis and possible 
 
 `#business`
 
-### [Switzerland’s biggest bank set for showdown with lawmakers as capital fight intensifies amid crisis planning](<https://www.cnbc.com/2026/11/26/ubs-swiss-capital-rules-finma-crisis-plan.html>)
+### [Switzerland’s biggest bank set for showdown with lawmakers as capital fight intensifies amid crisis planning](<https://www.cnbc.com/amp/2026/11/26/ubs-swiss-capital-rules-finma-crisis-plan.html>)
 
 cnbc.com · CNBC
 
@@ -116,7 +116,7 @@ UK plans require drivers over 70 to undergo eye tests every three years or lose 
 
 ## 其他
 
-### [Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify](<https://www.cnbc.com/2026/11/26/trump-nato-rutte-russia-ukraine-war.html>)
+### [Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify](<https://www.cnbc.com/amp/2026/11/26/trump-nato-rutte-russia-ukraine-war.html>)
 
 cnbc.com · CNBC
 

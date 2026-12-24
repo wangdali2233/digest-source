@@ -13,8 +13,8 @@ comments: false
 ## 今日要点
 
 1. [Interest rates hiked to 4% in first increase in over three years](<https://www.bbc.co.uk/news/articles/ck5ynw45jrgqo?at_medium=RSS&at_campaign=rss>)
-2. [Here's what the Democratic election rout could mean for the U.S. economy](<https://www.cnbc.com/2026/11/05/emocratic-midterm-economy.html>)
-3. [What Wall Street billionaires are saying about Democrats' midterm sweep](<https://www.cnbc.com/2026/11/04/billionaires-musk-branson-democrats-midterms-ai-wall-street.html>)
+2. [Here's what the Democratic election rout could mean for the U.S. economy](<https://www.cnbc.com/amp/2026/11/05/emocratic-midterm-economy.html>)
+3. [What Wall Street billionaires are saying about Democrats' midterm sweep](<https://www.cnbc.com/amp/2026/11/04/billionaires-musk-branson-democrats-midterms-ai-wall-street.html>)
 
 <!-- more -->
 
@@ -28,7 +28,7 @@ bbc.co.uk · BBC 商业
 
 `#rates` `#cbank` `#inflation`
 
-### [Here's what the Democratic election rout could mean for the U.S. economy](<https://www.cnbc.com/2026/11/05/emocratic-midterm-economy.html>)
+### [Here's what the Democratic election rout could mean for the U.S. economy](<https://www.cnbc.com/amp/2026/11/05/emocratic-midterm-economy.html>)
 
 cnbc.com · CNBC
 
@@ -60,7 +60,7 @@ ecb.europa.eu · 欧洲央行
 
 `#cbank` `#fx` `#policy`
 
-### [Voters say the economy drove them to the polls — and blame Trump for their troubles](<https://www.cnbc.com/2026/11/04/2026-midterms-trump-economy-iran-war.html>)
+### [Voters say the economy drove them to the polls — and blame Trump for their troubles](<https://www.cnbc.com/amp/2026/11/04/2026-midterms-trump-economy-iran-war.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [What Wall Street billionaires are saying about Democrats' midterm sweep](<https://www.cnbc.com/2026/11/04/billionaires-musk-branson-democrats-midterms-ai-wall-street.html>)
+### [What Wall Street billionaires are saying about Democrats' midterm sweep](<https://www.cnbc.com/amp/2026/11/04/billionaires-musk-branson-democrats-midterms-ai-wall-street.html>)
 
 cnbc.com · CNBC
 
@@ -78,7 +78,7 @@ cnbc.com · CNBC
 
 `#business` `#fx` `#commodities`
 
-### [Wall Street's fear gauge surges the most since April. Why traders think it should be even higher](<https://www.cnbc.com/2026/11/05/wall-streets-fear-gauge-surges-the-most-since-april-why-traders-think-it-should-be-even-higher.html>)
+### [Wall Street's fear gauge surges the most since April. Why traders think it should be even higher](<https://www.cnbc.com/amp/2026/11/05/wall-streets-fear-gauge-surges-the-most-since-april-why-traders-think-it-should-be-even-higher.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Democratic sweep puts crypto on defensive in Washington](<https://www.cnbc.com/2026/11/05/crypto-midterms-democrats-clarity-act.html>)
+### [Democratic sweep puts crypto on defensive in Washington](<https://www.cnbc.com/amp/2026/11/05/crypto-midterms-democrats-clarity-act.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ cnbc.com · CNBC
 
 `#regulation` `#policy`
 
-### [California’s billionaire tax faces defeat, but Democrats plan higher taxes on the wealthy](<https://www.cnbc.com/2026/11/05/as-california-billionaire-tax-fizzles-democrats-plan-taxes-on-wealthy.html>)
+### [California’s billionaire tax faces defeat, but Democrats plan higher taxes on the wealthy](<https://www.cnbc.com/amp/2026/11/05/as-california-billionaire-tax-fizzles-democrats-plan-taxes-on-wealthy.html>)
 
 cnbc.com · CNBC
 
@@ -104,7 +104,7 @@ cnbc.com · CNBC
 
 `#policy` `#regulation` `#business`
 
-### [Three tax proposals targeting the rich that the new Congress could revive](<https://www.cnbc.com/2026/11/05/three-tax-proposals-targeting-the-rich-the-new-congress-could-revive.html>)
+### [Three tax proposals targeting the rich that the new Congress could revive](<https://www.cnbc.com/amp/2026/11/05/three-tax-proposals-targeting-the-rich-the-new-congress-could-revive.html>)
 
 cnbc.com · CNBC
 
@@ -112,7 +112,7 @@ cnbc.com · CNBC
 
 `#policy` `#regulation` `#business`
 
-### [Democrats to probe JPMorgan's relationship with Jeffrey Epstein when they take Senate control](<https://www.cnbc.com/2026/11/05/jpmorgan-epstein-democrats-erdoes-midterm-election.html>)
+### [Democrats to probe JPMorgan's relationship with Jeffrey Epstein when they take Senate control](<https://www.cnbc.com/amp/2026/11/05/jpmorgan-epstein-democrats-erdoes-midterm-election.html>)
 
 cnbc.com · CNBC
 

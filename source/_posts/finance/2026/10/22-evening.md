@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [U.S. pulls diplomats from Saudi Arabia as it reportedly readies Iran strikes after midterms](<https://www.cnbc.com/2026/10/22/us-iran-trump-hormuz-.html>)
+1. [U.S. pulls diplomats from Saudi Arabia as it reportedly readies Iran strikes after midterms](<https://www.cnbc.com/amp/2026/10/22/us-iran-trump-hormuz-.html>)
 2. [Meta fined $25bn for 'lies' over user data privacy](<https://www.bbc.co.uk/news/articles/cqdr8zxrr3dxo?at_medium=RSS&at_campaign=rss>)
-3. [World's largest wealth fund posts $30 billion loss after bond market turbulence](<https://www.cnbc.com/2026/10/22/norges-bank-nbim-wealth-fund-q3-results.html>)
+3. [World's largest wealth fund posts $30 billion loss after bond market turbulence](<https://www.cnbc.com/amp/2026/10/22/norges-bank-nbim-wealth-fund-q3-results.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [U.S. pulls diplomats from Saudi Arabia as it reportedly readies Iran strikes after midterms](<https://www.cnbc.com/2026/10/22/us-iran-trump-hormuz-.html>)
+### [U.S. pulls diplomats from Saudi Arabia as it reportedly readies Iran strikes after midterms](<https://www.cnbc.com/amp/2026/10/22/us-iran-trump-hormuz-.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [World's largest wealth fund posts $30 billion loss after bond market turbulence](<https://www.cnbc.com/2026/10/22/norges-bank-nbim-wealth-fund-q3-results.html>)
+### [World's largest wealth fund posts $30 billion loss after bond market turbulence](<https://www.cnbc.com/amp/2026/10/22/norges-bank-nbim-wealth-fund-q3-results.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 `#rates` `#business`
 
-### [CoreWeave’s market confidence erodes as bond yields spike and stock sinks](<https://www.cnbc.com/2026/10/21/coreweaves-market-confidence-erodes-as-bond-yields-spike-stock-sinks.html>)
+### [CoreWeave’s market confidence erodes as bond yields spike and stock sinks](<https://www.cnbc.com/amp/2026/10/21/coreweaves-market-confidence-erodes-as-bond-yields-spike-stock-sinks.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ bbc.co.uk · BBC 商业
 
 `#business`
 
-### [GM aims to develop vehicles in as little as two years with AI, software push](<https://www.cnbc.com/2026/10/21/gm-vehicle-development-ai-software.html>)
+### [GM aims to develop vehicles in as little as two years with AI, software push](<https://www.cnbc.com/amp/2026/10/21/gm-vehicle-development-ai-software.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ bbc.co.uk · BBC 商业
 
 `#regulation` `#business`
 
-### [AIPAC retreats from candidate endorsements and direct giving as political backlash grows](<https://www.cnbc.com/2026/10/21/aipac-candidate-endorsements-pac-contributions-israel-election.html>)
+### [AIPAC retreats from candidate endorsements and direct giving as political backlash grows](<https://www.cnbc.com/amp/2026/10/21/aipac-candidate-endorsements-pac-contributions-israel-election.html>)
 
 cnbc.com · CNBC
 

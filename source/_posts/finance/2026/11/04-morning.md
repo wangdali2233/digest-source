@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Job openings posted big September gain in positive sign for labor market ahead of payrolls report](<https://www.cnbc.com/2026/11/03/job-openings-posted-big-september-gain-in-positive-sign-for-labor-market-ahead-of-payrolls-report.html>)
-2. [Fannie Mae, Freddie Mac rally as Ackman presses for conservatorship exit](<https://www.cnbc.com/2026/11/03/ackman-fannie-mae-freddie-mac-conservatorship.html>)
-3. [Meta seeks to raise up to $25 billion in debt sale as AI spending jumps](<https://www.cnbc.com/2026/11/03/meta-bond-sale-ai-funding.html>)
+1. [Job openings posted big September gain in positive sign for labor market ahead of payrolls report](<https://www.cnbc.com/amp/2026/11/03/job-openings-posted-big-september-gain-in-positive-sign-for-labor-market-ahead-of-payrolls-report.html>)
+2. [Fannie Mae, Freddie Mac rally as Ackman presses for conservatorship exit](<https://www.cnbc.com/amp/2026/11/03/ackman-fannie-mae-freddie-mac-conservatorship.html>)
+3. [Meta seeks to raise up to $25 billion in debt sale as AI spending jumps](<https://www.cnbc.com/amp/2026/11/03/meta-bond-sale-ai-funding.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Job openings posted big September gain in positive sign for labor market ahead of payrolls report](<https://www.cnbc.com/2026/11/03/job-openings-posted-big-september-gain-in-positive-sign-for-labor-market-ahead-of-payrolls-report.html>)
+### [Job openings posted big September gain in positive sign for labor market ahead of payrolls report](<https://www.cnbc.com/amp/2026/11/03/job-openings-posted-big-september-gain-in-positive-sign-for-labor-market-ahead-of-payrolls-report.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ The Bank of England is expected to raise interest rates to 4% for the first time
 
 ## 市场
 
-### [Fannie Mae, Freddie Mac rally as Ackman presses for conservatorship exit](<https://www.cnbc.com/2026/11/03/ackman-fannie-mae-freddie-mac-conservatorship.html>)
+### [Fannie Mae, Freddie Mac rally as Ackman presses for conservatorship exit](<https://www.cnbc.com/amp/2026/11/03/ackman-fannie-mae-freddie-mac-conservatorship.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ Fannie Mae and Freddie Mac stocks rallied after Bill Ackman advocated ending the
 
 `#business` `#rates`
 
-### [Bill Ackman warns of 'casino' stock market as speculative trading grows](<https://www.cnbc.com/2026/11/03/bill-ackman-casino-stock-market.html>)
+### [Bill Ackman warns of 'casino' stock market as speculative trading grows](<https://www.cnbc.com/amp/2026/11/03/bill-ackman-casino-stock-market.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ Bill Ackman warned that speculative trading with high leverage creates casino-li
 
 `#business`
 
-### [Options traders are betting heavily on these stocks ahead of election results](<https://www.cnbc.com/2026/11/03/options-traders-are-betting-heavily-on-these-stocks-ahead-of-election-results.html>)
+### [Options traders are betting heavily on these stocks ahead of election results](<https://www.cnbc.com/amp/2026/11/03/options-traders-are-betting-heavily-on-these-stocks-ahead-of-election-results.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ Options traders heavily bet on clean-energy stocks, especially solar companies, 
 
 `#business`
 
-### [Midterm elections could jolt stocks if Democrats sweep Congress](<https://www.cnbc.com/2026/11/03/midterm-election-stock-market.html>)
+### [Midterm elections could jolt stocks if Democrats sweep Congress](<https://www.cnbc.com/amp/2026/11/03/midterm-election-stock-market.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ A Democratic sweep in the midterm elections could pressure stocks, despite predi
 
 `#business` `#policy`
 
-### [AMD has been crushed into earnings. Here’s one way to trade it](<https://www.cnbc.com/2026/11/03/amd-has-been-crushed-into-earnings-heres-one-way-to-trade-it.html>)
+### [AMD has been crushed into earnings. Here’s one way to trade it](<https://www.cnbc.com/amp/2026/11/03/amd-has-been-crushed-into-earnings-heres-one-way-to-trade-it.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ AMD stock fell due to tech sector weakness and disappointing earnings from peers
 
 ## 公司
 
-### [Meta seeks to raise up to $25 billion in debt sale as AI spending jumps](<https://www.cnbc.com/2026/11/03/meta-bond-sale-ai-funding.html>)
+### [Meta seeks to raise up to $25 billion in debt sale as AI spending jumps](<https://www.cnbc.com/amp/2026/11/03/meta-bond-sale-ai-funding.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ Meta plans a large bond issuance to fund increased AI spending amid negative fre
 
 `#business` `#ai`
 
-### [Disney plans several thousand layoffs, asks some managers to cut costs by up to 20%](<https://www.cnbc.com/2026/11/03/disney-layoffs-cost-cuts.html>)
+### [Disney plans several thousand layoffs, asks some managers to cut costs by up to 20%](<https://www.cnbc.com/amp/2026/11/03/disney-layoffs-cost-cuts.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ Disney plans several thousand layoffs and asks some managers to cut costs by up 
 
 ## 政策与监管
 
-### [Binance co-CEO Richard Teng says hackers used fake job interviews, AI tool to steal $6.3 billion in crypto](<https://www.cnbc.com/2026/11/03/binance-co-ceo-teng-says-hackers-used-fake-job-interviews-to-steal-6point3-billion-in-crypto.html>)
+### [Binance co-CEO Richard Teng says hackers used fake job interviews, AI tool to steal $6.3 billion in crypto](<https://www.cnbc.com/amp/2026/11/03/binance-co-ceo-teng-says-hackers-used-fake-job-interviews-to-steal-6point3-billion-in-crypto.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ Binance said hackers used fake interviews and AI tools to steal over $6 billion 
 
 `#security` `#ai`
 
-### [CrowdStrike launches AI kill switch that it says can stop internal agents that go rogue](<https://www.cnbc.com/2026/11/03/crowdstrike-ai-kill-switch-rogue-agents.html>)
+### [CrowdStrike launches AI kill switch that it says can stop internal agents that go rogue](<https://www.cnbc.com/amp/2026/11/03/crowdstrike-ai-kill-switch-rogue-agents.html>)
 
 cnbc.com · CNBC
 
@@ -114,7 +114,7 @@ CrowdStrike launched an AI kill switch to stop rogue internal AI agents from acc
 
 `#ai` `#security`
 
-### [Apple warns of risks related to AI agents behaving in 'unintended or unpredictable' ways](<https://www.cnbc.com/2026/11/03/apple-warns-of-ai-agents-behave-in-unintended-or-unpredictable-ways.html>)
+### [Apple warns of risks related to AI agents behaving in 'unintended or unpredictable' ways](<https://www.cnbc.com/amp/2026/11/03/apple-warns-of-ai-agents-behave-in-unintended-or-unpredictable-ways.html>)
 
 cnbc.com · CNBC
 

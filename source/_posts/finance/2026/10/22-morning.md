@@ -13,14 +13,14 @@ comments: false
 ## 今日要点
 
 1. [Websites taken down worldwide as critical cyber-security update issued](<https://www.bbc.co.uk/news/articles/cmly0lg3w5x2o?at_medium=RSS&at_campaign=rss>)
-2. [French 10-year bond yield hits 5% for first time since 2002 amid unrest](<https://www.cnbc.com/2026/10/21/france-protests-bonds-debt.html>)
-3. [Meta ordered to pay $25 billion penalty in New Mexico Cambridge Analytica case](<https://www.cnbc.com/2026/10/21/meta-new-mexico-cambridge-analytica-penalty.html>)
+2. [French 10-year bond yield hits 5% for first time since 2002 amid unrest](<https://www.cnbc.com/amp/2026/10/21/france-protests-bonds-debt.html>)
+3. [Meta ordered to pay $25 billion penalty in New Mexico Cambridge Analytica case](<https://www.cnbc.com/amp/2026/10/21/meta-new-mexico-cambridge-analytica-penalty.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Mortgage rates drop for the first time in 2 months, but demand still falls further](<https://www.cnbc.com/2026/10/21/mortgage-rates-drop-for-the-first-time-in-2-months-but-demand-falls.html>)
+### [Mortgage rates drop for the first time in 2 months, but demand still falls further](<https://www.cnbc.com/amp/2026/10/21/mortgage-rates-drop-for-the-first-time-in-2-months-but-demand-falls.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [French 10-year bond yield hits 5% for first time since 2002 amid unrest](<https://www.cnbc.com/2026/10/21/france-protests-bonds-debt.html>)
+### [French 10-year bond yield hits 5% for first time since 2002 amid unrest](<https://www.cnbc.com/amp/2026/10/21/france-protests-bonds-debt.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 `#rates`
 
-### [SpaceX stock jumps 10% after earnings beat and Musk hints at Tesla tie-up](<https://www.cnbc.com/2026/10/21/spacex-spcx-stock-musk-merger-tesla.html>)
+### [SpaceX stock jumps 10% after earnings beat and Musk hints at Tesla tie-up](<https://www.cnbc.com/amp/2026/10/21/spacex-spcx-stock-musk-merger-tesla.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 `#earnings`
 
-### [Tokenized stock trading takes off overseas as Goldman, other U.S. companies object](<https://www.cnbc.com/2026/10/21/tokenized-stocks-us-companies-object.html>)
+### [Tokenized stock trading takes off overseas as Goldman, other U.S. companies object](<https://www.cnbc.com/amp/2026/10/21/tokenized-stocks-us-companies-object.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [EBay to lay off 9% of workforce in its second round of job cuts this year](<https://www.cnbc.com/2026/10/21/ebay-layoffs-workforce-cuts.html>)
+### [EBay to lay off 9% of workforce in its second round of job cuts this year](<https://www.cnbc.com/amp/2026/10/21/ebay-layoffs-workforce-cuts.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [Nvidia announces plug and play Vera Rubin racks that can be shipped on a truck](<https://www.cnbc.com/2026/10/21/nvidia-announces-vera-rubin-racks-that-can-be-shipped-on-a-truck-.html>)
+### [Nvidia announces plug and play Vera Rubin racks that can be shipped on a truck](<https://www.cnbc.com/amp/2026/10/21/nvidia-announces-vera-rubin-racks-that-can-be-shipped-on-a-truck-.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 `#hardware` `#ai`
 
-### [Southwest Airlines cuts 2026 profit forecast on higher fuel](<https://www.cnbc.com/2026/10/21/southwest-airlines-luv-3q-2026-earnings.html>)
+### [Southwest Airlines cuts 2026 profit forecast on higher fuel](<https://www.cnbc.com/amp/2026/10/21/southwest-airlines-luv-3q-2026-earnings.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#earnings`
 
-### [Intel hits construction milestone at Ohio chip fab that’s at least 5 years behind schedule](<https://www.cnbc.com/2026/10/21/intel-hits-construction-milestone-at-delayed-ohio-chip-fab-.html>)
+### [Intel hits construction milestone at Ohio chip fab that’s at least 5 years behind schedule](<https://www.cnbc.com/amp/2026/10/21/intel-hits-construction-milestone-at-delayed-ohio-chip-fab-.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ PHP语言曝出两个严重漏洞，多国机构建议无法修复的网站先�
 
 `#security`
 
-### [Meta ordered to pay $25 billion penalty in New Mexico Cambridge Analytica case](<https://www.cnbc.com/2026/10/21/meta-new-mexico-cambridge-analytica-penalty.html>)
+### [Meta ordered to pay $25 billion penalty in New Mexico Cambridge Analytica case](<https://www.cnbc.com/amp/2026/10/21/meta-new-mexico-cambridge-analytica-penalty.html>)
 
 cnbc.com · CNBC
 
@@ -114,7 +114,7 @@ cnbc.com · CNBC
 
 `#regulation` `#privacy`
 
-### [House committee says Webull messages point to China access to U.S. customer data](<https://www.cnbc.com/2026/10/21/webull-us-customer-data-china-access.html>)
+### [House committee says Webull messages point to China access to U.S. customer data](<https://www.cnbc.com/amp/2026/10/21/webull-us-customer-data-china-access.html>)
 
 cnbc.com · CNBC
 

@@ -68,7 +68,7 @@ cnbc.com · CNBC
 
 `#cbank` `#rates`
 
-### [Fed raises rates: What it means for your credit cards, mortgages, car loans and savings](<https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html>)
+### [Fed raises rates: What it means for your credit cards, mortgages, car loans and savings](<https://www.cnbc.com/amp/2026/12/09/fed-december-rate-decision-loans-savings.html>)
 
 cnbc.com · CNBC
 
@@ -76,7 +76,7 @@ cnbc.com · CNBC
 
 `#rates` `#inflation`
 
-### [DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead](<https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html>)
+### [DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead](<https://www.cnbc.com/amp/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html>)
 
 cnbc.com · CNBC
 
@@ -86,7 +86,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000](<https://www.cnbc.com/2026/12/09/crypto-market-today.html>)
+### [Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000](<https://www.cnbc.com/amp/2026/12/09/crypto-market-today.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [House advances government shutdown patch, as Senate mulls dueling proposal](<https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html>)
+### [House advances government shutdown patch, as Senate mulls dueling proposal](<https://www.cnbc.com/amp/2026/12/09/house-senate-government-shutdown.html>)
 
 cnbc.com · CNBC
 
@@ -104,7 +104,7 @@ cnbc.com · CNBC
 
 `#regulation`
 
-### [AI chip export controls added to defense bill with days before possible shutdown](<https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html>)
+### [AI chip export controls added to defense bill with days before possible shutdown](<https://www.cnbc.com/amp/2026/12/09/chip-export-controls-defense-bill-congress.html>)
 
 cnbc.com · CNBC
 

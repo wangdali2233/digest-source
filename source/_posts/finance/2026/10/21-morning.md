@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Housing is flashing warning signs just as the Fed weighs more interest rate hikes](<https://www.cnbc.com/2026/10/20/housing-mortgage-rates-real-estate-federal-reserve.html>)
-2. [Oil prices fall as traders hope for diplomatic progress in Middle East](<https://www.cnbc.com/2026/10/20/oil-price-wti-brent-crude.html>)
-3. [General Motors beats Wall Street's Q3 earnings expectations, narrows full-year guidance](<https://www.cnbc.com/2026/10/20/general-motors-gm-earnings-q3-2026.html>)
+1. [Housing is flashing warning signs just as the Fed weighs more interest rate hikes](<https://www.cnbc.com/amp/2026/10/20/housing-mortgage-rates-real-estate-federal-reserve.html>)
+2. [Oil prices fall as traders hope for diplomatic progress in Middle East](<https://www.cnbc.com/amp/2026/10/20/oil-price-wti-brent-crude.html>)
+3. [General Motors beats Wall Street's Q3 earnings expectations, narrows full-year guidance](<https://www.cnbc.com/amp/2026/10/20/general-motors-gm-earnings-q3-2026.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Housing is flashing warning signs just as the Fed weighs more interest rate hikes](<https://www.cnbc.com/2026/10/20/housing-mortgage-rates-real-estate-federal-reserve.html>)
+### [Housing is flashing warning signs just as the Fed weighs more interest rate hikes](<https://www.cnbc.com/amp/2026/10/20/housing-mortgage-rates-real-estate-federal-reserve.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [Oil prices fall as traders hope for diplomatic progress in Middle East](<https://www.cnbc.com/2026/10/20/oil-price-wti-brent-crude.html>)
+### [Oil prices fall as traders hope for diplomatic progress in Middle East](<https://www.cnbc.com/amp/2026/10/20/oil-price-wti-brent-crude.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 `#commodities`
 
-### [Data center stocks remain under pressure after Korea IPO plunges 30%](<https://www.cnbc.com/2026/10/20/data-center-stocks-slide-as-korea-ipo-plunges-30percent-pressuring-tech-sentiment.html>)
+### [Data center stocks remain under pressure after Korea IPO plunges 30%](<https://www.cnbc.com/amp/2026/10/20/data-center-stocks-slide-as-korea-ipo-plunges-30percent-pressuring-tech-sentiment.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [General Motors beats Wall Street's Q3 earnings expectations, narrows full-year guidance](<https://www.cnbc.com/2026/10/20/general-motors-gm-earnings-q3-2026.html>)
+### [General Motors beats Wall Street's Q3 earnings expectations, narrows full-year guidance](<https://www.cnbc.com/amp/2026/10/20/general-motors-gm-earnings-q3-2026.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 `#earnings`
 
-### [Salesforce announces $5.66 billion deal for Braze, sending BRZE stock soaring 51%](<https://www.cnbc.com/2026/10/20/salesforce-braze-acquisition-deal.html>)
+### [Salesforce announces $5.66 billion deal for Braze, sending BRZE stock soaring 51%](<https://www.cnbc.com/amp/2026/10/20/salesforce-braze-acquisition-deal.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ Salesforce宣布收购Braze，推动后者股价大涨
 
 `#business`
 
-### [Novo's next-generation obesity drug shows 25% weight loss in women in late-stage analysis](<https://www.cnbc.com/2026/10/20/novo-cagrisema-women-weight-loss-analysis.html>)
+### [Novo's next-generation obesity drug shows 25% weight loss in women in late-stage analysis](<https://www.cnbc.com/amp/2026/10/20/novo-cagrisema-women-weight-loss-analysis.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ bbc.co.uk · BBC 商业
 
 `#infra`
 
-### [United Airlines slashes 2026 profit outlook on fuel prices, but travelers keep booking despite higher fares](<https://www.cnbc.com/2026/10/20/united-airlines-ual-3q-2026-earnings.html>)
+### [United Airlines slashes 2026 profit outlook on fuel prices, but travelers keep booking despite higher fares](<https://www.cnbc.com/amp/2026/10/20/united-airlines-ual-3q-2026-earnings.html>)
 
 cnbc.com · CNBC
 

@@ -12,13 +12,13 @@ comments: false
 
 ## 今日要点
 
-1. [California sues OpenAI over Hugging Face, other AI model loss of control](<https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html>)
+1. [California sues OpenAI over Hugging Face, other AI model loss of control](<https://www.cnbc.com/amp/2026/11/16/openai-california-bonta-ai-lawsuit.html>)
 
 <!-- more -->
 
 ## 政策与监管
 
-### [California sues OpenAI over Hugging Face, other AI model loss of control](<https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html>)
+### [California sues OpenAI over Hugging Face, other AI model loss of control](<https://www.cnbc.com/amp/2026/11/16/openai-california-bonta-ai-lawsuit.html>)
 
 cnbc.com · CNBC
 

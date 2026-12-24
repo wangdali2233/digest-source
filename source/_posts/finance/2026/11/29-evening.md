@@ -13,8 +13,8 @@ comments: false
 ## 今日要点
 
 1. [Harsh winter in Europe could drive energy prices 'even higher', agency boss warns](<https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss>)
-2. [K-beauty’s global boom draws investors — but can the growth last?](<https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html>)
-3. [AI is tackling one of healthcare’s least glamorous problems: The staff rota](<https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html>)
+2. [K-beauty’s global boom draws investors — but can the growth last?](<https://www.cnbc.com/amp/2026/11/29/k-beauty-south-korea-us-investors.html>)
+3. [AI is tackling one of healthcare’s least glamorous problems: The staff rota](<https://www.cnbc.com/amp/2026/11/29/ai-hospital-staff-scheduling-paperwork.html>)
 
 <!-- more -->
 
@@ -30,7 +30,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [K-beauty’s global boom draws investors — but can the growth last?](<https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html>)
+### [K-beauty’s global boom draws investors — but can the growth last?](<https://www.cnbc.com/amp/2026/11/29/k-beauty-south-korea-us-investors.html>)
 
 cnbc.com · CNBC
 
@@ -40,7 +40,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [AI is tackling one of healthcare’s least glamorous problems: The staff rota](<https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html>)
+### [AI is tackling one of healthcare’s least glamorous problems: The staff rota](<https://www.cnbc.com/amp/2026/11/29/ai-hospital-staff-scheduling-paperwork.html>)
 
 cnbc.com · CNBC
 

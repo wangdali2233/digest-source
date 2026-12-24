@@ -12,9 +12,9 @@ comments: false
 
 ## 今日要点
 
-1. [Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight](<https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html>)
-2. [SpaceX recovers Starship’s booster and spacecraft for the first time in test flight](<https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html>)
-3. [Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation](<https://www.cnbc.com/2026/12/22/chip-export-controls-china.html>)
+1. [Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight](<https://www.cnbc.com/amp/2026/12/22/nvidia-nvda-downgrade.html>)
+2. [SpaceX recovers Starship’s booster and spacecraft for the first time in test flight](<https://www.cnbc.com/amp/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html>)
+3. [Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation](<https://www.cnbc.com/amp/2026/12/22/chip-export-controls-china.html>)
 
 <!-- more -->
 
@@ -30,7 +30,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [SpaceX recovers Starship’s booster and spacecraft for the first time in test flight](<https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html>)
+### [SpaceX recovers Starship’s booster and spacecraft for the first time in test flight](<https://www.cnbc.com/amp/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ SpaceX首次在一次试飞中成功回收星舰助推器和飞船。
 
 `#hardware`
 
-### [SpaceX shares hit Trump Accounts on Monday, earlier than expected](<https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html>)
+### [SpaceX shares hit Trump Accounts on Monday, earlier than expected](<https://www.cnbc.com/amp/2026/12/21/spacex-trump-accounts.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 `#fx` `#commodities`
 
-### [The S&P 500's biggest winner this year isn't an AI name. How to trade it from here](<https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html>)
+### [The S&P 500's biggest winner this year isn't an AI name. How to trade it from here](<https://www.cnbc.com/amp/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html>)
 
 cnbc.com · CNBC
 
@@ -66,7 +66,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight](<https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html>)
+### [Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight](<https://www.cnbc.com/amp/2026/12/22/nvidia-nvda-downgrade.html>)
 
 cnbc.com · CNBC
 
@@ -74,7 +74,7 @@ S&P下调英伟达信用评级至AA-，原因是潜在出口违规和高管监�
 
 `#regulation` `#policy`
 
-### [Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation](<https://www.cnbc.com/2026/12/22/chip-export-controls-china.html>)
+### [Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation](<https://www.cnbc.com/amp/2026/12/22/chip-export-controls-china.html>)
 
 cnbc.com · CNBC
 
@@ -82,7 +82,7 @@ cnbc.com · CNBC
 
 `#policy`
 
-### [IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected](<https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html>)
+### [IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected](<https://www.cnbc.com/amp/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ bbc.co.uk · BBC 商业
 
 `#policy` `#trade`
 
-### [Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote](<https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html>)
+### [Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote](<https://www.cnbc.com/amp/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ cnbc.com · CNBC
 
 `#policy`
 
-### [Senate Democrat calls Hegseth to testify before Congress on Iran war](<https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html>)
+### [Senate Democrat calls Hegseth to testify before Congress on Iran war](<https://www.cnbc.com/amp/2026/12/22/senate-democrat-hegseth-testify-iran-war.html>)
 
 cnbc.com · CNBC
 

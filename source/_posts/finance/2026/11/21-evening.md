@@ -13,14 +13,14 @@ comments: false
 ## 今日要点
 
 1. [Tech stock sell-off drags markets down as Anthropic shares slide](<https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss>)
-2. [Prediction markets outlook for stocks in 2026 dims amid AI sell-off](<https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html>)
-3. [A massive bearish trade just happened in the chip stocks](<https://www.cnbc.com/2026/11/20/a-massive-bearish-trade-just-happened-in-the-chip-stocks.html>)
+2. [Prediction markets outlook for stocks in 2026 dims amid AI sell-off](<https://www.cnbc.com/amp/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html>)
+3. [A massive bearish trade just happened in the chip stocks](<https://www.cnbc.com/amp/2026/11/20/a-massive-bearish-trade-just-happened-in-the-chip-stocks.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Warsh wants Fed officials to talk less. Instead, they’re talking more](<https://www.cnbc.com/2026/11/20/warsh-fed-forward-guidance-rate-hikes.html>)
+### [Warsh wants Fed officials to talk less. Instead, they’re talking more](<https://www.cnbc.com/amp/2026/11/20/warsh-fed-forward-guidance-rate-hikes.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#cbank`
 
-### [How China is using summits to expand its global influence](<https://www.cnbc.com/2026/11/21/china-xi-trump-putin-global-diplomacy-shenzhen.html>)
+### [How China is using summits to expand its global influence](<https://www.cnbc.com/amp/2026/11/21/china-xi-trump-putin-global-diplomacy-shenzhen.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#trade`
 
-### [Trump says he still has confidence in Lutnick](<https://www.cnbc.com/2026/11/20/trump-lutnick-commerce-china-ai.html>)
+### [Trump says he still has confidence in Lutnick](<https://www.cnbc.com/amp/2026/11/20/trump-lutnick-commerce-china-ai.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ Anthropic股价回落，科技股抛售拖累美股走低
 
 `#ai`
 
-### [Prediction markets outlook for stocks in 2026 dims amid AI sell-off](<https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html>)
+### [Prediction markets outlook for stocks in 2026 dims amid AI sell-off](<https://www.cnbc.com/amp/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html>)
 
 cnbc.com · CNBC
 
@@ -62,13 +62,13 @@ AI抛售令预测市场对2026年美股走势更悲观
 
 `#ai`
 
-### [A massive bearish trade just happened in the chip stocks](<https://www.cnbc.com/2026/11/20/a-massive-bearish-trade-just-happened-in-the-chip-stocks.html>)
+### [A massive bearish trade just happened in the chip stocks](<https://www.cnbc.com/amp/2026/11/20/a-massive-bearish-trade-just-happened-in-the-chip-stocks.html>)
 
 cnbc.com · CNBC
 
 有人大额买入芯片ETF看跌期权押注续跌
 
-### [An early breakdown in the polar vortex is threatening already depleted gas stocks](<https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html>)
+### [An early breakdown in the polar vortex is threatening already depleted gas stocks](<https://www.cnbc.com/amp/2026/11/21/polar-vortex-europe-gas-prices.html>)
 
 cnbc.com · CNBC
 
@@ -78,7 +78,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Zscaler stock jumps 18% on report that CrowdStrike in talks to buy security vendor](<https://www.cnbc.com/2026/11/20/zscaler-crowdstrike-deal.html>)
+### [Zscaler stock jumps 18% on report that CrowdStrike in talks to buy security vendor](<https://www.cnbc.com/amp/2026/11/20/zscaler-crowdstrike-deal.html>)
 
 cnbc.com · CNBC
 
@@ -86,7 +86,7 @@ cnbc.com · CNBC
 
 `#startup`
 
-### [Gap names new Athleta CEO, says Old Navy turnaround is seeing signs of progress](<https://www.cnbc.com/2026/11/19/gap-gap-q3-2026-earnings.html>)
+### [Gap names new Athleta CEO, says Old Navy turnaround is seeing signs of progress](<https://www.cnbc.com/amp/2026/11/19/gap-gap-q3-2026-earnings.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ Gap任命Athleta新CEO，称Old Navy转型有进展
 
 ## 政策与监管
 
-### [Europe's cyber weak spot is the everyday businesses nobody thought to protect](<https://www.cnbc.com/2026/11/21/cyber-attacks-fridges-cybersecurity.html>)
+### [Europe's cyber weak spot is the everyday businesses nobody thought to protect](<https://www.cnbc.com/amp/2026/11/21/cyber-attacks-fridges-cybersecurity.html>)
 
 cnbc.com · CNBC
 

@@ -12,7 +12,7 @@ comments: false
 
 ## 今日要点
 
-1. [Quantum computing’s first real-world payoff may come in energy, not drug discovery](<https://www.cnbc.com/2026/11/22/quantum-computing-energy-applications.html>)
+1. [Quantum computing’s first real-world payoff may come in energy, not drug discovery](<https://www.cnbc.com/amp/2026/11/22/quantum-computing-energy-applications.html>)
 2. [MP criticises Guernsey and Jersey company ownership register plans](<https://www.bbc.co.uk/news/articles/cqkgmy2nxy4lo?at_medium=RSS&at_campaign=rss>)
 3. [Employers are being asked to give interview feedback - here's what applicants want](<https://www.bbc.co.uk/news/articles/cm2d94le23xyo?at_medium=RSS&at_campaign=rss>)
 
@@ -40,7 +40,7 @@ bbc.co.uk · BBC 商业
 
 ## 其他
 
-### [Quantum computing’s first real-world payoff may come in energy, not drug discovery](<https://www.cnbc.com/2026/11/22/quantum-computing-energy-applications.html>)
+### [Quantum computing’s first real-world payoff may come in energy, not drug discovery](<https://www.cnbc.com/amp/2026/11/22/quantum-computing-energy-applications.html>)
 
 cnbc.com · CNBC
 

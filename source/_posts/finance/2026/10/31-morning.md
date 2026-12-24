@@ -12,7 +12,7 @@ comments: false
 
 ## 今日要点
 
-1. [$6.3 billion Binance hack is largest crypto theft on record](<https://www.cnbc.com/2026/10/29/circle-tether-freeze-funds-impacted-by-potential-binance-security-issue.html>)
+1. [$6.3 billion Binance hack is largest crypto theft on record](<https://www.cnbc.com/amp/2026/10/29/circle-tether-freeze-funds-impacted-by-potential-binance-security-issue.html>)
 2. [Crypto giant Binance attempting to recover $6.3bn stolen in hack linked to North Korea](<https://www.bbc.co.uk/news/articles/cwe8lp7zy07zo?at_medium=RSS&at_campaign=rss>)
 3. [US tech stocks see sharp falls as AI spending nears $1tn](<https://www.bbc.co.uk/news/articles/cvwy72e0n72yo?at_medium=RSS&at_campaign=rss>)
 
@@ -20,7 +20,7 @@ comments: false
 
 ## 宏观
 
-### [Cheaper cars are selling considerably faster than at the beginning of the year](<https://www.cnbc.com/2026/10/30/cheap-cars-selling-fast.html>)
+### [Cheaper cars are selling considerably faster than at the beginning of the year](<https://www.cnbc.com/amp/2026/10/30/cheap-cars-selling-fast.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ bbc.co.uk · BBC 商业
 
 `#ai` `#earnings`
 
-### [Wall Street braces for Democratic gains as 2026 midterm election nears](<https://www.cnbc.com/2026/10/30/2026-midterm-election-wall-street-prepares-for-democratic-gains.html>)
+### [Wall Street braces for Democratic gains as 2026 midterm election nears](<https://www.cnbc.com/amp/2026/10/30/2026-midterm-election-wall-street-prepares-for-democratic-gains.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [$6.3 billion Binance hack is largest crypto theft on record](<https://www.cnbc.com/2026/10/29/circle-tether-freeze-funds-impacted-by-potential-binance-security-issue.html>)
+### [$6.3 billion Binance hack is largest crypto theft on record](<https://www.cnbc.com/amp/2026/10/29/circle-tether-freeze-funds-impacted-by-potential-binance-security-issue.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ bbc.co.uk · BBC 商业
 
 `#security` `#startup`
 
-### [Intel stock has worst day since 1970s, wiping about $12 billion off government's stake](<https://www.cnbc.com/2026/10/30/amazon-intel-earnings-big-tech-ai-spending-concerns.html>)
+### [Intel stock has worst day since 1970s, wiping about $12 billion off government's stake](<https://www.cnbc.com/amp/2026/10/30/amazon-intel-earnings-big-tech-ai-spending-concerns.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#earnings` `#rates`
 
-### ['Bad time to troll': Binance co-founder Zhao asks Musk for support after hack](<https://www.cnbc.com/2026/10/30/binance-hack-elon-musk-tesla-spacex.html>)
+### ['Bad time to troll': Binance co-founder Zhao asks Musk for support after hack](<https://www.cnbc.com/amp/2026/10/30/binance-hack-elon-musk-tesla-spacex.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ cnbc.com · CNBC
 
 `#startup` `#policy`
 
-### [Binance hack: Investigators in a 'cat and mouse game' to recover $6.3 billion in stolen funds](<https://www.cnbc.com/2026/10/30/binance-hack-stolen-crypto-recovery.html>)
+### [Binance hack: Investigators in a 'cat and mouse game' to recover $6.3 billion in stolen funds](<https://www.cnbc.com/amp/2026/10/30/binance-hack-stolen-crypto-recovery.html>)
 
 cnbc.com · CNBC
 
@@ -104,7 +104,7 @@ cnbc.com · CNBC
 
 `#security` `#startup`
 
-### [Reid Hoffman gives millions to Dems in late spending spree as Epstein fight spills into election](<https://www.cnbc.com/2026/10/30/reid-hoffman-democrats-epstein-midterms-2026.html>)
+### [Reid Hoffman gives millions to Dems in late spending spree as Epstein fight spills into election](<https://www.cnbc.com/amp/2026/10/30/reid-hoffman-democrats-epstein-midterms-2026.html>)
 
 cnbc.com · CNBC
 

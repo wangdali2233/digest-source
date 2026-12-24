@@ -46,7 +46,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [Nvidia shares fall more than 5% as Huang comeback rally cools](<https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html>)
+### [Nvidia shares fall more than 5% as Huang comeback rally cools](<https://www.cnbc.com/amp/2026/11/24/nvidia-stock-jensen-huang-return.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 `#earnings` `#ai`
 
-### [Op-ed: Trump’s Nvidia board intervention put a price on national security. Our adversaries will take note](<https://www.cnbc.com/2026/11/24/trump-nvidia-jensen-huang-national-security-china-chips.html>)
+### [Op-ed: Trump’s Nvidia board intervention put a price on national security. Our adversaries will take note](<https://www.cnbc.com/amp/2026/11/24/trump-nvidia-jensen-huang-national-security-china-chips.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Drugmaker Insmed shares rally 14% after Sanofi agrees to buy it in pharma’s biggest deal in three years](<https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html>)
+### [Drugmaker Insmed shares rally 14% after Sanofi agrees to buy it in pharma’s biggest deal in three years](<https://www.cnbc.com/amp/2026/11/24/insmed-sanofi-deal-stock-pharma.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 `#ai` `#startup` `#business`
 
-### [Utah drops criminal charges against Kalshi founders after company suspended operations in state](<https://www.cnbc.com/2026/11/24/utah-drops-charges-against-kalshi-after-it-halted-operations-in-state.html>)
+### [Utah drops criminal charges against Kalshi founders after company suspended operations in state](<https://www.cnbc.com/amp/2026/11/24/utah-drops-charges-against-kalshi-after-it-halted-operations-in-state.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ Kalshi暂停犹他州业务后，该州撤销对其及创始人的刑事指控�
 
 `#ai` `#business`
 
-### [Jensen Huang tells staff that Nvidia doesn't need a succession plan](<https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html>)
+### [Jensen Huang tells staff that Nvidia doesn't need a succession plan](<https://www.cnbc.com/amp/2026/11/24/jensen-huang-nvidia-employee-meeting.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#ai` `#agents` `#business`
 
-### [Anthropic shares fall below IPO price. Traders see even more pain](<https://www.cnbc.com/2026/11/24/anthropic-options-trading-ipo-price.html>)
+### [Anthropic shares fall below IPO price. Traders see even more pain](<https://www.cnbc.com/amp/2026/11/24/anthropic-options-trading-ipo-price.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ Anthropic股价跌破发行价，期权交投活跃，交易员看法分歧。
 
 ## 政策与监管
 
-### [Anthropic closes below $83 IPO price, but analysts are still largely positive](<https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html>)
+### [Anthropic closes below $83 IPO price, but analysts are still largely positive](<https://www.cnbc.com/amp/2026/11/24/anthropic-stock-ipo-price.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ Anthropic跌破发行价，但分析师仍看好其企业级AI长期潜力。
 
 `#regulation` `#business`
 
-### [How Meta is using Instagram to get an ad boost from its Muse personal AI agent](<https://www.cnbc.com/2026/11/24/meta-instagram-muse-ad-revenue.html>)
+### [How Meta is using Instagram to get an ad boost from its Muse personal AI agent](<https://www.cnbc.com/amp/2026/11/24/meta-instagram-muse-ad-revenue.html>)
 
 cnbc.com · CNBC
 

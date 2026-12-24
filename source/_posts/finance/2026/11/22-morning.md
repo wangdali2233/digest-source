@@ -12,9 +12,9 @@ comments: false
 
 ## 今日要点
 
-1. [Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020](<https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html>)
+1. [Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020](<https://www.cnbc.com/amp/2026/11/21/anthropic-ipo-tech-selloff.html>)
 2. [During Wall Street's worst week in over a year, we put money to work. What we're buying](<https://www.cnbc.com/investingclub/2026/11/21/during-wall-streets-worst-week-in-over-a-year-we-put-money-to-work-what-were-buying.html>)
-3. [State and federal battle over prediction markets regulation heats up after midterms](<https://www.cnbc.com/2026/11/21/prediction-market-regulation-kalshi-cftc.html>)
+3. [State and federal battle over prediction markets regulation heats up after midterms](<https://www.cnbc.com/amp/2026/11/21/prediction-market-regulation-kalshi-cftc.html>)
 
 <!-- more -->
 
@@ -48,7 +48,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020](<https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html>)
+### [Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020](<https://www.cnbc.com/amp/2026/11/21/anthropic-ipo-tech-selloff.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ Anthropic IPO创纪录，但美股本周遭遇2020年以来最差表现。
 
 `#startup` `#business`
 
-### [Why Anthropic's blockbuster IPO couldn't escape the stock market correction](<https://www.cnbc.com/2026/11/20/anthropic-ipo-ai-stock-market-selloff.html>)
+### [Why Anthropic's blockbuster IPO couldn't escape the stock market correction](<https://www.cnbc.com/amp/2026/11/20/anthropic-ipo-ai-stock-market-selloff.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ Anthropic IPO虽成功，却未能避开AI估值焦虑与市场修正。
 
 `#startup` `#business`
 
-### [Warren Buffett quadruples Thanksgiving gifts: A breakdown of how much wealth he's giving away](<https://www.cnbc.com/2026/11/21/warren-buffett-quadruples-thanksgiving-gifts.html>)
+### [Warren Buffett quadruples Thanksgiving gifts: A breakdown of how much wealth he's giving away](<https://www.cnbc.com/amp/2026/11/21/warren-buffett-quadruples-thanksgiving-gifts.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [International first class is over for U.S. airlines. Enter the mega business-class cabin](<https://www.cnbc.com/2026/11/21/us-airlines-first-class-business-class.html>)
+### [International first class is over for U.S. airlines. Enter the mega business-class cabin](<https://www.cnbc.com/amp/2026/11/21/us-airlines-first-class-business-class.html>)
 
 cnbc.com · CNBC
 
@@ -82,7 +82,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [State and federal battle over prediction markets regulation heats up after midterms](<https://www.cnbc.com/2026/11/21/prediction-market-regulation-kalshi-cftc.html>)
+### [State and federal battle over prediction markets regulation heats up after midterms](<https://www.cnbc.com/amp/2026/11/21/prediction-market-regulation-kalshi-cftc.html>)
 
 cnbc.com · CNBC
 
@@ -90,7 +90,7 @@ cnbc.com · CNBC
 
 `#regulation`
 
-### [Trump says there could be a 'positive spin' from the latest FBI database hack](<https://www.cnbc.com/2026/11/21/trump-fbi-database-hack.html>)
+### [Trump says there could be a 'positive spin' from the latest FBI database hack](<https://www.cnbc.com/amp/2026/11/21/trump-fbi-database-hack.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ cnbc.com · CNBC
 
 `#security` `#policy`
 
-### [Retirees face a looming deadline for required withdrawals — missing it could trigger a tax penalty](<https://www.cnbc.com/2026/11/21/rmd-deadline-penalty-2026.html>)
+### [Retirees face a looming deadline for required withdrawals — missing it could trigger a tax penalty](<https://www.cnbc.com/amp/2026/11/21/rmd-deadline-penalty-2026.html>)
 
 cnbc.com · CNBC
 
@@ -108,7 +108,7 @@ cnbc.com · CNBC
 
 ## 其他
 
-### [Tech outages are fueling a new doomsday economy](<https://www.cnbc.com/2026/11/21/emergency-prep-spending-tech-outages.html>)
+### [Tech outages are fueling a new doomsday economy](<https://www.cnbc.com/amp/2026/11/21/emergency-prep-spending-tech-outages.html>)
 
 cnbc.com · CNBC
 

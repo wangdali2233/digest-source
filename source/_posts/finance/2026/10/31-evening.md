@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Meta outlook revised downward by S&P on cash flow and capex concerns](<https://www.cnbc.com/2026/10/30/meta-outlook-to-revised-to-negative-by-sp-after-cash-flow-negative.html>)
+1. [Meta outlook revised downward by S&P on cash flow and capex concerns](<https://www.cnbc.com/amp/2026/10/30/meta-outlook-to-revised-to-negative-by-sp-after-cash-flow-negative.html>)
 2. [Binance loses $6.3 billion in crypto heist—what happens to your money when an exchange gets hacked](<https://www.cnbc.com/make-it/2026/10/30/binance-crypto-hack-customer-funds.html>)
-3. [Alaska Senate election: DOJ wants to 'segregate' all ballots for 2nd Sullivan candidate](<https://www.cnbc.com/2026/10/30/alaska-senate-election-doj-lawsuit-sullivan-peltola.html>)
+3. [Alaska Senate election: DOJ wants to 'segregate' all ballots for 2nd Sullivan candidate](<https://www.cnbc.com/amp/2026/10/30/alaska-senate-election-doj-lawsuit-sullivan-peltola.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [Cramer’s week ahead: Expect more volatility as tech earnings, midterms loom](<https://www.cnbc.com/2026/10/30/jim-cramer-week-ahead-apple-amd-jobs-report.html>)
+### [Cramer’s week ahead: Expect more volatility as tech earnings, midterms loom](<https://www.cnbc.com/amp/2026/10/30/jim-cramer-week-ahead-apple-amd-jobs-report.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ FYLD利用AI技术预测建筑工程所需许可证，旨在帮助现场工人�
 
 `#business`
 
-### [Jim Cramer says it's time to look beyond tech. Here are 4 consumer stocks he likes](<https://www.cnbc.com/2026/10/30/jim-cramer-consumer-staples-stocks.html>)
+### [Jim Cramer says it's time to look beyond tech. Here are 4 consumer stocks he likes](<https://www.cnbc.com/amp/2026/10/30/jim-cramer-consumer-staples-stocks.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Meta outlook revised downward by S&P on cash flow and capex concerns](<https://www.cnbc.com/2026/10/30/meta-outlook-to-revised-to-negative-by-sp-after-cash-flow-negative.html>)
+### [Meta outlook revised downward by S&P on cash flow and capex concerns](<https://www.cnbc.com/amp/2026/10/30/meta-outlook-to-revised-to-negative-by-sp-after-cash-flow-negative.html>)
 
 cnbc.com · CNBC
 
@@ -48,7 +48,7 @@ S&P下调Meta展望，因对AI投资回报及高额资本支出现不确定性�
 
 ## 政策与监管
 
-### [Alaska Senate election: DOJ wants to 'segregate' all ballots for 2nd Sullivan candidate](<https://www.cnbc.com/2026/10/30/alaska-senate-election-doj-lawsuit-sullivan-peltola.html>)
+### [Alaska Senate election: DOJ wants to 'segregate' all ballots for 2nd Sullivan candidate](<https://www.cnbc.com/amp/2026/10/30/alaska-senate-election-doj-lawsuit-sullivan-peltola.html>)
 
 cnbc.com · CNBC
 
@@ -66,7 +66,7 @@ Binance爆出63亿美元客户资产被盗案，涉事资产已冻结，交易�
 
 `#security`
 
-### [AI is coming to construction sites. But does it make workers safer?](<https://www.cnbc.com/2026/10/31/ai-construction-worker-safety.html>)
+### [AI is coming to construction sites. But does it make workers safer?](<https://www.cnbc.com/amp/2026/10/31/ai-construction-worker-safety.html>)
 
 cnbc.com · CNBC
 
@@ -74,7 +74,7 @@ cnbc.com · CNBC
 
 `#ai`
 
-### [Gamble on democracy: Inside suspicious election-contracts trading on prediction markets](<https://www.cnbc.com/2026/10/30/gamble-on-democracy-inside-suspicious-election-contracts-trading-on-prediction-markets-.html>)
+### [Gamble on democracy: Inside suspicious election-contracts trading on prediction markets](<https://www.cnbc.com/amp/2026/10/30/gamble-on-democracy-inside-suspicious-election-contracts-trading-on-prediction-markets-.html>)
 
 cnbc.com · CNBC
 

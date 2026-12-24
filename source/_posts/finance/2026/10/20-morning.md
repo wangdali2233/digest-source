@@ -14,7 +14,7 @@ comments: false
 
 1. [Major Economic Indicators Latest Numbers](<https://www.bls.gov/bls/>)
 2. [Crushed tech stocks bounce — plus, new doctor survey keeps us positive on Lilly](<https://www.cnbc.com/investingclub/2026/10/19/crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly.html>)
-3. [Stock investors are ready to move on from the AI rout. Credit investors are not](<https://www.cnbc.com/2026/10/19/coreweave-oracle-ai-credit-stress.html>)
+3. [Stock investors are ready to move on from the AI rout. Credit investors are not](<https://www.cnbc.com/amp/2026/10/19/coreweave-oracle-ai-credit-stress.html>)
 
 <!-- more -->
 
@@ -28,7 +28,7 @@ bls.gov · BLS
 
 `#inflation`
 
-### [Saudi Arabia postpones big investor conference to 2027 as Iran-backed Houthis escalate attacks on kingdom](<https://www.cnbc.com/2026/10/19/saudi-arabia-postpones-fii-investor-conference-to-2027.html>)
+### [Saudi Arabia postpones big investor conference to 2027 as Iran-backed Houthis escalate attacks on kingdom](<https://www.cnbc.com/amp/2026/10/19/saudi-arabia-postpones-fii-investor-conference-to-2027.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 `#earnings`
 
-### [Stock investors are ready to move on from the AI rout. Credit investors are not](<https://www.cnbc.com/2026/10/19/coreweave-oracle-ai-credit-stress.html>)
+### [Stock investors are ready to move on from the AI rout. Credit investors are not](<https://www.cnbc.com/amp/2026/10/19/coreweave-oracle-ai-credit-stress.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 `#ai`
 
-### [NYSE becomes latest exchange to extend options hours as appetite for around-the-clock trading grows](<https://www.cnbc.com/2026/10/19/nyse-extends-options-trading-hours.html>)
+### [NYSE becomes latest exchange to extend options hours as appetite for around-the-clock trading grows](<https://www.cnbc.com/amp/2026/10/19/nyse-extends-options-trading-hours.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Anthropic is AI trade's last big hope for a major IPO this year](<https://www.cnbc.com/2026/10/19/anthropic-ipo-ai-trade.html>)
+### [Anthropic is AI trade's last big hope for a major IPO this year](<https://www.cnbc.com/amp/2026/10/19/anthropic-ipo-ai-trade.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ Anthropic被视为今年AI领域大型IPO的最后希望。
 
 `#startup` `#ai`
 
-### [Apple announces product launch event for Oct. 28. Analysts expect touchscreen laptop](<https://www.cnbc.com/2026/10/19/apple-product-launch-event-oct-28-analysts-expect-touchscreen-laptop.html>)
+### [Apple announces product launch event for Oct. 28. Analysts expect touchscreen laptop](<https://www.cnbc.com/amp/2026/10/19/apple-product-launch-event-oct-28-analysts-expect-touchscreen-laptop.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 `#hardware`
 
-### [Google says it can build data centers the right way. Some experts and residents are skeptical](<https://www.cnbc.com/2026/10/19/how-data-centers-are-reshaping-americas-aging-grid-pine-island-minnesota-google.html>)
+### [Google says it can build data centers the right way. Some experts and residents are skeptical](<https://www.cnbc.com/amp/2026/10/19/how-data-centers-are-reshaping-americas-aging-grid-pine-island-minnesota-google.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#infra`
 
-### [OpenAI bugging suspect Alfozan held without bail after Saudi government offers to pay](<https://www.cnbc.com/2026/10/19/openai-bugging-suspect-alfozan-saudi-royal-family.html>)
+### [OpenAI bugging suspect Alfozan held without bail after Saudi government offers to pay](<https://www.cnbc.com/amp/2026/10/19/openai-bugging-suspect-alfozan-saudi-royal-family.html>)
 
 cnbc.com · CNBC
 
@@ -108,7 +108,7 @@ SEC宣布就超级智能时代的机器可理解数据举行圆桌会议。
 
 ## 其他
 
-### [Cornell sexual assault case has some prospective students rethinking plans, consultants say](<https://www.cnbc.com/2026/10/19/cornell-sexual-assault-case-concerns-applicants.html>)
+### [Cornell sexual assault case has some prospective students rethinking plans, consultants say](<https://www.cnbc.com/amp/2026/10/19/cornell-sexual-assault-case-concerns-applicants.html>)
 
 cnbc.com · CNBC
 

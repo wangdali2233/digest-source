@@ -7,11 +7,22 @@ frontmatter 只用 YAML 基础类型，正文只用 CommonMark，
 from __future__ import annotations
 
 import datetime as dt
+import re
 from collections import Counter
 from zoneinfo import ZoneInfo
 
 from .merge import OTHER
 from .normalize import canonical_url
+
+_CNBC_ARTICLE = re.compile(r"^https://www\.cnbc\.com/(?!amp/)(\d{4}/\d{2}/\d{2}/[^?#]+\.html)$")
+
+
+def _display_url(url: str) -> str:
+    """CNBC 文章链接改写为 AMP 版，便于绕开前端注册墙。仅匹配标准文章 URL。"""
+    match = _CNBC_ARTICLE.match((url or "").strip())
+    if not match:
+        return url
+    return f"https://www.cnbc.com/amp/{match.group(1)}"
 
 
 def _permalink(day: dt.date, profile_cfg: dict | None, slot: str | None) -> str:
@@ -43,7 +54,7 @@ def _escape_title(title: str) -> str:
 
 def _link(title: str, url: str) -> str:
     # 尖括号目标写法，容忍 URL 里的括号（HN 标题常见）
-    return f"[{_escape_title(title)}](<{url}>)"
+    return f"[{_escape_title(title)}](<{_display_url(url)}>)"
 
 
 def _yaml_str(value: str) -> str:

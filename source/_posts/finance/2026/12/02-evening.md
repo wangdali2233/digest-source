@@ -12,9 +12,9 @@ comments: false
 
 ## 今日要点
 
-1. [Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out](<https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html>)
-2. [Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says](<https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html>)
-3. [MLB begins player lockout after failing to reach new labor deal](<https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html>)
+1. [Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out](<https://www.cnbc.com/amp/2026/12/01/lutnick-senate-testimony-nvidia-huang.html>)
+2. [Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says](<https://www.cnbc.com/amp/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html>)
+3. [MLB begins player lockout after failing to reach new labor deal](<https://www.cnbc.com/amp/2026/12/02/mlb-agreement-players-lockout.html>)
 
 <!-- more -->
 
@@ -30,7 +30,7 @@ ecb.europa.eu · 欧洲央行
 
 ## 市场
 
-### [Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains](<https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html>)
+### [Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains](<https://www.cnbc.com/amp/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html>)
 
 cnbc.com · CNBC
 
@@ -48,7 +48,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [Okta sinks 8% as Q3 earnings beat but guidance comes in light](<https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html>)
+### [Okta sinks 8% as Q3 earnings beat but guidance comes in light](<https://www.cnbc.com/amp/2026/12/01/okta-okta-earnings-q3-2027-.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ Okta财报超预期但第四季度指引疲软
 
 `#earnings`
 
-### [Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says](<https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html>)
+### [Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says](<https://www.cnbc.com/amp/2026/12/01/microsoft-outlook-outage-revenue-impact.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ Outage宕机可能导致微软近5亿美元收入损失
 
 `#business`
 
-### [Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans](<https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html>)
+### [Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans](<https://www.cnbc.com/amp/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html>)
 
 cnbc.com · CNBC
 
@@ -74,7 +74,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out](<https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html>)
+### [Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out](<https://www.cnbc.com/amp/2026/12/01/lutnick-senate-testimony-nvidia-huang.html>)
 
 cnbc.com · CNBC
 
@@ -82,7 +82,7 @@ cnbc.com · CNBC
 
 `#regulation`
 
-### [Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says](<https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html>)
+### [Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says](<https://www.cnbc.com/amp/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html>)
 
 cnbc.com · CNBC
 
@@ -90,7 +90,7 @@ cnbc.com · CNBC
 
 `#regulation` `#security`
 
-### [House passes BAAJA permitting bill sought by energy, tech sectors](<https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html>)
+### [House passes BAAJA permitting bill sought by energy, tech sectors](<https://www.cnbc.com/amp/2026/12/01/baaja-permitting-bill-house-vote-trump.html>)
 
 cnbc.com · CNBC
 
@@ -108,7 +108,7 @@ SEC指控摩根士丹利实体违规报告安全性掉期
 
 ## 其他
 
-### [MLB begins player lockout after failing to reach new labor deal](<https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html>)
+### [MLB begins player lockout after failing to reach new labor deal](<https://www.cnbc.com/amp/2026/12/02/mlb-agreement-players-lockout.html>)
 
 cnbc.com · CNBC
 

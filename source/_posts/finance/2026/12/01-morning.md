@@ -13,8 +13,8 @@ comments: false
 ## 今日要点
 
 1. [Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament](<https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html>)
-2. [India’s economy expands 7.9%, making room for a central bank rate hike](<https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html>)
-3. [Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving](<https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html>)
+2. [India’s economy expands 7.9%, making room for a central bank rate hike](<https://www.cnbc.com/amp/2026/11/30/india-gdp-q2-growth-economy.html>)
+3. [Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving](<https://www.cnbc.com/amp/2026/11/30/opec-iraq-membership-saudi-energy-minister.html>)
 
 <!-- more -->
 
@@ -28,7 +28,7 @@ ecb.europa.eu · 欧洲央行
 
 `#policy` `#cbank`
 
-### [India’s economy expands 7.9%, making room for a central bank rate hike](<https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html>)
+### [India’s economy expands 7.9%, making room for a central bank rate hike](<https://www.cnbc.com/amp/2026/11/30/india-gdp-q2-growth-economy.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#inflation` `#rates`
 
-### [Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving](<https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html>)
+### [Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving](<https://www.cnbc.com/amp/2026/11/30/opec-iraq-membership-saudi-energy-minister.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Third tanker hits naval mine in Strait of Hormuz, IRGC claims](<https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html>)
+### [Third tanker hits naval mine in Strait of Hormuz, IRGC claims](<https://www.cnbc.com/amp/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings](<https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html>)
+### [Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings](<https://www.cnbc.com/amp/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 `#startup` `#business`
 
-### [Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft](<https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html>)
+### [Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft](<https://www.cnbc.com/amp/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html>)
 
 cnbc.com · CNBC
 
@@ -82,7 +82,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry](<https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html>)
+### [Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry](<https://www.cnbc.com/amp/2026/11/30/trump-hemp-ban-lobbying.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ bbc.co.uk · BBC 商业
 
 `#regulation`
 
-### [Democrats slam House intelligence panel leadership's exclusion from Huang interview](<https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html>)
+### [Democrats slam House intelligence panel leadership's exclusion from Huang interview](<https://www.cnbc.com/amp/2026/11/30/jensen-huang-nvidia-congress.html>)
 
 cnbc.com · CNBC
 
@@ -108,7 +108,7 @@ cnbc.com · CNBC
 
 ## 其他
 
-### [Netflix taps seasoned WBD execs for new film label](<https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html>)
+### [Netflix taps seasoned WBD execs for new film label](<https://www.cnbc.com/amp/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html>)
 
 cnbc.com · CNBC
 

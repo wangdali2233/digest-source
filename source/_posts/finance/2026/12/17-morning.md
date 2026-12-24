@@ -13,14 +13,14 @@ comments: false
 ## 今日要点
 
 1. [SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election](<https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested>)
-2. [Samsung ups Texas investment to $133 billion, will build three more chip fabs](<https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html>)
-3. [Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry](<https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html>)
+2. [Samsung ups Texas investment to $133 billion, will build three more chip fabs](<https://www.cnbc.com/amp/2026/12/16/samsung-texas-chip-fab-expansion.html>)
+3. [Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry](<https://www.cnbc.com/amp/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry](<https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html>)
+### [Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry](<https://www.cnbc.com/amp/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#rates` `#earnings`
 
-### [Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low](<https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html>)
+### [Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low](<https://www.cnbc.com/amp/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#rates`
 
-### [Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000](<https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html>)
+### [Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000](<https://www.cnbc.com/amp/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ SEC指控投资顾问RTW在有争议的董事选举中重复违反实益所有�
 
 `#regulation`
 
-### [Samsung ups Texas investment to $133 billion, will build three more chip fabs](<https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html>)
+### [Samsung ups Texas investment to $133 billion, will build three more chip fabs](<https://www.cnbc.com/amp/2026/12/16/samsung-texas-chip-fab-expansion.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ cnbc.com · CNBC
 
 `#policy`
 
-### [Nvidia’s Huang admitted to affairs with more foreign nationals, sources say](<https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html>)
+### [Nvidia’s Huang admitted to affairs with more foreign nationals, sources say](<https://www.cnbc.com/amp/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ Nvidia首席执行官黄仁勋在闭门听证会上承认与多名外国女性�
 
 `#policy`
 
-### [$200 million worth of Nvidia chips found in stolen tractor-trailers in California](<https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html>)
+### [$200 million worth of Nvidia chips found in stolen tractor-trailers in California](<https://www.cnbc.com/amp/2026/12/16/nvidia-chips-stolen-tractor-trailers.html>)
 
 cnbc.com · CNBC
 
@@ -78,7 +78,7 @@ cnbc.com · CNBC
 
 `#policy`
 
-### [No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027](<https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html>)
+### [No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027](<https://www.cnbc.com/amp/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html>)
 
 cnbc.com · CNBC
 
@@ -86,7 +86,7 @@ Cox预计2027年美国新车销售小幅增长，通用和福特市场份额将�
 
 `#policy`
 
-### [Howard Lutnick will testify Thursday. He's already started answering questions](<https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html>)
+### [Howard Lutnick will testify Thursday. He's already started answering questions](<https://www.cnbc.com/amp/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns](<https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html>)
+### [Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns](<https://www.cnbc.com/amp/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html>)
 
 cnbc.com · CNBC
 
@@ -104,7 +104,7 @@ cnbc.com · CNBC
 
 `#policy`
 
-### [Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology](<https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html>)
+### [Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology](<https://www.cnbc.com/amp/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html>)
 
 cnbc.com · CNBC
 

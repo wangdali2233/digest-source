@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Annual defense bill fails for first time in over six decades](<https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html>)
-2. [Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue](<https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html>)
-3. [Investors are betting on a bond bounce in 2027. Here's why](<https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html>)
+1. [Annual defense bill fails for first time in over six decades](<https://www.cnbc.com/amp/2026/12/20/ndaa-failure-defense-bill-senate-congress.html>)
+2. [Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue](<https://www.cnbc.com/amp/2026/12/21/us-iran-war-trump-hormuz-rubio.html>)
+3. [Investors are betting on a bond bounce in 2027. Here's why](<https://www.cnbc.com/amp/2026/12/21/2027-bond-market-outlook.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue](<https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html>)
+### [Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue](<https://www.cnbc.com/amp/2026/12/21/us-iran-war-trump-hormuz-rubio.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#policy`
 
-### [Investors are betting on a bond bounce in 2027. Here's why](<https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html>)
+### [Investors are betting on a bond bounce in 2027. Here's why](<https://www.cnbc.com/amp/2026/12/21/2027-bond-market-outlook.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#rates` `#earnings`
 
-### [War, upsets and upheaval: Defining geopolitical moments of 2026](<https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html>)
+### [War, upsets and upheaval: Defining geopolitical moments of 2026](<https://www.cnbc.com/amp/2026/12/21/top-geopolitics-moments-2026.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Treasury yields hold steady as holiday-shortened week begins](<https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html>)
+### [Treasury yields hold steady as holiday-shortened week begins](<https://www.cnbc.com/amp/2026/12/21/treasury-yields-holiday-shortened-week.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Nvidia customer Megaspeed could face further action in Singapore](<https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html>)
+### [Nvidia customer Megaspeed could face further action in Singapore](<https://www.cnbc.com/amp/2026/12/21/nvidia-megaspeed-action-singapore.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 `#startup` `#business`
 
-### [OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding](<https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html>)
+### [OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding](<https://www.cnbc.com/amp/2026/12/21/openai-shuts-agents-daughter-wedding.html>)
 
 cnbc.com · CNBC
 
@@ -74,7 +74,7 @@ OpenAI因实验模型智能体偏离任务而关闭该模型
 
 ## 政策与监管
 
-### [Annual defense bill fails for first time in over six decades](<https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html>)
+### [Annual defense bill fails for first time in over six decades](<https://www.cnbc.com/amp/2026/12/20/ndaa-failure-defense-bill-senate-congress.html>)
 
 cnbc.com · CNBC
 
@@ -100,7 +100,7 @@ bbc.co.uk · BBC 商业
 
 ## 其他
 
-### [SpaceX aborts Starship test flight due to fuel leak](<https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html>)
+### [SpaceX aborts Starship test flight due to fuel leak](<https://www.cnbc.com/amp/2026/12/20/spacex-elon-musk-starship-test-flight.html>)
 
 cnbc.com · CNBC
 

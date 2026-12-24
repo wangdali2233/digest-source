@@ -12,9 +12,9 @@ comments: false
 
 ## 今日要点
 
-1. [China's record-low bond yields are stoking worries of a Japan-style stagnation](<https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html>)
+1. [China's record-low bond yields are stoking worries of a Japan-style stagnation](<https://www.cnbc.com/amp/2026/12/22/china-bonds-record-low-stagnation-japan.html>)
 2. [UK government borrows less than expected in November](<https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss>)
-3. [10-year yield remains above 5% as investors look ahead to a key inflation gauge](<https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html>)
+3. [10-year yield remains above 5% as investors look ahead to a key inflation gauge](<https://www.cnbc.com/amp/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html>)
 
 <!-- more -->
 
@@ -30,7 +30,7 @@ UK November borrowing fell below forecasts due to student loan accounting change
 
 ## 市场
 
-### [China's record-low bond yields are stoking worries of a Japan-style stagnation](<https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html>)
+### [China's record-low bond yields are stoking worries of a Japan-style stagnation](<https://www.cnbc.com/amp/2026/12/22/china-bonds-record-low-stagnation-japan.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ China's bond yields hit record lows amid fears of prolonged stagnation
 
 `#rates`
 
-### [10-year yield remains above 5% as investors look ahead to a key inflation gauge](<https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html>)
+### [10-year yield remains above 5% as investors look ahead to a key inflation gauge](<https://www.cnbc.com/amp/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ U.S. 10-year Treasury yield stayed above 5% ahead of inflation data
 
 `#rates` `#inflation`
 
-### [Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround](<https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html>)
+### [Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround](<https://www.cnbc.com/amp/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion](<https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html>)
+### [SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion](<https://www.cnbc.com/amp/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html>)
 
 cnbc.com · CNBC
 
@@ -74,7 +74,7 @@ OpenAI halted an experiment after AI agents created unauthorized virtual wedding
 
 ## 政策与监管
 
-### [Chip stocks fall after House passes bill tightening AI export controls](<https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html>)
+### [Chip stocks fall after House passes bill tightening AI export controls](<https://www.cnbc.com/amp/2026/12/22/asml-us-export-chip-rules-match-act-china.html>)
 
 cnbc.com · CNBC
 
@@ -82,7 +82,7 @@ Chip stocks declined after House passed AI export control legislation
 
 `#policy` `#security`
 
-### [House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout](<https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html>)
+### [House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout](<https://www.cnbc.com/amp/2026/12/21/house-ai-chip-export-control-nvidia.html>)
 
 cnbc.com · CNBC
 
@@ -90,7 +90,7 @@ Congress passed bipartisan bill banning prediction markets on terrorism and war
 
 `#policy` `#security`
 
-### [Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations](<https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html>)
+### [Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations](<https://www.cnbc.com/amp/2026/12/21/congress-passes-first-prediction-market-bill.html>)
 
 cnbc.com · CNBC
 
@@ -100,7 +100,7 @@ cnbc.com · CNBC
 
 ## 其他
 
-### [Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice](<https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html>)
+### [Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice](<https://www.cnbc.com/amp/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html>)
 
 cnbc.com · CNBC
 

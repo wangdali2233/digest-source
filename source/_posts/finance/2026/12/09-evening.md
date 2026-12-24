@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [China's inflation boost is losing steam as economists warn of return to producer deflation next year](<https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html>)
-2. [Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback](<https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html>)
-3. [Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business](<https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html>)
+1. [China's inflation boost is losing steam as economists warn of return to producer deflation next year](<https://www.cnbc.com/amp/2026/12/09/china-inflation-consumer-demand-producer-prices-.html>)
+2. [Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback](<https://www.cnbc.com/amp/2026/12/09/stellantis-shares-turnaround-plan.html>)
+3. [Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business](<https://www.cnbc.com/amp/2026/12/09/samsung-modexus-data-center-ai-cooling-.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [China's inflation boost is losing steam as economists warn of return to producer deflation next year](<https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html>)
+### [China's inflation boost is losing steam as economists warn of return to producer deflation next year](<https://www.cnbc.com/amp/2026/12/09/china-inflation-consumer-demand-producer-prices-.html>)
 
 cnbc.com · CNBC
 
@@ -28,43 +28,43 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business](<https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html>)
+### [Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business](<https://www.cnbc.com/amp/2026/12/09/samsung-modexus-data-center-ai-cooling-.html>)
 
 cnbc.com · CNBC
 
 三星拟145亿美元收购美国散热商Modexus
 
-### [Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions](<https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html>)
+### [Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions](<https://www.cnbc.com/amp/2026/12/09/iran-trump-war-oil-hormuz.html>)
 
 cnbc.com · CNBC
 
 胡塞武装打击利雅得塔楼致13人受伤
 
-### [Nvidia's credit rating could be next casualty of Jensen Huang scandal](<https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html>)
+### [Nvidia's credit rating could be next casualty of Jensen Huang scandal](<https://www.cnbc.com/amp/2026/12/08/nvidia-credit-rating-jensen-huang.html>)
 
 cnbc.com · CNBC
 
 Nvidia信用评级或因黄仁勋争议受影响
 
-### [Israel is one vote away from a post-Netanyahu era. Here's what could change](<https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html>)
+### [Israel is one vote away from a post-Netanyahu era. Here's what could change](<https://www.cnbc.com/amp/2026/12/09/israel-eisenkot-government-policy.html>)
 
 cnbc.com · CNBC
 
 以色列或迎内塔尼亚胡后时代
 
-### [Jensen Huang spotlight hides bigger shift in U.S.-China tech race](<https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html>)
+### [Jensen Huang spotlight hides bigger shift in U.S.-China tech race](<https://www.cnbc.com/amp/2026/12/09/us-china-tech-industrial-policy.html>)
 
 cnbc.com · CNBC
 
 黄仁勋事件掩盖中美科技竞赛更大转变
 
-### [Lululemon says it will exit footwear category, reports declining sales](<https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html>)
+### [Lululemon says it will exit footwear category, reports declining sales](<https://www.cnbc.com/amp/2026/12/08/lululemon-lulu-q3-2026-earnings.html>)
 
 cnbc.com · CNBC
 
 Lululemon将退出鞋类业务并报告销售下降
 
-### [Congress scrambles to avoid government shutdown looming days away](<https://www.cnbc.com/2026/12/08/government-shutdown-congress.html>)
+### [Congress scrambles to avoid government shutdown looming days away](<https://www.cnbc.com/amp/2026/12/08/government-shutdown-congress.html>)
 
 cnbc.com · CNBC
 
@@ -82,7 +82,7 @@ cnbc.com · CNBC
 
 上调强生目标价并提及波音最新交付
 
-### [Anthropic restricts Claude AI models from being used to break cryptography](<https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html>)
+### [Anthropic restricts Claude AI models from being used to break cryptography](<https://www.cnbc.com/amp/2026/12/08/anthropic-claude-ai-cryptography.html>)
 
 cnbc.com · CNBC
 
@@ -90,7 +90,7 @@ Anthropic限制Claude模型用于破解密码学
 
 ## 公司
 
-### [Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback](<https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html>)
+### [Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback](<https://www.cnbc.com/amp/2026/12/09/stellantis-shares-turnaround-plan.html>)
 
 cnbc.com · CNBC
 

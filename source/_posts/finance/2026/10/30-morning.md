@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Third-quarter U.S. GDP increases a better-than-expected 3.4% as September inflation accelerates](<https://www.cnbc.com/2026/10/29/pce-inflation-report-september-2026-.html>)
-2. [Alphabet earnings miss reflects first real sign that AI is taking a bite out of search](<https://www.cnbc.com/2026/10/29/alphabet-google-search-ai-earnings.html>)
-3. [Big Oil earnings are set to surge. Why investors may want to be cautious](<https://www.cnbc.com/2026/10/29/big-oil-earnings-are-set-to-surge-why-investors-may-want-to-be-cautious.html>)
+1. [Third-quarter U.S. GDP increases a better-than-expected 3.4% as September inflation accelerates](<https://www.cnbc.com/amp/2026/10/29/pce-inflation-report-september-2026-.html>)
+2. [Alphabet earnings miss reflects first real sign that AI is taking a bite out of search](<https://www.cnbc.com/amp/2026/10/29/alphabet-google-search-ai-earnings.html>)
+3. [Big Oil earnings are set to surge. Why investors may want to be cautious](<https://www.cnbc.com/amp/2026/10/29/big-oil-earnings-are-set-to-surge-why-investors-may-want-to-be-cautious.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Third-quarter U.S. GDP increases a better-than-expected 3.4% as September inflation accelerates](<https://www.cnbc.com/2026/10/29/pce-inflation-report-september-2026-.html>)
+### [Third-quarter U.S. GDP increases a better-than-expected 3.4% as September inflation accelerates](<https://www.cnbc.com/amp/2026/10/29/pce-inflation-report-september-2026-.html>)
 
 cnbc.com · CNBC
 
@@ -40,7 +40,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [Big Oil earnings are set to surge. Why investors may want to be cautious](<https://www.cnbc.com/2026/10/29/big-oil-earnings-are-set-to-surge-why-investors-may-want-to-be-cautious.html>)
+### [Big Oil earnings are set to surge. Why investors may want to be cautious](<https://www.cnbc.com/amp/2026/10/29/big-oil-earnings-are-set-to-surge-why-investors-may-want-to-be-cautious.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ bbc.co.uk · BBC 商业
 
 DoorDash以170亿美元收购Instacart，扩大客户选择
 
-### [Steve Eisman gets more conservative with portfolio as AI trade nears 'tipping point'](<https://www.cnbc.com/2026/10/29/steve-eisman-gets-more-conservative-with-portfolio-as-ai-trade-nears-tipping-point.html>)
+### [Steve Eisman gets more conservative with portfolio as AI trade nears 'tipping point'](<https://www.cnbc.com/amp/2026/10/29/steve-eisman-gets-more-conservative-with-portfolio-as-ai-trade-nears-tipping-point.html>)
 
 cnbc.com · CNBC
 
@@ -72,13 +72,13 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Alphabet earnings miss reflects first real sign that AI is taking a bite out of search](<https://www.cnbc.com/2026/10/29/alphabet-google-search-ai-earnings.html>)
+### [Alphabet earnings miss reflects first real sign that AI is taking a bite out of search](<https://www.cnbc.com/amp/2026/10/29/alphabet-google-search-ai-earnings.html>)
 
 cnbc.com · CNBC
 
 Alphabet收益不及预期，显示AI正侵蚀搜索业务收入
 
-### [Eli Lilly hikes sales outlook, as CEO says there's room for 'dramatic' obesity market expansion](<https://www.cnbc.com/2026/10/29/eli-lilly-lly-earnings-q3-2026.html>)
+### [Eli Lilly hikes sales outlook, as CEO says there's room for 'dramatic' obesity market expansion](<https://www.cnbc.com/amp/2026/10/29/eli-lilly-lly-earnings-q3-2026.html>)
 
 cnbc.com · CNBC
 

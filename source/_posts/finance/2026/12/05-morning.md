@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed](<https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html>)
-2. [10-year Treasury yield slides after unexpected November decline in jobs](<https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html>)
+1. [Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed](<https://www.cnbc.com/amp/2026/12/04/jobs-report-november-2026-.html>)
+2. [10-year Treasury yield slides after unexpected November decline in jobs](<https://www.cnbc.com/amp/2026/12/04/treasury-yields-bonds-fed.html>)
 3. [Surprise 6,000 fall in US jobs in November ahead of Fed rate decision](<https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss>)
 
 <!-- more -->
 
 ## 市场
 
-### [Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed](<https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html>)
+### [Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed](<https://www.cnbc.com/amp/2026/12/04/jobs-report-november-2026-.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#rates`
 
-### [10-year Treasury yield slides after unexpected November decline in jobs](<https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html>)
+### [10-year Treasury yield slides after unexpected November decline in jobs](<https://www.cnbc.com/amp/2026/12/04/treasury-yields-bonds-fed.html>)
 
 cnbc.com · CNBC
 
@@ -44,7 +44,7 @@ bbc.co.uk · BBC 商业
 
 `#rates`
 
-### [Brian Sullivan: Why oil could fall to $60 a barrel next year](<https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html>)
+### [Brian Sullivan: Why oil could fall to $60 a barrel next year](<https://www.cnbc.com/amp/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html>)
 
 cnbc.com · CNBC
 
@@ -68,7 +68,7 @@ OpenAI营收不及内部目标引发AI融资与算力需求担忧，资金转向
 
 `#earnings` `#ai`
 
-### [Bitcoin sell-off tests Trump Media’s new $200 million loan](<https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html>)
+### [Bitcoin sell-off tests Trump Media’s new $200 million loan](<https://www.cnbc.com/amp/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html>)
 
 cnbc.com · CNBC
 
@@ -78,13 +78,13 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech](<https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html>)
+### [TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech](<https://www.cnbc.com/amp/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html>)
 
 cnbc.com · CNBC
 
 台积电在亚利桑那追加投资，该园区预计带来直接与间接就业
 
-### [Carl Icahn's stock tumbles nearly 20% on report creditors seeking action](<https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html>)
+### [Carl Icahn's stock tumbles nearly 20% on report creditors seeking action](<https://www.cnbc.com/amp/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html>)
 
 cnbc.com · CNBC
 

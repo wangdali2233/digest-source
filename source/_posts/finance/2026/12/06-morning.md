@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Bitcoin trades below $41,000, cut in half in one month from AI encryption fears](<https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html>)
-2. [Trump just signed a law to speed up energy projects. What it means for consumers and businesses](<https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html>)
-3. [Nvidia's 10-Q delay adds to investor anxiety over Huang testimony](<https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html>)
+1. [Bitcoin trades below $41,000, cut in half in one month from AI encryption fears](<https://www.cnbc.com/amp/2026/12/05/bitcoin-ai-encryption-quantum-risk.html>)
+2. [Trump just signed a law to speed up energy projects. What it means for consumers and businesses](<https://www.cnbc.com/amp/2026/12/05/baaja-permitting-law-energy-data-centers.html>)
+3. [Nvidia's 10-Q delay adds to investor anxiety over Huang testimony](<https://www.cnbc.com/amp/2026/12/05/nvidia-10-q-delay-investors.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [Trump just signed a law to speed up energy projects. What it means for consumers and businesses](<https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html>)
+### [Trump just signed a law to speed up energy projects. What it means for consumers and businesses](<https://www.cnbc.com/amp/2026/12/05/baaja-permitting-law-energy-data-centers.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC](<https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html>)
+### [Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC](<https://www.cnbc.com/amp/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html>)
 
 cnbc.com · CNBC
 
@@ -48,7 +48,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Nvidia's 10-Q delay adds to investor anxiety over Huang testimony](<https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html>)
+### [Nvidia's 10-Q delay adds to investor anxiety over Huang testimony](<https://www.cnbc.com/amp/2026/12/05/nvidia-10-q-delay-investors.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ cnbc.com · CNBC
 
 `#policy` `#regulation`
 
-### [Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show](<https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html>)
+### [Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show](<https://www.cnbc.com/amp/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 `#policy` `#cbank`
 
-### [Jensen Huang’s drubbing in Washington has open-source AI developers on edge](<https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html>)
+### [Jensen Huang’s drubbing in Washington has open-source AI developers on edge](<https://www.cnbc.com/amp/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 `#policy` `#regulation`
 
-### [Trump names Michael Waltz as White House press secretary](<https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html>)
+### [Trump names Michael Waltz as White House press secretary](<https://www.cnbc.com/amp/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 `#policy` `#cbank`
 
-### [How new student loan limits could upend a growing healthcare profession](<https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html>)
+### [How new student loan limits could upend a growing healthcare profession](<https://www.cnbc.com/amp/2026/12/05/student-loan-limits-physician-assistants.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#policy` `#security`
 
-### [AI notetakers are spreading at work. The legal risks are growing](<https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html>)
+### [AI notetakers are spreading at work. The legal risks are growing](<https://www.cnbc.com/amp/2026/12/05/ai-notetaker-workplace-legal-risks.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ AI会议记录工具普及引发隐私诉讼，Otter.ai和Granola面临集体诉
 
 `#policy` `#regulation`
 
-### [AI is changing the labor market — even if it’s not killing jobs](<https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html>)
+### [AI is changing the labor market — even if it’s not killing jobs](<https://www.cnbc.com/amp/2026/12/05/ai-job-market-hiring-workplace-changes.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ AI未导致大规模失业但改变招聘标准与工作方式，实际应用落
 
 ## 其他
 
-### [Bitcoin trades below $41,000, cut in half in one month from AI encryption fears](<https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html>)
+### [Bitcoin trades below $41,000, cut in half in one month from AI encryption fears](<https://www.cnbc.com/amp/2026/12/05/bitcoin-ai-encryption-quantum-risk.html>)
 
 cnbc.com · CNBC
 

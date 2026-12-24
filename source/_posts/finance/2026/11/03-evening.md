@@ -12,14 +12,14 @@ comments: false
 
 ## 今日要点
 
-1. [DOJ asks Supreme Court to block California counting disputed mail-in ballots](<https://www.cnbc.com/2026/11/02/supreme-court-california-mail-ballots-election.html>)
-2. [Lumentum CEO touts 'enormous' opportunity in massive AI connectivity deal with Marvell](<https://www.cnbc.com/2026/11/02/marvell-lumentum-ai-deal.html>)
+1. [DOJ asks Supreme Court to block California counting disputed mail-in ballots](<https://www.cnbc.com/amp/2026/11/02/supreme-court-california-mail-ballots-election.html>)
+2. [Lumentum CEO touts 'enormous' opportunity in massive AI connectivity deal with Marvell](<https://www.cnbc.com/amp/2026/11/02/marvell-lumentum-ai-deal.html>)
 
 <!-- more -->
 
 ## 公司
 
-### [Lumentum CEO touts 'enormous' opportunity in massive AI connectivity deal with Marvell](<https://www.cnbc.com/2026/11/02/marvell-lumentum-ai-deal.html>)
+### [Lumentum CEO touts 'enormous' opportunity in massive AI connectivity deal with Marvell](<https://www.cnbc.com/amp/2026/11/02/marvell-lumentum-ai-deal.html>)
 
 cnbc.com · CNBC
 
@@ -29,7 +29,7 @@ Lumentum CEO 称与 Marvell 的 AI 互联大单带来巨大机遇
 
 ## 政策与监管
 
-### [DOJ asks Supreme Court to block California counting disputed mail-in ballots](<https://www.cnbc.com/2026/11/02/supreme-court-california-mail-ballots-election.html>)
+### [DOJ asks Supreme Court to block California counting disputed mail-in ballots](<https://www.cnbc.com/amp/2026/11/02/supreme-court-california-mail-ballots-election.html>)
 
 cnbc.com · CNBC
 

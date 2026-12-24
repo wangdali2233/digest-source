@@ -12,9 +12,9 @@ comments: false
 
 ## 今日要点
 
-1. [CFTC finalizes rules for reviewing prediction-market event contracts](<https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html>)
-2. [Junk bond yields top 18% as CCC stress grows. What it means for fund investors](<https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html>)
-3. [Vanguard developing target-date fund with private assets for 401(k) savers](<https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html>)
+1. [CFTC finalizes rules for reviewing prediction-market event contracts](<https://www.cnbc.com/amp/2026/12/04/cftc-prediction-market-event-contract-rule.html>)
+2. [Junk bond yields top 18% as CCC stress grows. What it means for fund investors](<https://www.cnbc.com/amp/2026/12/04/junk-bond-ccc-yields-bond-funds.html>)
+3. [Vanguard developing target-date fund with private assets for 401(k) savers](<https://www.cnbc.com/amp/2026/12/04/vanguard-target-date-funds-private-equity-401k.html>)
 
 <!-- more -->
 
@@ -28,7 +28,7 @@ bbc.co.uk · BBC 商业
 
 `#policy`
 
-### [China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles](<https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html>)
+### [China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles](<https://www.cnbc.com/amp/2026/12/05/china-clean-tech-exports-carbon-emissions.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#trade`
 
-### [As bitcoin price falls, investors can get a tax break — but there are key things to know](<https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html>)
+### [As bitcoin price falls, investors can get a tax break — but there are key things to know](<https://www.cnbc.com/amp/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html>)
 
 cnbc.com · CNBC
 
@@ -44,7 +44,7 @@ cnbc.com · CNBC
 
 `#policy`
 
-### [Potential government shutdown could derail holiday travel](<https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html>)
+### [Potential government shutdown could derail holiday travel](<https://www.cnbc.com/amp/2026/12/04/government-shutdown-holiday-travel.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Junk bond yields top 18% as CCC stress grows. What it means for fund investors](<https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html>)
+### [Junk bond yields top 18% as CCC stress grows. What it means for fund investors](<https://www.cnbc.com/amp/2026/12/04/junk-bond-ccc-yields-bond-funds.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ CCC 级垃圾债收益率飙升至 18%，拖累高收益债券指数回报，显
 
 `#rates`
 
-### [Vanguard developing target-date fund with private assets for 401(k) savers](<https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html>)
+### [Vanguard developing target-date fund with private assets for 401(k) savers](<https://www.cnbc.com/amp/2026/12/04/vanguard-target-date-funds-private-equity-401k.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ Vanguard 计划推出包含私募资产的目标日期基金，将私募股权�
 
 `#business`
 
-### [Bitcoin faces a race against time to prepare for quantum threat](<https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html>)
+### [Bitcoin faces a race against time to prepare for quantum threat](<https://www.cnbc.com/amp/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ NSA 警告量子计算威胁引发比特币抛售，业界称虽无迫在眉睫�
 
 ## 公司
 
-### [OpenAI tells employees it must ‘lean into the pressures’ of being public company](<https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html>)
+### [OpenAI tells employees it must ‘lean into the pressures’ of being public company](<https://www.cnbc.com/amp/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html>)
 
 cnbc.com · CNBC
 
@@ -90,7 +90,7 @@ OpenAI 总裁布罗克曼要求员工适应上市公司监管压力，聚焦营�
 
 ## 政策与监管
 
-### [CFTC finalizes rules for reviewing prediction-market event contracts](<https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html>)
+### [CFTC finalizes rules for reviewing prediction-market event contracts](<https://www.cnbc.com/amp/2026/12/04/cftc-prediction-market-event-contract-rule.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ CFTC 发布最终规则，建立框架审查预测市场事件合约是否涉及
 
 `#regulation`
 
-### [Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says](<https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html>)
+### [Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says](<https://www.cnbc.com/amp/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html>)
 
 cnbc.com · CNBC
 
@@ -116,7 +116,7 @@ bbc.co.uk · BBC 商业
 
 ## 其他
 
-### [Business leaders warn AI boom could be leaving Black Americans behind](<https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html>)
+### [Business leaders warn AI boom could be leaving Black Americans behind](<https://www.cnbc.com/amp/2026/12/04/ai-black-workers-jobs.html>)
 
 cnbc.com · CNBC
 

@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Nissan cuts sales forecast again on China woes as CEO outlines plan to fight back](<https://www.cnbc.com/2026/11/11/nissan-sales-forecast-earnings-china.html>)
-2. [CFTC investigates if Kalshi improperly self-certified event contracts](<https://www.cnbc.com/2026/11/11/cftc-investigates-if-kalshi-improperly-self-certified-event-contracts.html>)
-3. [Prediction markets tied to clinical trials and drug approvals draw lawmakers' ire](<https://www.cnbc.com/2026/11/11/kalsi-polymarket-prediction-market-senators-hhs-drug-approval.html>)
+1. [Nissan cuts sales forecast again on China woes as CEO outlines plan to fight back](<https://www.cnbc.com/amp/2026/11/11/nissan-sales-forecast-earnings-china.html>)
+2. [CFTC investigates if Kalshi improperly self-certified event contracts](<https://www.cnbc.com/amp/2026/11/11/cftc-investigates-if-kalshi-improperly-self-certified-event-contracts.html>)
+3. [Prediction markets tied to clinical trials and drug approvals draw lawmakers' ire](<https://www.cnbc.com/amp/2026/11/11/kalsi-polymarket-prediction-market-senators-hhs-drug-approval.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Social Security could pay full benefits until 2059 if taxable payroll kept pace with GDP: AARP report](<https://www.cnbc.com/2026/11/11/social-security-benefits-taxable-payroll-gdp.html>)
+### [Social Security could pay full benefits until 2059 if taxable payroll kept pace with GDP: AARP report](<https://www.cnbc.com/amp/2026/11/11/social-security-benefits-taxable-payroll-gdp.html>)
 
 cnbc.com · CNBC
 
@@ -28,19 +28,19 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [CFTC investigates if Kalshi improperly self-certified event contracts](<https://www.cnbc.com/2026/11/11/cftc-investigates-if-kalshi-improperly-self-certified-event-contracts.html>)
+### [CFTC investigates if Kalshi improperly self-certified event contracts](<https://www.cnbc.com/amp/2026/11/11/cftc-investigates-if-kalshi-improperly-self-certified-event-contracts.html>)
 
 cnbc.com · CNBC
 
 CFTC调查Kalshi合约自证申报问题
 
-### [Prediction markets tied to clinical trials and drug approvals draw lawmakers' ire](<https://www.cnbc.com/2026/11/11/kalsi-polymarket-prediction-market-senators-hhs-drug-approval.html>)
+### [Prediction markets tied to clinical trials and drug approvals draw lawmakers' ire](<https://www.cnbc.com/amp/2026/11/11/kalsi-polymarket-prediction-market-senators-hhs-drug-approval.html>)
 
 cnbc.com · CNBC
 
 两参议员担忧临床试验预测市场风险
 
-### [Zelenskyy warns Ukraine is 'not real estate' as experts say a Russia peace deal remains elusive](<https://www.cnbc.com/2026/11/11/ukraine-russia-peace-talks-zelenskyy-putin.html>)
+### [Zelenskyy warns Ukraine is 'not real estate' as experts say a Russia peace deal remains elusive](<https://www.cnbc.com/amp/2026/11/11/ukraine-russia-peace-talks-zelenskyy-putin.html>)
 
 cnbc.com · CNBC
 
@@ -52,7 +52,7 @@ cnbc.com · CNBC
 
 Costco宣布特别股息和股票回购计划
 
-### [CoreWeave soars more than 24% for best day since April 2025 after strong Q3 report](<https://www.cnbc.com/2026/11/11/coreweave-crwv-outlook-earnings-ai.html>)
+### [CoreWeave soars more than 24% for best day since April 2025 after strong Q3 report](<https://www.cnbc.com/amp/2026/11/11/coreweave-crwv-outlook-earnings-ai.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ bbc.co.uk · BBC 商业
 
 西班牙工人举行14年来首次全国大罢工
 
-### [Hundreds of schools in Italy, UK evacuated over 'hoax' bomb threats](<https://www.cnbc.com/2026/11/11/hoax-bomb-threats-schools-italy-uk.html>)
+### [Hundreds of schools in Italy, UK evacuated over 'hoax' bomb threats](<https://www.cnbc.com/amp/2026/11/11/hoax-bomb-threats-schools-italy-uk.html>)
 
 cnbc.com · CNBC
 
@@ -84,7 +84,7 @@ bbc.co.uk · BBC 商业
 
 ## 公司
 
-### [Nissan cuts sales forecast again on China woes as CEO outlines plan to fight back](<https://www.cnbc.com/2026/11/11/nissan-sales-forecast-earnings-china.html>)
+### [Nissan cuts sales forecast again on China woes as CEO outlines plan to fight back](<https://www.cnbc.com/amp/2026/11/11/nissan-sales-forecast-earnings-china.html>)
 
 cnbc.com · CNBC
 
@@ -92,7 +92,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [How Democrats could snarl Trump administration stakes in private sector companies](<https://www.cnbc.com/2026/11/11/trump-company-equity-takes.html>)
+### [How Democrats could snarl Trump administration stakes in private sector companies](<https://www.cnbc.com/amp/2026/11/11/trump-company-equity-takes.html>)
 
 cnbc.com · CNBC
 

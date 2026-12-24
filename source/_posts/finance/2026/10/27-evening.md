@@ -14,7 +14,7 @@ comments: false
 
 1. [October 2026 euro area bank lending survey](<https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261027~506ef03145.en.html>)
 2. [Donald Trump's biggest economic problem looks strangely familiar](<https://www.bbc.co.uk/news/articles/cwvg0ddz1z77o?at_medium=RSS&at_campaign=rss>)
-3. [As AI becomes more fractured, one names stands out: AMD](<https://www.cnbc.com/2026/10/26/-as-ai-becomes-more-fractured-one-names-stands-out-amd.html>)
+3. [As AI becomes more fractured, one names stands out: AMD](<https://www.cnbc.com/amp/2026/10/26/-as-ai-becomes-more-fractured-one-names-stands-out-amd.html>)
 
 <!-- more -->
 
@@ -46,7 +46,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [As AI becomes more fractured, one names stands out: AMD](<https://www.cnbc.com/2026/10/26/-as-ai-becomes-more-fractured-one-names-stands-out-amd.html>)
+### [As AI becomes more fractured, one names stands out: AMD](<https://www.cnbc.com/amp/2026/10/26/-as-ai-becomes-more-fractured-one-names-stands-out-amd.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ bbc.co.uk · BBC 商业
 
 ## 公司
 
-### [From Wall Street to Silicon Valley, Anthropic IPO poised to have massive 'trickle-down effect'](<https://www.cnbc.com/2026/10/26/anthropic-ipo-might-trigger-tech-reset-if-ipo-underperforms.html>)
+### [From Wall Street to Silicon Valley, Anthropic IPO poised to have massive 'trickle-down effect'](<https://www.cnbc.com/amp/2026/10/26/anthropic-ipo-might-trigger-tech-reset-if-ipo-underperforms.html>)
 
 cnbc.com · CNBC
 
@@ -90,7 +90,7 @@ bbc.co.uk · BBC 商业
 
 `#policy`
 
-### [Israeli election draws tens of thousands of citizens flying back to vote](<https://www.cnbc.com/2026/10/27/israeli-election-citizens-flying-back-vote.html>)
+### [Israeli election draws tens of thousands of citizens flying back to vote](<https://www.cnbc.com/amp/2026/10/27/israeli-election-citizens-flying-back-vote.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ cnbc.com · CNBC
 
 `#policy`
 
-### [Judge fast-tracks DOJ's Alaska Senate lawsuit as Peltola seeks dismissal before Election Day](<https://www.cnbc.com/2026/10/26/alaska-senate-peltola-doj-lawsuit-election-sullivan.html>)
+### [Judge fast-tracks DOJ's Alaska Senate lawsuit as Peltola seeks dismissal before Election Day](<https://www.cnbc.com/amp/2026/10/26/alaska-senate-peltola-doj-lawsuit-election-sullivan.html>)
 
 cnbc.com · CNBC
 

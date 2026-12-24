@@ -12,21 +12,21 @@ comments: false
 
 ## 今日要点
 
-1. [Credit card debt climbs to a record $1.29 trillion, New York Fed research finds](<https://www.cnbc.com/2026/11/10/credit-card-debt-record.html>)
-2. [Here's the inflation breakdown for October 2026 — in one chart](<https://www.cnbc.com/2026/11/10/october-2026-cpi-inflation-breakdown.html>)
+1. [Credit card debt climbs to a record $1.29 trillion, New York Fed research finds](<https://www.cnbc.com/amp/2026/11/10/credit-card-debt-record.html>)
+2. [Here's the inflation breakdown for October 2026 — in one chart](<https://www.cnbc.com/amp/2026/11/10/october-2026-cpi-inflation-breakdown.html>)
 3. [SEC Announces Enforcement Annual Results for Fiscal Year 2026](<https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Credit card debt climbs to a record $1.29 trillion, New York Fed research finds](<https://www.cnbc.com/2026/11/10/credit-card-debt-record.html>)
+### [Credit card debt climbs to a record $1.29 trillion, New York Fed research finds](<https://www.cnbc.com/amp/2026/11/10/credit-card-debt-record.html>)
 
 cnbc.com · CNBC
 
 美国信用卡债务创新高，家庭总负债达19.1万亿美元。
 
-### [Here's the inflation breakdown for October 2026 — in one chart](<https://www.cnbc.com/2026/11/10/october-2026-cpi-inflation-breakdown.html>)
+### [Here's the inflation breakdown for October 2026 — in one chart](<https://www.cnbc.com/amp/2026/11/10/october-2026-cpi-inflation-breakdown.html>)
 
 cnbc.com · CNBC
 
@@ -40,7 +40,7 @@ ecb.europa.eu · 欧洲央行
 
 ## 市场
 
-### ['Markets bottom on bad news' maxim rings true as chip stocks rally amid Nvidia scandal](<https://www.cnbc.com/2026/11/10/chip-stocks-rally-nvidia-scandal.html>)
+### ['Markets bottom on bad news' maxim rings true as chip stocks rally amid Nvidia scandal](<https://www.cnbc.com/amp/2026/11/10/chip-stocks-rally-nvidia-scandal.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ bbc.co.uk · BBC 商业
 
 Anthropic将以万亿美元估值上市，尽管警告AI风险。
 
-### [Alphabet shares appear to have bottomed. How to play it for a quick rebound](<https://www.cnbc.com/2026/11/10/alphabet-shares-appear-to-have-bottomed-how-to-play-it-for-a-quick-rebound.html>)
+### [Alphabet shares appear to have bottomed. How to play it for a quick rebound](<https://www.cnbc.com/amp/2026/11/10/alphabet-shares-appear-to-have-bottomed-how-to-play-it-for-a-quick-rebound.html>)
 
 cnbc.com · CNBC
 
@@ -78,13 +78,13 @@ Alphabet股价或已触底，具备反弹潜力。
 
 ## 公司
 
-### [Anthropic sets IPO price range of $70 to $78, looks to start trading  Nov. 19, sources say](<https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html>)
+### [Anthropic sets IPO price range of $70 to $78, looks to start trading  Nov. 19, sources say](<https://www.cnbc.com/amp/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html>)
 
 cnbc.com · CNBC
 
 Anthropic IPO定价70至78美元，11月19日上市。
 
-### [CoreWeave earnings put debt-fueled AI build-out under scrutiny](<https://www.cnbc.com/2026/11/10/coreweave-earnings-preview-debt-capex.html>)
+### [CoreWeave earnings put debt-fueled AI build-out under scrutiny](<https://www.cnbc.com/amp/2026/11/10/coreweave-earnings-preview-debt-capex.html>)
 
 cnbc.com · CNBC
 

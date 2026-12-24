@@ -12,7 +12,7 @@ comments: false
 
 ## 今日要点
 
-1. [St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation](<https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html>)
+1. [St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation](<https://www.cnbc.com/amp/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html>)
 2. [SEC Approves 2027 PCAOB Budget and Accounting Support Fee](<https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee>)
 3. [ECB adopts opinions on appointment of its future President and two Executive Board members](<https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html>)
 
@@ -20,7 +20,7 @@ comments: false
 
 ## 宏观
 
-### [St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation](<https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html>)
+### [St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation](<https://www.cnbc.com/amp/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html>)
 
 cnbc.com · CNBC
 
@@ -30,7 +30,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says](<https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html>)
+### [AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says](<https://www.cnbc.com/amp/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html>)
 
 cnbc.com · CNBC
 
@@ -40,7 +40,7 @@ JPMorgan M&A负责人称AI基础设施支出明年或见顶，或将趋平
 
 ## 公司
 
-### [ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20](<https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html>)
+### [ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20](<https://www.cnbc.com/amp/2026/12/14/asml-match-act-g20-nvidia.html>)
 
 cnbc.com · CNBC
 
@@ -48,7 +48,7 @@ ASML受困出口管制争议，美国拟立法限制其在中国销售产品
 
 `#ai` `#llm` `#policy`
 
-### [Rio Tinto bets $4 billion on copper growth despite AI jitters](<https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html>)
+### [Rio Tinto bets $4 billion on copper growth despite AI jitters](<https://www.cnbc.com/amp/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ cnbc.com · CNBC
 
 `#commodities` `#business`
 
-### [Boeing to cut more than 800 workers in Washington state](<https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html>)
+### [Boeing to cut more than 800 workers in Washington state](<https://www.cnbc.com/amp/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 `#rates` `#business`
 
-### [Stellantis stock falls as automaker cuts North American production to reduce inventories, costs](<https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html>)
+### [Stellantis stock falls as automaker cuts North American production to reduce inventories, costs](<https://www.cnbc.com/amp/2026/12/14/stellantis-idle-north-american-plants.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ BP北海资产出售事宜详情，系公司战略调整一部分
 
 `#commodities` `#trade`
 
-### [Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds](<https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html>)
+### [Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds](<https://www.cnbc.com/amp/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html>)
 
 cnbc.com · CNBC
 

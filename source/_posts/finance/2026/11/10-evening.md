@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Elizabeth Warren set to take over the Senate banking committee. Here's what she plans to do](<https://www.cnbc.com/2026/11/09/elizabeth-warren-senate-banking-agenda.html>)
-2. [Boeing to cut 5% of commercial airplane workers as production increase takes longer than expected](<https://www.cnbc.com/2026/11/09/boeing-layoffs-commercial-airplane.html>)
-3. [Millions of dollars poured into prediction markets on election night, trading on Democratic control of Congress and Texas governor's race](<https://www.cnbc.com/2026/11/09/millions-of-dollars-poured-into-prediction-markets-on-election-night.html>)
+1. [Elizabeth Warren set to take over the Senate banking committee. Here's what she plans to do](<https://www.cnbc.com/amp/2026/11/09/elizabeth-warren-senate-banking-agenda.html>)
+2. [Boeing to cut 5% of commercial airplane workers as production increase takes longer than expected](<https://www.cnbc.com/amp/2026/11/09/boeing-layoffs-commercial-airplane.html>)
+3. [Millions of dollars poured into prediction markets on election night, trading on Democratic control of Congress and Texas governor's race](<https://www.cnbc.com/amp/2026/11/09/millions-of-dollars-poured-into-prediction-markets-on-election-night.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [Millions of dollars poured into prediction markets on election night, trading on Democratic control of Congress and Texas governor's race](<https://www.cnbc.com/2026/11/09/millions-of-dollars-poured-into-prediction-markets-on-election-night.html>)
+### [Millions of dollars poured into prediction markets on election night, trading on Democratic control of Congress and Texas governor's race](<https://www.cnbc.com/amp/2026/11/09/millions-of-dollars-poured-into-prediction-markets-on-election-night.html>)
 
 cnbc.com · CNBC
 
@@ -30,7 +30,7 @@ Prediction markets accurately forecasted most congressional races before electio
 
 ## 公司
 
-### [Boeing to cut 5% of commercial airplane workers as production increase takes longer than expected](<https://www.cnbc.com/2026/11/09/boeing-layoffs-commercial-airplane.html>)
+### [Boeing to cut 5% of commercial airplane workers as production increase takes longer than expected](<https://www.cnbc.com/amp/2026/11/09/boeing-layoffs-commercial-airplane.html>)
 
 cnbc.com · CNBC
 
@@ -40,7 +40,7 @@ Boeing will reduce its commercial airplane workforce by about 5% through attriti
 
 ## 政策与监管
 
-### [Elizabeth Warren set to take over the Senate banking committee. Here's what she plans to do](<https://www.cnbc.com/2026/11/09/elizabeth-warren-senate-banking-agenda.html>)
+### [Elizabeth Warren set to take over the Senate banking committee. Here's what she plans to do](<https://www.cnbc.com/amp/2026/11/09/elizabeth-warren-senate-banking-agenda.html>)
 
 cnbc.com · CNBC
 

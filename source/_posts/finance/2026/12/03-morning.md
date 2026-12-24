@@ -14,7 +14,7 @@ comments: false
 
 1. [Boris Vujčić: Effective macroprudential policy in an uncertain world](<https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html>)
 2. [SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers](<https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers>)
-3. [Mortgage refinance demand plunges 13%, even as rates briefly fall back](<https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html>)
+3. [Mortgage refinance demand plunges 13%, even as rates briefly fall back](<https://www.cnbc.com/amp/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html>)
 
 <!-- more -->
 
@@ -28,7 +28,7 @@ ecb.europa.eu · 欧洲央行
 
 `#policy` `#cbank`
 
-### [Private companies added 76,000 jobs in November, close to expectations](<https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html>)
+### [Private companies added 76,000 jobs in November, close to expectations](<https://www.cnbc.com/amp/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#inflation`
 
-### [Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders](<https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html>)
+### [Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders](<https://www.cnbc.com/amp/2026/12/02/rubio-ukraine-war-nato-border-security.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Mortgage refinance demand plunges 13%, even as rates briefly fall back](<https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html>)
+### [Mortgage refinance demand plunges 13%, even as rates briefly fall back](<https://www.cnbc.com/amp/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 `#rates`
 
-### [The 'VIX' just did something it hasn't done in 40 years](<https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html>)
+### [The 'VIX' just did something it hasn't done in 40 years](<https://www.cnbc.com/amp/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ VIX指数大幅下跌近40年未见速度，市场恐慌指数回落支撑股市
 
 `#commodities`
 
-### [BlackRock unveils hybrid ETFs to expand access to private markets](<https://www.cnbc.com/2026/12/02/blackrock-exchange-traded-interval-fund.html>)
+### [BlackRock unveils hybrid ETFs to expand access to private markets](<https://www.cnbc.com/amp/2026/12/02/blackrock-exchange-traded-interval-fund.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ BlackRock推出新型ETF结构产品，旨在拓展普通投资者对私有市�
 
 `#business`
 
-### [JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'](<https://www.cnbc.com/2026/12/02/jpmorgans-chief-climate-advisor-on-extreme-weather-and-real-estate.html>)
+### [JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'](<https://www.cnbc.com/amp/2026/12/02/jpmorgans-chief-climate-advisor-on-extreme-weather-and-real-estate.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ bbc.co.uk · BBC 商业
 
 ## 公司
 
-### [Salesforce stock sinks 10% on weak earnings and revenue forecast](<https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html>)
+### [Salesforce stock sinks 10% on weak earnings and revenue forecast](<https://www.cnbc.com/amp/2026/12/02/salesforce-crm-q3-earnings-report-2027.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ Salesforce财报不及预期股价下跌，营收增长放缓，市场对其前�
 
 `#earnings`
 
-### [Anthropic gives the encryption industry a scare. What investors need to know](<https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html>)
+### [Anthropic gives the encryption industry a scare. What investors need to know](<https://www.cnbc.com/amp/2026/12/02/anthropic-cryptography-post-quantum-security.html>)
 
 cnbc.com · CNBC
 
@@ -104,7 +104,7 @@ Anthropic披露量子计算对现有加密货币构成理论威胁，行业需�
 
 `#ai` `#security`
 
-### [Macy's stock drops 15% as guidance underwhelms Wall Street](<https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html>)
+### [Macy's stock drops 15% as guidance underwhelms Wall Street](<https://www.cnbc.com/amp/2026/12/02/macys-m-q3-2026-earnings.html>)
 
 cnbc.com · CNBC
 

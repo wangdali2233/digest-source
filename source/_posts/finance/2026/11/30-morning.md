@@ -12,7 +12,7 @@ comments: false
 
 ## 今日要点
 
-1. [Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction](<https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html>)
+1. [Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction](<https://www.cnbc.com/amp/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html>)
 2. [Why solo dining is a rising self-care trend](<https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss>)
 
 <!-- more -->
@@ -27,7 +27,7 @@ bbc.co.uk · BBC 商业
 
 ## 其他
 
-### [Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction](<https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html>)
+### [Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction](<https://www.cnbc.com/amp/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html>)
 
 cnbc.com · CNBC
 

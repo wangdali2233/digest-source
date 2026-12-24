@@ -12,7 +12,7 @@ comments: false
 
 ## 今日要点
 
-1. [Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table](<https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html>)
+1. [Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table](<https://www.cnbc.com/amp/2026/12/19/secure-3-retirement-congress-2027.html>)
 2. [From market rout to rally: How we navigated Wall Street's wild week in stocks](<https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html>)
 3. [You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it](<https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html>)
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#trade` `#fx` `#commodities`
 
-### [How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI](<https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html>)
+### [How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI](<https://www.cnbc.com/amp/2026/12/19/gta-6-ai-pc-builds.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table](<https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html>)
+### [Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table](<https://www.cnbc.com/amp/2026/12/19/secure-3-retirement-congress-2027.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 `#policy` `#cbank`
 
-### [Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds](<https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html>)
+### [Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds](<https://www.cnbc.com/amp/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html>)
 
 cnbc.com · CNBC
 

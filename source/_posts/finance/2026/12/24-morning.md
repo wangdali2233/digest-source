@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [U.S., China extend trade truce by six months as Trump weighs AI chip export bill](<https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html>)
-2. [10-year Treasury yield rises to 5.02% as inflation remains elevated](<https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html>)
-3. [Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts](<https://www.cnbc.com/2026/12/23/trump-farm-bill.html>)
+1. [U.S., China extend trade truce by six months as Trump weighs AI chip export bill](<https://www.cnbc.com/amp/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html>)
+2. [10-year Treasury yield rises to 5.02% as inflation remains elevated](<https://www.cnbc.com/amp/2026/12/23/treasury-yields-bonds-fed.html>)
+3. [Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts](<https://www.cnbc.com/amp/2026/12/23/trump-farm-bill.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Republicans are losing faith in the economy under Trump, surveys show](<https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html>)
+### [Republicans are losing faith in the economy under Trump, surveys show](<https://www.cnbc.com/amp/2026/12/23/republicans-economy-confidence-trump.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#inflation` `#rates`
 
-### [Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia](<https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html>)
+### [Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia](<https://www.cnbc.com/amp/2026/12/23/imf-ukraine-debt-ceasfire-russia.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ IMF警告乌克兰债务不可持续，假日停火前夕发布
 
 ## 市场
 
-### [10-year Treasury yield rises to 5.02% as inflation remains elevated](<https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html>)
+### [10-year Treasury yield rises to 5.02% as inflation remains elevated](<https://www.cnbc.com/amp/2026/12/23/treasury-yields-bonds-fed.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 `#rates` `#inflation`
 
-### [This consumer stock just went through a dramatic momentum shift. How to trade it from here](<https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html>)
+### [This consumer stock just went through a dramatic momentum shift. How to trade it from here](<https://www.cnbc.com/amp/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ Chewy股价突破动量阻力，技术面转强
 
 ## 公司
 
-### [ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia](<https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html>)
+### [ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia](<https://www.cnbc.com/amp/2026/12/23/asml-ai-chip-export-bill-china.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ ASML推动游说修改AI芯出口法案以保护中国业务
 
 `#policy` `#ai`
 
-### [UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power](<https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html>)
+### [UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power](<https://www.cnbc.com/amp/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 `#business` `#policy`
 
-### [A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race](<https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html>)
+### [A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race](<https://www.cnbc.com/amp/2026/12/23/jj-ramantamig-multiple-myeloma.html>)
 
 cnbc.com · CNBC
 
@@ -82,7 +82,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [U.S., China extend trade truce by six months as Trump weighs AI chip export bill](<https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html>)
+### [U.S., China extend trade truce by six months as Trump weighs AI chip export bill](<https://www.cnbc.com/amp/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html>)
 
 cnbc.com · CNBC
 
@@ -90,7 +90,7 @@ cnbc.com · CNBC
 
 `#policy` `#trade` `#ai`
 
-### [Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts](<https://www.cnbc.com/2026/12/23/trump-farm-bill.html>)
+### [Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts](<https://www.cnbc.com/amp/2026/12/23/trump-farm-bill.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ cnbc.com · CNBC
 
 `#policy` `#trade`
 
-### [States launch home energy rebates after hiatus — some consumers can get $14,000 or more](<https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html>)
+### [States launch home energy rebates after hiatus — some consumers can get $14,000 or more](<https://www.cnbc.com/amp/2026/12/23/states-home-energy-rebates-rollout.html>)
 
 cnbc.com · CNBC
 
@@ -114,7 +114,7 @@ bbc.co.uk · BBC 商业
 
 `#policy` `#trade` `#ai`
 
-### [SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits](<https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html>)
+### [SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits](<https://www.cnbc.com/amp/2026/12/23/spacex-starlink-ukraine-drone-use.html>)
 
 cnbc.com · CNBC
 

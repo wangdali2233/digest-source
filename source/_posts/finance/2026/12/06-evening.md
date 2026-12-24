@@ -12,8 +12,8 @@ comments: false
 
 ## 今日要点
 
-1. [AI is changing engineering’s grunt work. Could that help solve its skills shortage?](<https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html>)
-2. [From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk](<https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html>)
+1. [AI is changing engineering’s grunt work. Could that help solve its skills shortage?](<https://www.cnbc.com/amp/2026/12/06/ai-engineering-jobs-career-work.html>)
+2. [From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk](<https://www.cnbc.com/amp/2026/12/06/cyber-attacks-health-pharma-patients.html>)
 3. [Jensen Huang's Senate grilling may be just a preview for what big tech has coming](<https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss>)
 
 <!-- more -->
@@ -36,7 +36,7 @@ bbc.co.uk · BBC 商业
 
 ## 公司
 
-### [AI is changing engineering’s grunt work. Could that help solve its skills shortage?](<https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html>)
+### [AI is changing engineering’s grunt work. Could that help solve its skills shortage?](<https://www.cnbc.com/amp/2026/12/06/ai-engineering-jobs-career-work.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ bbc.co.uk · BBC 商业
 
 ## 政策与监管
 
-### [From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk](<https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html>)
+### [From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk](<https://www.cnbc.com/amp/2026/12/06/cyber-attacks-health-pharma-patients.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 ## 其他
 
-### [Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people](<https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html>)
+### [Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people](<https://www.cnbc.com/amp/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html>)
 
 cnbc.com · CNBC
 

@@ -13,14 +13,14 @@ comments: false
 ## 今日要点
 
 1. [SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors](<https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors>)
-2. [AMD dives on short-seller report of alleged China exposure](<https://www.cnbc.com/2026/11/19/amd-falls-on-short-seller-report-of-alleged-china-exposure.html>)
+2. [AMD dives on short-seller report of alleged China exposure](<https://www.cnbc.com/amp/2026/11/19/amd-falls-on-short-seller-report-of-alleged-china-exposure.html>)
 3. [S&P 500 heads for 6th straight decline. Plus, J&J advances two key products](<https://www.cnbc.com/investingclub/2026/11/19/sp-500-heads-for-6th-straight-decline-plus-jj-advances-two-key-products.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Trump, Xi, Putin said they plan to boost oil production, revamp UN after trilateral talks](<https://www.cnbc.com/2026/11/19/trump-xi-putin-trilateral-meeting-china.html>)
+### [Trump, Xi, Putin said they plan to boost oil production, revamp UN after trilateral talks](<https://www.cnbc.com/amp/2026/11/19/trump-xi-putin-trilateral-meeting-china.html>)
 
 cnbc.com · CNBC
 
@@ -30,7 +30,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [AMD dives on short-seller report of alleged China exposure](<https://www.cnbc.com/2026/11/19/amd-falls-on-short-seller-report-of-alleged-china-exposure.html>)
+### [AMD dives on short-seller report of alleged China exposure](<https://www.cnbc.com/amp/2026/11/19/amd-falls-on-short-seller-report-of-alleged-china-exposure.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 `#earnings`
 
-### [Trump bought Nvidia, Palantir, SpaceX in September as federal deals, White House ties grew](<https://www.cnbc.com/2026/11/19/trump-nvidia-spacex-palantir-stock-trades-september.html>)
+### [Trump bought Nvidia, Palantir, SpaceX in September as federal deals, White House ties grew](<https://www.cnbc.com/amp/2026/11/19/trump-nvidia-spacex-palantir-stock-trades-september.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 `#hardware` `#policy`
 
-### [Gold's bad year is getting worse. Why its price keeps falling](<https://www.cnbc.com/2026/11/19/gold-prices-fall-fed-rates-dollar.html>)
+### [Gold's bad year is getting worse. Why its price keeps falling](<https://www.cnbc.com/amp/2026/11/19/gold-prices-fall-fed-rates-dollar.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs](<https://www.cnbc.com/2026/11/19/walmart-wmt-q3-2026-earnings.html>)
+### [Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs](<https://www.cnbc.com/amp/2026/11/19/walmart-wmt-q3-2026-earnings.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 `#earnings` `#business`
 
-### [Jensen Huang's — and Nvidia's — legal exposure balloons](<https://www.cnbc.com/2026/11/19/nvidia-jensen-huang-legal.html>)
+### [Jensen Huang's — and Nvidia's — legal exposure balloons](<https://www.cnbc.com/amp/2026/11/19/nvidia-jensen-huang-legal.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 `#hardware` `#regulation`
 
-### [Amazon app warns New York of higher costs if Mamdani delivery law passes](<https://www.cnbc.com/2026/11/19/amazon-nyc-delivery-protection-act.html>)
+### [Amazon app warns New York of higher costs if Mamdani delivery law passes](<https://www.cnbc.com/amp/2026/11/19/amazon-nyc-delivery-protection-act.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#business` `#regulation`
 
-### [Novartis raises blockbuster drug forecasts to $18 billion as it seeks to prove growth can last](<https://www.cnbc.com/2026/11/19/novartis-stock-cmd-2026-ceo.html>)
+### [Novartis raises blockbuster drug forecasts to $18 billion as it seeks to prove growth can last](<https://www.cnbc.com/amp/2026/11/19/novartis-stock-cmd-2026-ceo.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ SEC指控八个实体利用虚假加密货币交易平台从美国投资者骗�
 
 `#security` `#regulation`
 
-### [Congress passes bill to protect older investors from financial fraud](<https://www.cnbc.com/2026/11/19/financial-exploitation-prevention-act-older-investors-fraud.html>)
+### [Congress passes bill to protect older investors from financial fraud](<https://www.cnbc.com/amp/2026/11/19/financial-exploitation-prevention-act-older-investors-fraud.html>)
 
 cnbc.com · CNBC
 

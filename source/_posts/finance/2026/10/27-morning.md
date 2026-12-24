@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Federal Reserve is likely to hold interest rates steady in October. Here's what that means for consumers](<https://www.cnbc.com/2026/10/26/fed-decision-expectations-october-meeting.html>)
+1. [Federal Reserve is likely to hold interest rates steady in October. Here's what that means for consumers](<https://www.cnbc.com/amp/2026/10/26/fed-decision-expectations-october-meeting.html>)
 2. [Survey on the Access to Finance of Enterprises: lending conditions tightened](<https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261026~bde7b6d11a.en.html>)
-3. [Meta announces $95 billion stock offering to fund AI expansion](<https://www.cnbc.com/2026/10/26/meta-stock-offering-ai.html>)
+3. [Meta announces $95 billion stock offering to fund AI expansion](<https://www.cnbc.com/amp/2026/10/26/meta-stock-offering-ai.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Federal Reserve is likely to hold interest rates steady in October. Here's what that means for consumers](<https://www.cnbc.com/2026/10/26/fed-decision-expectations-october-meeting.html>)
+### [Federal Reserve is likely to hold interest rates steady in October. Here's what that means for consumers](<https://www.cnbc.com/amp/2026/10/26/fed-decision-expectations-october-meeting.html>)
 
 cnbc.com · CNBC
 
@@ -36,13 +36,13 @@ ecb.europa.eu · 欧洲央行
 
 `#inflation` `#trade`
 
-### [Microsoft offers voluntary buyouts to 60,000 employees as AI leads to efficiency push](<https://www.cnbc.com/2026/10/26/microsoft-msft-voluntary-buyouts.html>)
+### [Microsoft offers voluntary buyouts to 60,000 employees as AI leads to efficiency push](<https://www.cnbc.com/amp/2026/10/26/microsoft-msft-voluntary-buyouts.html>)
 
 cnbc.com · CNBC
 
 微软向6万名员工提供自愿离职补偿，以平衡AI基础设施建设成本和资本效率。
 
-### [Brazilian stocks rocked as Lula wins presidential election, Bolsonaro reportedly refuses to concede](<https://www.cnbc.com/2026/10/26/brazil-lula-win-presidential-election-runoff-vote.html>)
+### [Brazilian stocks rocked as Lula wins presidential election, Bolsonaro reportedly refuses to concede](<https://www.cnbc.com/amp/2026/10/26/brazil-lula-win-presidential-election-runoff-vote.html>)
 
 cnbc.com · CNBC
 
@@ -60,7 +60,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Investors are doing just as well this year by shunning AI. How to invest if the tech trade keeps fizzling](<https://www.cnbc.com/2026/10/26/sp-500-ex-ai-index-tech-selloff.html>)
+### [Investors are doing just as well this year by shunning AI. How to invest if the tech trade keeps fizzling](<https://www.cnbc.com/amp/2026/10/26/sp-500-ex-ai-index-tech-selloff.html>)
 
 cnbc.com · CNBC
 
@@ -68,7 +68,7 @@ cnbc.com · CNBC
 
 `#ai`
 
-### [Cracking AI trade has Wall Street looking for a hedge. An ex-Citadel quant may have the answer](<https://www.cnbc.com/2026/10/26/gpu-futures-ai-hedge-hyperbolic.html>)
+### [Cracking AI trade has Wall Street looking for a hedge. An ex-Citadel quant may have the answer](<https://www.cnbc.com/amp/2026/10/26/gpu-futures-ai-hedge-hyperbolic.html>)
 
 cnbc.com · CNBC
 
@@ -78,7 +78,7 @@ CoreWeave股价暴跌引发AI风险对冲热潮，前Citadel量化分析师开�
 
 ## 公司
 
-### [Meta announces $95 billion stock offering to fund AI expansion](<https://www.cnbc.com/2026/10/26/meta-stock-offering-ai.html>)
+### [Meta announces $95 billion stock offering to fund AI expansion](<https://www.cnbc.com/amp/2026/10/26/meta-stock-offering-ai.html>)
 
 cnbc.com · CNBC
 
@@ -86,7 +86,7 @@ Meta计划通过发行950亿美元股票筹资，用于支持其在人工智能�
 
 `#business`
 
-### [Apollo to buy nearly 10% stake in Abu Dhabi-backed alternative asset manager Mubadala Capital](<https://www.cnbc.com/2026/10/26/apollo-mubadala-capital-stake.html>)
+### [Apollo to buy nearly 10% stake in Abu Dhabi-backed alternative asset manager Mubadala Capital](<https://www.cnbc.com/amp/2026/10/26/apollo-mubadala-capital-stake.html>)
 
 cnbc.com · CNBC
 
@@ -104,7 +104,7 @@ Anthropic上市文件披露5大关键信息，包括AI技术可能带来的灾�
 
 ## 其他
 
-### [Fanatics teams up with OpenAI for new AI-powered shopping suggestion feature](<https://www.cnbc.com/2026/10/26/fanatics-openai-codex-sports-merchandise-shopping.html>)
+### [Fanatics teams up with OpenAI for new AI-powered shopping suggestion feature](<https://www.cnbc.com/amp/2026/10/26/fanatics-openai-codex-sports-merchandise-shopping.html>)
 
 cnbc.com · CNBC
 
@@ -112,7 +112,7 @@ Fanatics与OpenAI合作推出AI购物建议功能，帮助用户快速找到搭�
 
 `#ai`
 
-### [NBA enters prediction markets with Kalshi, Polymarket partnerships](<https://www.cnbc.com/2026/10/26/nba-kalshi-polymarket-prediction-markets.html>)
+### [NBA enters prediction markets with Kalshi, Polymarket partnerships](<https://www.cnbc.com/amp/2026/10/26/nba-kalshi-polymarket-prediction-markets.html>)
 
 cnbc.com · CNBC
 

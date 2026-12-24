@@ -12,13 +12,13 @@ comments: false
 
 ## 今日要点
 
-1. [Crude oil prices fall for second day as market hopes for diplomatic resolution to Iran war](<https://www.cnbc.com/2026/11/03/oil-prices-climb-after-us-reportedly-strikes-irans-qeshm-island.html>)
+1. [Crude oil prices fall for second day as market hopes for diplomatic resolution to Iran war](<https://www.cnbc.com/amp/2026/11/03/oil-prices-climb-after-us-reportedly-strikes-irans-qeshm-island.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [Crude oil prices fall for second day as market hopes for diplomatic resolution to Iran war](<https://www.cnbc.com/2026/11/03/oil-prices-climb-after-us-reportedly-strikes-irans-qeshm-island.html>)
+### [Crude oil prices fall for second day as market hopes for diplomatic resolution to Iran war](<https://www.cnbc.com/amp/2026/11/03/oil-prices-climb-after-us-reportedly-strikes-irans-qeshm-island.html>)
 
 cnbc.com · CNBC
 

@@ -13,8 +13,8 @@ comments: false
 ## 今日要点
 
 1. [More pain may be coming for the AI trade. Why I’m not giving up on it](<https://www.cnbc.com/investingclub/2026/10/25/jim-cramer-ai-trade-nvidia-coreweave.html>)
-2. [Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations](<https://www.cnbc.com/2026/10/25/ukraine-musk-starlink-terms-dispute.html>)
-3. [Audi defends plans for a $4 billion Georgia plant amid VW restructuring, tariffs](<https://www.cnbc.com/2026/10/25/audi-georgia-us-plant-tariffs-volkswagen.html>)
+2. [Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations](<https://www.cnbc.com/amp/2026/10/25/ukraine-musk-starlink-terms-dispute.html>)
+3. [Audi defends plans for a $4 billion Georgia plant amid VW restructuring, tariffs](<https://www.cnbc.com/amp/2026/10/25/audi-georgia-us-plant-tariffs-volkswagen.html>)
 
 <!-- more -->
 
@@ -30,7 +30,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Audi defends plans for a $4 billion Georgia plant amid VW restructuring, tariffs](<https://www.cnbc.com/2026/10/25/audi-georgia-us-plant-tariffs-volkswagen.html>)
+### [Audi defends plans for a $4 billion Georgia plant amid VW restructuring, tariffs](<https://www.cnbc.com/amp/2026/10/25/audi-georgia-us-plant-tariffs-volkswagen.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ cnbc.com · CNBC
 
 `#business` `#trade`
 
-### [Marc Lore’s Wonder bets on Texas, automation and user-built restaurants as it mulls IPO](<https://www.cnbc.com/2026/10/25/wonder-ipo-texas-automation.html>)
+### [Marc Lore’s Wonder bets on Texas, automation and user-built restaurants as it mulls IPO](<https://www.cnbc.com/amp/2026/10/25/wonder-ipo-texas-automation.html>)
 
 cnbc.com · CNBC
 
@@ -48,7 +48,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations](<https://www.cnbc.com/2026/10/25/ukraine-musk-starlink-terms-dispute.html>)
+### [Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations](<https://www.cnbc.com/amp/2026/10/25/ukraine-musk-starlink-terms-dispute.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ bbc.co.uk · BBC 商业
 
 `#policy` `#regulation`
 
-### [Blanche defends Trump-ordered lawsuit over Alaska Senate election certification](<https://www.cnbc.com/2026/10/25/blanche-doj-alaska-senate-certification-lawsuit.html>)
+### [Blanche defends Trump-ordered lawsuit over Alaska Senate election certification](<https://www.cnbc.com/amp/2026/10/25/blanche-doj-alaska-senate-certification-lawsuit.html>)
 
 cnbc.com · CNBC
 
@@ -74,13 +74,13 @@ cnbc.com · CNBC
 
 ## 其他
 
-### [Saudi Arabia says it intercepted missiles and drones from Iran-backed Houthis](<https://www.cnbc.com/2026/10/25/saudi-arabia-houthi-missile-drone-interceptions.html>)
+### [Saudi Arabia says it intercepted missiles and drones from Iran-backed Houthis](<https://www.cnbc.com/amp/2026/10/25/saudi-arabia-houthi-missile-drone-interceptions.html>)
 
 cnbc.com · CNBC
 
 正文仅含CSS样式代码，无文章实质内容可供摘要。
 
-### [In pictures: Initially peaceful protests across France over inequality again descend into violence](<https://www.cnbc.com/2026/10/25/france-protests-paris-cost-of-living-inequality.html>)
+### [In pictures: Initially peaceful protests across France over inequality again descend into violence](<https://www.cnbc.com/amp/2026/10/25/france-protests-paris-cost-of-living-inequality.html>)
 
 cnbc.com · CNBC
 
@@ -102,7 +102,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [What Democrats and Republicans fear most about each other: CNBC survey has the answers](<https://www.cnbc.com/2026/10/25/cnbc-survey-midterm-election-voter-fears.html>)
+### [What Democrats and Republicans fear most about each other: CNBC survey has the answers](<https://www.cnbc.com/amp/2026/10/25/cnbc-survey-midterm-election-voter-fears.html>)
 
 cnbc.com · CNBC
 

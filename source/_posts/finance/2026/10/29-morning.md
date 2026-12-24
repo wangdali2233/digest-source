@@ -13,8 +13,8 @@ comments: false
 ## 今日要点
 
 1. [Federal Reserve issues FOMC statement](<https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm>)
-2. [Fed leaves rates unchanged: What it means for credit cards, mortgages, auto loans and savings accounts](<https://www.cnbc.com/2026/10/28/fed-rate-decision-consumer-borrowing-costs.html>)
-3. [Fed holds rates steady despite concerns over inflation](<https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html>)
+2. [Fed leaves rates unchanged: What it means for credit cards, mortgages, auto loans and savings accounts](<https://www.cnbc.com/amp/2026/10/28/fed-rate-decision-consumer-borrowing-costs.html>)
+3. [Fed holds rates steady despite concerns over inflation](<https://www.cnbc.com/amp/2026/10/28/fed-interest-rate-decision-october-2026.html>)
 
 <!-- more -->
 
@@ -28,7 +28,7 @@ federalreserve.gov · 美联储
 
 `#rates` `#inflation`
 
-### [Fed leaves rates unchanged: What it means for credit cards, mortgages, auto loans and savings accounts](<https://www.cnbc.com/2026/10/28/fed-rate-decision-consumer-borrowing-costs.html>)
+### [Fed leaves rates unchanged: What it means for credit cards, mortgages, auto loans and savings accounts](<https://www.cnbc.com/amp/2026/10/28/fed-rate-decision-consumer-borrowing-costs.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#rates` `#inflation`
 
-### [Fed holds rates steady despite concerns over inflation](<https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html>)
+### [Fed holds rates steady despite concerns over inflation](<https://www.cnbc.com/amp/2026/10/28/fed-interest-rate-decision-october-2026.html>)
 
 cnbc.com · CNBC
 
@@ -52,7 +52,7 @@ bls.gov · BLS
 
 `#rates` `#inflation`
 
-### [Oracle stock pops 11% as long-term revenue forecast and clarity on financing ease debt concerns](<https://www.cnbc.com/2026/10/28/oracle-forecast-growth-2030.html>)
+### [Oracle stock pops 11% as long-term revenue forecast and clarity on financing ease debt concerns](<https://www.cnbc.com/amp/2026/10/28/oracle-forecast-growth-2030.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ Oracle股价上涨，因预测高增长并限制融资。
 
 ## 公司
 
-### [10-year Treasury yield creeps higher even as Fed keeps rates the same](<https://www.cnbc.com/2026/10/28/us-treasurys-bonds-yields-federal-reserve.html>)
+### [10-year Treasury yield creeps higher even as Fed keeps rates the same](<https://www.cnbc.com/amp/2026/10/28/us-treasurys-bonds-yields-federal-reserve.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Here is what changed in the new Fed statement](<https://www.cnbc.com/2026/10/28/fed-statement-redline-october-2026.html>)
+### [Here is what changed in the new Fed statement](<https://www.cnbc.com/amp/2026/10/28/fed-statement-redline-october-2026.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 `#policy` `#regulation`
 
-### [Bond investor Jeff Gundlach on Fed's rate pause: 'What are you waiting for?'](<https://www.cnbc.com/2026/10/28/bond-investor-jeff-gundlach-talks-feds-rate-pause-with-cnbc.html>)
+### [Bond investor Jeff Gundlach on Fed's rate pause: 'What are you waiting for?'](<https://www.cnbc.com/amp/2026/10/28/bond-investor-jeff-gundlach-talks-feds-rate-pause-with-cnbc.html>)
 
 cnbc.com · CNBC
 
@@ -114,7 +114,7 @@ bbc.co.uk · BBC 商业
 
 ## 其他
 
-### [Wendy's shares jump 15% as Nelson Peltz's Trian offers $1.4 billion to buy burger chain](<https://www.cnbc.com/2026/10/28/nelson-peltz-trian-wendys-1point4-billion.html>)
+### [Wendy's shares jump 15% as Nelson Peltz's Trian offers $1.4 billion to buy burger chain](<https://www.cnbc.com/amp/2026/10/28/nelson-peltz-trian-wendys-1point4-billion.html>)
 
 cnbc.com · CNBC
 

@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Hyperscalers and Apple surge after election results remove investor uncertainty](<https://www.cnbc.com/2026/11/04/apple-and-other-big-tech-stocks-surge-after-2026-midterm-elections.html>)
-2. [Democrats take Congress in a blue wave. Here's what it means for your money](<https://www.cnbc.com/2026/11/04/blue-wave-democrats-control-congress-your-money.html>)
-3. [CVS Health plans to split itself up. Here's why a breakup could make sense now](<https://www.cnbc.com/2026/11/04/cvs-health-pharmacy-aetna-split.html>)
+1. [Hyperscalers and Apple surge after election results remove investor uncertainty](<https://www.cnbc.com/amp/2026/11/04/apple-and-other-big-tech-stocks-surge-after-2026-midterm-elections.html>)
+2. [Democrats take Congress in a blue wave. Here's what it means for your money](<https://www.cnbc.com/amp/2026/11/04/blue-wave-democrats-control-congress-your-money.html>)
+3. [CVS Health plans to split itself up. Here's why a breakup could make sense now](<https://www.cnbc.com/amp/2026/11/04/cvs-health-pharmacy-aetna-split.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [What Republicans' huge loss means for Trump](<https://www.cnbc.com/2026/11/04/trump-midterm-election-results-congress.html>)
+### [What Republicans' huge loss means for Trump](<https://www.cnbc.com/amp/2026/11/04/trump-midterm-election-results-congress.html>)
 
 cnbc.com · CNBC
 
@@ -30,13 +30,13 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Hyperscalers and Apple surge after election results remove investor uncertainty](<https://www.cnbc.com/2026/11/04/apple-and-other-big-tech-stocks-surge-after-2026-midterm-elections.html>)
+### [Hyperscalers and Apple surge after election results remove investor uncertainty](<https://www.cnbc.com/amp/2026/11/04/apple-and-other-big-tech-stocks-surge-after-2026-midterm-elections.html>)
 
 cnbc.com · CNBC
 
 中期选举结果消除了市场不确定性，科技股普遍上涨，包括苹果、亚马逊、谷歌、微软和Meta等公司股价飙升。
 
-### [Democrats take Congress in a blue wave. Here's what it means for your money](<https://www.cnbc.com/2026/11/04/blue-wave-democrats-control-congress-your-money.html>)
+### [Democrats take Congress in a blue wave. Here's what it means for your money](<https://www.cnbc.com/amp/2026/11/04/blue-wave-democrats-control-congress-your-money.html>)
 
 cnbc.com · CNBC
 
@@ -44,7 +44,7 @@ cnbc.com · CNBC
 
 `#trade`
 
-### [McDonald's stock rises as earnings beat, U.S. restaurants show improvement](<https://www.cnbc.com/2026/11/04/mcdonalds-is-about-to-report-earnings-heres-what-to-expect.html>)
+### [McDonald's stock rises as earnings beat, U.S. restaurants show improvement](<https://www.cnbc.com/amp/2026/11/04/mcdonalds-is-about-to-report-earnings-heres-what-to-expect.html>)
 
 cnbc.com · CNBC
 
@@ -52,7 +52,7 @@ cnbc.com · CNBC
 
 `#earnings`
 
-### [Analysis: The Democrats have one chance to extract concessions from Trump. Markets will hate it](<https://www.cnbc.com/2026/11/04/democrats-trump-debt-ceiling-fight.html>)
+### [Analysis: The Democrats have one chance to extract concessions from Trump. Markets will hate it](<https://www.cnbc.com/amp/2026/11/04/democrats-trump-debt-ceiling-fight.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [CVS Health plans to split itself up. Here's why a breakup could make sense now](<https://www.cnbc.com/2026/11/04/cvs-health-pharmacy-aetna-split.html>)
+### [CVS Health plans to split itself up. Here's why a breakup could make sense now](<https://www.cnbc.com/amp/2026/11/04/cvs-health-pharmacy-aetna-split.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ CVS健康公司计划在2028年上半年拆分为两家上市公司，分离零�
 
 `#business`
 
-### [Wayfair sales jump 10% as furniture retailer says it's winning share of sluggish market](<https://www.cnbc.com/2026/11/04/wayfair-w-q3-2026-earnings.html>)
+### [Wayfair sales jump 10% as furniture retailer says it's winning share of sluggish market](<https://www.cnbc.com/amp/2026/11/04/wayfair-w-q3-2026-earnings.html>)
 
 cnbc.com · CNBC
 
@@ -94,7 +94,7 @@ CNBC投资俱乐部取消对CVS的关注，Intel CEO发表声明。
 
 `#earnings` `#business`
 
-### [New Flutter CEO bets on FanDuel promotions to win customers as profits suffer](<https://www.cnbc.com/2026/11/04/flutter-fanduel-promotions-q3-2026.html>)
+### [New Flutter CEO bets on FanDuel promotions to win customers as profits suffer](<https://www.cnbc.com/amp/2026/11/04/flutter-fanduel-promotions-q3-2026.html>)
 
 cnbc.com · CNBC
 
@@ -112,7 +112,7 @@ Kellogg's承认，受稻米脆片配方变更争议影响，其“脆、裂、�
 
 ## 政策与监管
 
-### [Voters rebuff data centers in every ballot measure except one during the 2026 midterms](<https://www.cnbc.com/2026/11/04/data-center-ballot-measures-2026-midterm.html>)
+### [Voters rebuff data centers in every ballot measure except one during the 2026 midterms](<https://www.cnbc.com/amp/2026/11/04/data-center-ballot-measures-2026-midterm.html>)
 
 cnbc.com · CNBC
 

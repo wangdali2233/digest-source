@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Fed's Warsh may not be able to avoid the Cook case much longer](<https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html>)
-2. [US Treasurys edge higher as investors weigh further rates hikes](<https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html>)
-3. [South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks](<https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html>)
+1. [Fed's Warsh may not be able to avoid the Cook case much longer](<https://www.cnbc.com/amp/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html>)
+2. [US Treasurys edge higher as investors weigh further rates hikes](<https://www.cnbc.com/amp/2026/12/14/treasury-yields-bonds-fed.html>)
+3. [South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks](<https://www.cnbc.com/amp/2026/12/13/south-korea-president-stocks-cheap.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [US Treasurys edge higher as investors weigh further rates hikes](<https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html>)
+### [US Treasurys edge higher as investors weigh further rates hikes](<https://www.cnbc.com/amp/2026/12/14/treasury-yields-bonds-fed.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#rates` `#fx`
 
-### [South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks](<https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html>)
+### [South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks](<https://www.cnbc.com/amp/2026/12/13/south-korea-president-stocks-cheap.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#rates` `#cbank`
 
-### [Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact](<https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html>)
+### [Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact](<https://www.cnbc.com/amp/2026/12/14/boeing-777x-jet-order-us-vietnam.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates](<https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html>)
+### [Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates](<https://www.cnbc.com/amp/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 `#rates` `#cbank` `#earnings`
 
-### [India's largest airline cancels hundreds of flights amid global Microsoft outage](<https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html>)
+### [India's largest airline cancels hundreds of flights amid global Microsoft outage](<https://www.cnbc.com/amp/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ cnbc.com · CNBC
 
 `#oss` `#release`
 
-### [Meta outage disrupts Instagram, Facebook and WhatsApp](<https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html>)
+### [Meta outage disrupts Instagram, Facebook and WhatsApp](<https://www.cnbc.com/amp/2026/12/14/facebook-instagram-down-meta-outage.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ Meta旗下Instagram、Facebook、WhatsApp服务中断。
 
 ## 政策与监管
 
-### [Fed's Warsh may not be able to avoid the Cook case much longer](<https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html>)
+### [Fed's Warsh may not be able to avoid the Cook case much longer](<https://www.cnbc.com/amp/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ Anthropic CEO承认不了解AI模型内部运作机制。
 
 `#policy` `#ai` `#llm`
 
-### [Microsoft president warns lack of public trust could hold back AI innovation](<https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html>)
+### [Microsoft president warns lack of public trust could hold back AI innovation](<https://www.cnbc.com/amp/2026/12/14/microsoft-ai-safety-public-trust.html>)
 
 cnbc.com · CNBC
 
@@ -104,7 +104,7 @@ cnbc.com · CNBC
 
 `#policy` `#ai` `#llm`
 
-### [South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal](<https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html>)
+### [South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal](<https://www.cnbc.com/amp/2026/12/13/south-korea-president-nuclear-talks-north.html>)
 
 cnbc.com · CNBC
 
@@ -112,7 +112,7 @@ cnbc.com · CNBC
 
 `#policy` `#security`
 
-### ['Finish it all up': Trump says U.S. could go on the 'offensive' against Iran](<https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html>)
+### ['Finish it all up': Trump says U.S. could go on the 'offensive' against Iran](<https://www.cnbc.com/amp/2026/12/14/trump-iran-war-hormuz-oil-.html>)
 
 cnbc.com · CNBC
 

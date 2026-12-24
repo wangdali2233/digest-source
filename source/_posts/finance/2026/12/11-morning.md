@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden](<https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html>)
-2. [U.S. consumer prices dip in November, but annual rate still 3.7%](<https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html>)
+1. [U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden](<https://www.cnbc.com/amp/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html>)
+2. [U.S. consumer prices dip in November, but annual rate still 3.7%](<https://www.cnbc.com/amp/2026/12/10/cpi-inflation-report-november-2026.html>)
 3. [SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants](<https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel>)
 
 <!-- more -->
 
 ## 宏观
 
-### [U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden](<https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html>)
+### [U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden](<https://www.cnbc.com/amp/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#rates`
 
-### [U.S. consumer prices dip in November, but annual rate still 3.7%](<https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html>)
+### [U.S. consumer prices dip in November, but annual rate still 3.7%](<https://www.cnbc.com/amp/2026/12/10/cpi-inflation-report-november-2026.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#inflation`
 
-### [Here's the inflation breakdown for November 2026 — in one chart](<https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html>)
+### [Here's the inflation breakdown for November 2026 — in one chart](<https://www.cnbc.com/amp/2026/12/10/cpi-inflation-november-2026-in-one-chart.html>)
 
 cnbc.com · CNBC
 
@@ -52,7 +52,7 @@ bbc.co.uk · BBC 商业
 
 `#inflation`
 
-### [Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows](<https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html>)
+### [Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows](<https://www.cnbc.com/amp/2026/12/10/november-retail-sales-holiday-spending.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities](<https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html>)
+### [Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities](<https://www.cnbc.com/amp/2026/12/10/nasdaq-cboe-tokenized-securities.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [The stock at the center of the AI collapse is cracking. Options traders are pouncing](<https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html>)
+### [The stock at the center of the AI collapse is cracking. Options traders are pouncing](<https://www.cnbc.com/amp/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ CoreWeave和Nebius因数据中心建设暂停和加息担忧下跌，期权交�
 
 ## 公司
 
-### [Nvidia’s China problem: A map through the indictments](<https://www.cnbc.com/2026/12/10/nvidias-china-problem.html>)
+### [Nvidia’s China problem: A map through the indictments](<https://www.cnbc.com/amp/2026/12/10/nvidias-china-problem.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ Nvidia将改变AI芯片对外销售模式，保留所有权并监控使用，防
 
 `#business`
 
-### [Principal outage: What to know as millions of customers can’t access 401(k)s](<https://www.cnbc.com/2026/12/09/principal-outage-account-access.html>)
+### [Principal outage: What to know as millions of customers can’t access 401(k)s](<https://www.cnbc.com/amp/2026/12/09/principal-outage-account-access.html>)
 
 cnbc.com · CNBC
 
@@ -114,7 +114,7 @@ sec.gov · SEC
 
 `#regulation`
 
-### [Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know](<https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html>)
+### [Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know](<https://www.cnbc.com/amp/2026/12/10/unemployment-cyberattacks-state-sites.html>)
 
 cnbc.com · CNBC
 

@@ -13,8 +13,8 @@ comments: false
 ## 今日要点
 
 1. [Warsh killed the Fed put. Here's how that changes our approach to stocks](<https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html>)
-2. [Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market](<https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html>)
-3. [U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz](<https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html>)
+2. [Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market](<https://www.cnbc.com/amp/2026/12/13/hedge-funds-stock-market-selling.html>)
+3. [U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz](<https://www.cnbc.com/amp/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html>)
 
 <!-- more -->
 
@@ -30,7 +30,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market](<https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html>)
+### [Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market](<https://www.cnbc.com/amp/2026/12/13/hedge-funds-stock-market-selling.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ cnbc.com · CNBC
 
 `#rates` `#cbank`
 
-### [U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz](<https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html>)
+### [U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz](<https://www.cnbc.com/amp/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html>)
 
 cnbc.com · CNBC
 
@@ -48,7 +48,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [AI is changing how shoppers find gifts this holiday season](<https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html>)
+### [AI is changing how shoppers find gifts this holiday season](<https://www.cnbc.com/amp/2026/12/13/ai-shopping-product-discovery-holiday-retail.html>)
 
 cnbc.com · CNBC
 
@@ -58,7 +58,7 @@ AI工具正改变节礼物购物方式，黑色星期五及网络星期一期间
 
 ## 政策与监管
 
-### [Vance calls on all Fortune 100 CEOs to support Trump Accounts](<https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html>)
+### [Vance calls on all Fortune 100 CEOs to support Trump Accounts](<https://www.cnbc.com/amp/2026/12/13/jd-vance-employer-trump-accounts.html>)
 
 cnbc.com · CNBC
 
@@ -66,7 +66,7 @@ cnbc.com · CNBC
 
 `#policy` `#regulation`
 
-### [Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows](<https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html>)
+### [Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows](<https://www.cnbc.com/amp/2026/12/13/corruption-trump-democrats-cnbc-poll.html>)
 
 cnbc.com · CNBC
 
@@ -74,7 +74,7 @@ CNBC民调显示选民对特朗普政府的腐败问题最为担忧，高于两�
 
 `#policy` `#regulation`
 
-### [Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned](<https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html>)
+### [Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned](<https://www.cnbc.com/amp/2026/12/13/anthropic-dario-amodei-ai-safety.html>)
 
 cnbc.com · CNBC
 
@@ -82,7 +82,7 @@ Anthropic CEO 阿莫代表示AI技术‘不可预测’，行业领袖需深切�
 
 `#policy` `#regulation`
 
-### [What is neuralese? Why Microsoft is worried about how AI agents communicate](<https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html>)
+### [What is neuralese? Why Microsoft is worried about how AI agents communicate](<https://www.cnbc.com/amp/2026/12/13/neuralese-microsoft-ai-safety-warning.html>)
 
 cnbc.com · CNBC
 

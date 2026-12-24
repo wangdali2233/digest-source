@@ -12,7 +12,7 @@ comments: false
 
 ## 今日要点
 
-1. [European Central Bank follows Fed with rate hike after surprise UK hold](<https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html>)
+1. [European Central Bank follows Fed with rate hike after surprise UK hold](<https://www.cnbc.com/amp/2026/12/17/boe-ecb-fed-interest-rates.html>)
 2. [Interest rates held at 4% in knife-edge vote but February rise possible](<https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss>)
 3. [Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)](<https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html>)
 
@@ -36,7 +36,7 @@ ecb.europa.eu · 欧洲央行
 
 `#policy` `#cbank`
 
-### [Oil prices surge 4% as Iran escalates attacks on Middle East tankers](<https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html>)
+### [Oil prices surge 4% as Iran escalates attacks on Middle East tankers](<https://www.cnbc.com/amp/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know](<https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html>)
+### [Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know](<https://www.cnbc.com/amp/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ cnbc.com · CNBC
 
 `#rates` `#fx`
 
-### [OpenAI eyes retail investors in new job posting ahead of expected IPO](<https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html>)
+### [OpenAI eyes retail investors in new job posting ahead of expected IPO](<https://www.cnbc.com/amp/2026/12/17/openai-retail-investor-relations-job-ipo.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ OpenAI招聘零售投资者关系岗位，为预期IPO做准备。
 
 `#commodities` `#fx`
 
-### [Micron beats on earnings as revenue more than quadruples](<https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html>)
+### [Micron beats on earnings as revenue more than quadruples](<https://www.cnbc.com/amp/2026/12/17/micron-mu-q1-earnings-report-2027.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [European Central Bank follows Fed with rate hike after surprise UK hold](<https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html>)
+### [European Central Bank follows Fed with rate hike after surprise UK hold](<https://www.cnbc.com/amp/2026/12/17/boe-ecb-fed-interest-rates.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#science` `#business`
 
-### [Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant](<https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html>)
+### [Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant](<https://www.cnbc.com/amp/2026/12/17/scout-motors-audi-suv-south-carolina.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat](<https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html>)
+### [Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat](<https://www.cnbc.com/amp/2026/12/17/ai-inflation-goolsbee-fed.html>)
 
 cnbc.com · CNBC
 
@@ -114,7 +114,7 @@ bbc.co.uk · BBC 商业
 
 英央行维持利率不变，但暗示2月可能加息，决策分歧明显。
 
-### [JPMorgan's bankers for the ultra rich are getting a small army of AI agents](<https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html>)
+### [JPMorgan's bankers for the ultra rich are getting a small army of AI agents](<https://www.cnbc.com/amp/2026/12/17/jpmorgan-wealth-management-ai-agents.html>)
 
 cnbc.com · CNBC
 

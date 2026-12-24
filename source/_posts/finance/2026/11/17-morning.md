@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [China confirms Xi-Trump-Putin historic summit. What will be on the agenda?](<https://www.cnbc.com/2026/11/16/trump-xi-putin-ukraine-nuclear-tariffs-russia-iran-.html>)
-2. [Fed Chairman Kevin Warsh stresses importance of AI to economy, but says it could ‘disappoint’](<https://www.cnbc.com/2026/11/16/fed-ai-task-force-kevin-warsh.html>)
-3. [Cantwell urges Lutnick to stop AI chip sales to China ahead of Xi meeting](<https://www.cnbc.com/2026/11/16/cantwell-lutnick-ai-chip-china.html>)
+1. [China confirms Xi-Trump-Putin historic summit. What will be on the agenda?](<https://www.cnbc.com/amp/2026/11/16/trump-xi-putin-ukraine-nuclear-tariffs-russia-iran-.html>)
+2. [Fed Chairman Kevin Warsh stresses importance of AI to economy, but says it could ‘disappoint’](<https://www.cnbc.com/amp/2026/11/16/fed-ai-task-force-kevin-warsh.html>)
+3. [Cantwell urges Lutnick to stop AI chip sales to China ahead of Xi meeting](<https://www.cnbc.com/amp/2026/11/16/cantwell-lutnick-ai-chip-china.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [China confirms Xi-Trump-Putin historic summit. What will be on the agenda?](<https://www.cnbc.com/2026/11/16/trump-xi-putin-ukraine-nuclear-tariffs-russia-iran-.html>)
+### [China confirms Xi-Trump-Putin historic summit. What will be on the agenda?](<https://www.cnbc.com/amp/2026/11/16/trump-xi-putin-ukraine-nuclear-tariffs-russia-iran-.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#trade` `#policy`
 
-### [Fed Chairman Kevin Warsh stresses importance of AI to economy, but says it could ‘disappoint’](<https://www.cnbc.com/2026/11/16/fed-ai-task-force-kevin-warsh.html>)
+### [Fed Chairman Kevin Warsh stresses importance of AI to economy, but says it could ‘disappoint’](<https://www.cnbc.com/amp/2026/11/16/fed-ai-task-force-kevin-warsh.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ bbc.co.uk · BBC 商业
 
 ## 公司
 
-### [Nvidia's Colette Kress confronts key questions in first earnings report since Jensen Huang’s exit](<https://www.cnbc.com/2026/11/16/nvidia-earnings-jensen-huang-resignation.html>)
+### [Nvidia's Colette Kress confronts key questions in first earnings report since Jensen Huang’s exit](<https://www.cnbc.com/amp/2026/11/16/nvidia-earnings-jensen-huang-resignation.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ cnbc.com · CNBC
 
 `#ai` `#earnings`
 
-### [Novo says Wegovy injection lowers BMI and obesity rates in children in trial](<https://www.cnbc.com/2026/11/16/novo-wegovy-obesity-children-trial.html>)
+### [Novo says Wegovy injection lowers BMI and obesity rates in children in trial](<https://www.cnbc.com/amp/2026/11/16/novo-wegovy-obesity-children-trial.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Cantwell urges Lutnick to stop AI chip sales to China ahead of Xi meeting](<https://www.cnbc.com/2026/11/16/cantwell-lutnick-ai-chip-china.html>)
+### [Cantwell urges Lutnick to stop AI chip sales to China ahead of Xi meeting](<https://www.cnbc.com/amp/2026/11/16/cantwell-lutnick-ai-chip-china.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 `#regulation` `#trade`
 
-### [Trump says he's OK with Jensen Huang returning as Nvidia CEO, sees no national security risk](<https://www.cnbc.com/2026/11/16/trump-lutnick-nvidia-national-security-jensen-huant.html>)
+### [Trump says he's OK with Jensen Huang returning as Nvidia CEO, sees no national security risk](<https://www.cnbc.com/amp/2026/11/16/trump-lutnick-nvidia-national-security-jensen-huant.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ ecb.europa.eu · 欧洲央行
 
 ## 其他
 
-### [Warren Buffett donates $5.5 billion, says kindness 'compounds' in Thanksgiving letter](<https://www.cnbc.com/2026/11/16/warren-buffett-donates-5point5-billion-thanksgiving.html>)
+### [Warren Buffett donates $5.5 billion, says kindness 'compounds' in Thanksgiving letter](<https://www.cnbc.com/amp/2026/11/16/warren-buffett-donates-5point5-billion-thanksgiving.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### ['We slept here': Flight delays linger as airlines recover from ground stop, but schedule improves Monday](<https://www.cnbc.com/2026/11/15/flight-delays-ground-faa-stop.html>)
+### ['We slept here': Flight delays linger as airlines recover from ground stop, but schedule improves Monday](<https://www.cnbc.com/amp/2026/11/15/flight-delays-ground-faa-stop.html>)
 
 cnbc.com · CNBC
 

@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [OpenAI nears up to $30 billion funding round at $1.25 trillion valuation led by UAE investors](<https://www.cnbc.com/2026/10/22/openai-funding-round-uae-investors.html>)
-2. [Brent crude tops $113, highest level since May, after Trump hints at action on Iran](<https://www.cnbc.com/2026/10/22/oil-prices-today-wti-brent-saudi-arabia.html>)
+1. [OpenAI nears up to $30 billion funding round at $1.25 trillion valuation led by UAE investors](<https://www.cnbc.com/amp/2026/10/22/openai-funding-round-uae-investors.html>)
+2. [Brent crude tops $113, highest level since May, after Trump hints at action on Iran](<https://www.cnbc.com/amp/2026/10/22/oil-prices-today-wti-brent-saudi-arabia.html>)
 3. [Barclays cutting 5,000 jobs as it increases reliance on AI](<https://www.bbc.co.uk/news/articles/cm4g1p347qgxo?at_medium=RSS&at_campaign=rss>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Jobless claims near the lowest since the 1960s as low-fire trend continues](<https://www.cnbc.com/2026/10/22/jobless-claims-record-low-weekly.html>)
+### [Jobless claims near the lowest since the 1960s as low-fire trend continues](<https://www.cnbc.com/amp/2026/10/22/jobless-claims-record-low-weekly.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#inflation`
 
-### [Trump's approval rating on economy hits all-time low as midterm looms: CNBC survey](<https://www.cnbc.com/2026/10/22/trump-economic-approval-rating-midterms-poll.html>)
+### [Trump's approval rating on economy hits all-time low as midterm looms: CNBC survey](<https://www.cnbc.com/amp/2026/10/22/trump-economic-approval-rating-midterms-poll.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ CNBC调查显示特朗普经济支持率创新低，中期选举临近。
 
 ## 市场
 
-### [Brent crude tops $113, highest level since May, after Trump hints at action on Iran](<https://www.cnbc.com/2026/10/22/oil-prices-today-wti-brent-saudi-arabia.html>)
+### [Brent crude tops $113, highest level since May, after Trump hints at action on Iran](<https://www.cnbc.com/amp/2026/10/22/oil-prices-today-wti-brent-saudi-arabia.html>)
 
 cnbc.com · CNBC
 
@@ -48,7 +48,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [OpenAI nears up to $30 billion funding round at $1.25 trillion valuation led by UAE investors](<https://www.cnbc.com/2026/10/22/openai-funding-round-uae-investors.html>)
+### [OpenAI nears up to $30 billion funding round at $1.25 trillion valuation led by UAE investors](<https://www.cnbc.com/amp/2026/10/22/openai-funding-round-uae-investors.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ Meta与扎克伯格达成协议，补偿其可能缴纳的加州富豪税。
 
 `#business`
 
-### [Nvidia CEO Jensen Huang says neocloud demand is 'off the charts' but capital is scarce](<https://www.cnbc.com/2026/10/22/nvidia-jensen-huang-neocloud-demand-capital.html>)
+### [Nvidia CEO Jensen Huang says neocloud demand is 'off the charts' but capital is scarce](<https://www.cnbc.com/amp/2026/10/22/nvidia-jensen-huang-neocloud-demand-capital.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 `#ai` `#infra`
 
-### [Blackstone's Jon Gray says CoreWeave can 'find a way through' financing pressure](<https://www.cnbc.com/2026/10/22/blackstone-jon-gray-coreweave-financing.html>)
+### [Blackstone's Jon Gray says CoreWeave can 'find a way through' financing pressure](<https://www.cnbc.com/amp/2026/10/22/blackstone-jon-gray-coreweave-financing.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [Disney’s multiplatform Super Bowl plan frustrates ABC affiliates](<https://www.cnbc.com/2026/10/22/disneys-multiplatform-super-bowl-plan-frustrates-abc-affiliates.html>)
+### [Disney’s multiplatform Super Bowl plan frustrates ABC affiliates](<https://www.cnbc.com/amp/2026/10/22/disneys-multiplatform-super-bowl-plan-frustrates-abc-affiliates.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [Pepsi renews contract with Taco Bell days after KFC switches to Coke in the U.S.](<https://www.cnbc.com/2026/10/22/pepsico-taco-bell-beverage-deal.html>)
+### [Pepsi renews contract with Taco Bell days after KFC switches to Coke in the U.S.](<https://www.cnbc.com/amp/2026/10/22/pepsico-taco-bell-beverage-deal.html>)
 
 cnbc.com · CNBC
 
@@ -104,7 +104,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [American Express brings Airbnb bookings and rewards to Amex Travel platform](<https://www.cnbc.com/2026/10/22/american-express-airbnb-travel-platform.html>)
+### [American Express brings Airbnb bookings and rewards to Amex Travel platform](<https://www.cnbc.com/amp/2026/10/22/american-express-airbnb-travel-platform.html>)
 
 cnbc.com · CNBC
 
@@ -114,7 +114,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Reported fraud losses among older Americans hit $3 billion in 2025 as big losses surge: FTC report](<https://www.cnbc.com/2026/10/22/older-americans-fraud-losses-2025.html>)
+### [Reported fraud losses among older Americans hit $3 billion in 2025 as big losses surge: FTC report](<https://www.cnbc.com/amp/2026/10/22/older-americans-fraud-losses-2025.html>)
 
 cnbc.com · CNBC
 

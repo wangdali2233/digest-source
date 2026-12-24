@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Jensen Huang scandal fuels bipartisan push to block AI chip sales to China](<https://www.cnbc.com/2026/11/17/congress-ai-china-jensen-huang-chips.html>)
-2. [Widespread outages hit banks, air travel, the NSA and Apple, disrupting seemingly everything](<https://www.cnbc.com/2026/11/17/apple-microsoft-faa-jpmorgan-outages.html>)
-3. [Nvidia closes lower ahead of earnings as company reels from Huang resignation](<https://www.cnbc.com/2026/11/17/nvidia-stock-earnings-jensen-huang-resignation.html>)
+1. [Jensen Huang scandal fuels bipartisan push to block AI chip sales to China](<https://www.cnbc.com/amp/2026/11/17/congress-ai-china-jensen-huang-chips.html>)
+2. [Widespread outages hit banks, air travel, the NSA and Apple, disrupting seemingly everything](<https://www.cnbc.com/amp/2026/11/17/apple-microsoft-faa-jpmorgan-outages.html>)
+3. [Nvidia closes lower ahead of earnings as company reels from Huang resignation](<https://www.cnbc.com/amp/2026/11/17/nvidia-stock-earnings-jensen-huang-resignation.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [Widespread outages hit banks, air travel, the NSA and Apple, disrupting seemingly everything](<https://www.cnbc.com/2026/11/17/apple-microsoft-faa-jpmorgan-outages.html>)
+### [Widespread outages hit banks, air travel, the NSA and Apple, disrupting seemingly everything](<https://www.cnbc.com/amp/2026/11/17/apple-microsoft-faa-jpmorgan-outages.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ Multiple agencies and companies experienced service disruptions due to routine m
 
 `#infra` `#security` `#web`
 
-### [Wall Street's fear gauge is surging again and this time it's not just about AI jitters](<https://www.cnbc.com/2026/11/17/wall-streets-fear-gauge-is-surging-again-and-this-time-its-not-just-about-ai-jitters.html>)
+### [Wall Street's fear gauge is surging again and this time it's not just about AI jitters](<https://www.cnbc.com/amp/2026/11/17/wall-streets-fear-gauge-is-surging-again-and-this-time-its-not-just-about-ai-jitters.html>)
 
 cnbc.com · CNBC
 
@@ -44,7 +44,7 @@ Investors shifted from tech to defensive stocks like consumer staples and utilit
 
 `#business` `#ai`
 
-### [7 smart reasons to sell a stock—and my ‘golden rule’ for offloading shares, says hedge fund CEO](<https://www.cnbc.com/2026/11/17/when-to-sell-a-stock.html>)
+### [7 smart reasons to sell a stock—and my ‘golden rule’ for offloading shares, says hedge fund CEO](<https://www.cnbc.com/amp/2026/11/17/when-to-sell-a-stock.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ Hedge fund CEO outlined selling strategies, emphasizing decisions should be base
 
 ## 公司
 
-### [Nvidia closes lower ahead of earnings as company reels from Huang resignation](<https://www.cnbc.com/2026/11/17/nvidia-stock-earnings-jensen-huang-resignation.html>)
+### [Nvidia closes lower ahead of earnings as company reels from Huang resignation](<https://www.cnbc.com/amp/2026/11/17/nvidia-stock-earnings-jensen-huang-resignation.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ Nvidia stock fell amid CEO resignation and upcoming earnings, with the board inv
 
 `#earnings` `#ai` `#hardware`
 
-### [Home Depot names Richard McPhail as new CEO, beats earnings expectations](<https://www.cnbc.com/2026/11/17/home-depot-hd-q3-earnings-2026.html>)
+### [Home Depot names Richard McPhail as new CEO, beats earnings expectations](<https://www.cnbc.com/amp/2026/11/17/home-depot-hd-q3-earnings-2026.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ Nvidia's interim CEO stated ambition remains high despite founder's exit and rec
 
 ## 政策与监管
 
-### [Jensen Huang scandal fuels bipartisan push to block AI chip sales to China](<https://www.cnbc.com/2026/11/17/congress-ai-china-jensen-huang-chips.html>)
+### [Jensen Huang scandal fuels bipartisan push to block AI chip sales to China](<https://www.cnbc.com/amp/2026/11/17/congress-ai-china-jensen-huang-chips.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ Congressional push to restrict AI chip sales to China gains momentum after scand
 
 `#ai` `#policy` `#trade`
 
-### [FAA pauses installation of new routers after ground stop](<https://www.cnbc.com/2026/11/17/faa-ground-stop-routers.html>)
+### [FAA pauses installation of new routers after ground stop](<https://www.cnbc.com/amp/2026/11/17/faa-ground-stop-routers.html>)
 
 cnbc.com · CNBC
 

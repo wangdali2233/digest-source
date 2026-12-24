@@ -12,7 +12,7 @@ comments: false
 
 ## 今日要点
 
-1. [New York Fed President Williams points to more rate hikes, cites AI's impact](<https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html>)
+1. [New York Fed President Williams points to more rate hikes, cites AI's impact](<https://www.cnbc.com/amp/2026/12/15/rate-hikes-ai-new-york-fed-williams.html>)
 2. [Car finance compensation scheme axed - how does it affect you?](<https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss>)
 3. [SEC Hosts Examinations Summit With CFTC, FINRA and NFA](<https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa>)
 
@@ -20,7 +20,7 @@ comments: false
 
 ## 宏观
 
-### [New York Fed President Williams points to more rate hikes, cites AI's impact](<https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html>)
+### [New York Fed President Williams points to more rate hikes, cites AI's impact](<https://www.cnbc.com/amp/2026/12/15/rate-hikes-ai-new-york-fed-williams.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ bls.gov · BLS
 
 `#trade` `#inflation`
 
-### [Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now](<https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html>)
+### [Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now](<https://www.cnbc.com/amp/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%](<https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html>)
+### [Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%](<https://www.cnbc.com/amp/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations](<https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html>)
+### [Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations](<https://www.cnbc.com/amp/2026/12/15/pfizer-2027-earnings-guidance.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 `#earnings`
 
-### [Apple starts shipping first U.S.-made Mac minis from Houston](<https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html>)
+### [Apple starts shipping first U.S.-made Mac minis from Houston](<https://www.cnbc.com/amp/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 `#hardware`
 
-### [Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses](<https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html>)
+### [Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses](<https://www.cnbc.com/amp/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 `#startup` `#oss`
 
-### [Airbus to increase fuselage production in the U.S. with big North Carolina expansion](<https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html>)
+### [Airbus to increase fuselage production in the U.S. with big North Carolina expansion](<https://www.cnbc.com/amp/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html>)
 
 cnbc.com · CNBC
 
@@ -116,7 +116,7 @@ bbc.co.uk · BBC 商业
 
 ## 其他
 
-### [Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter](<https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html>)
+### [Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter](<https://www.cnbc.com/amp/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html>)
 
 cnbc.com · CNBC
 

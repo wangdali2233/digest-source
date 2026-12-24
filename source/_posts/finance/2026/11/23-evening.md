@@ -12,9 +12,9 @@ comments: false
 
 ## 今日要点
 
-1. [U.S. probes Megaspeed, Alice Huang as new figure emerges in Nvidia chip case](<https://www.cnbc.com/2026/11/23/nvidia-megaspeed-chipmaker-us.html>)
-2. [Investors gives a thumbs down to Tata Steel-APL Apollo $1.67 billion deal, plunging shares](<https://www.cnbc.com/2026/11/23/tata-steel-acquisition-deal-apl-india.html>)
-3. [Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year](<https://www.cnbc.com/2026/11/23/trump-iran-war-hormuz-saudi-.html>)
+1. [U.S. probes Megaspeed, Alice Huang as new figure emerges in Nvidia chip case](<https://www.cnbc.com/amp/2026/11/23/nvidia-megaspeed-chipmaker-us.html>)
+2. [Investors gives a thumbs down to Tata Steel-APL Apollo $1.67 billion deal, plunging shares](<https://www.cnbc.com/amp/2026/11/23/tata-steel-acquisition-deal-apl-india.html>)
+3. [Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year](<https://www.cnbc.com/amp/2026/11/23/trump-iran-war-hormuz-saudi-.html>)
 
 <!-- more -->
 
@@ -30,7 +30,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [How Asian countries are looking to prop up markets as AI downturn sinks stocks](<https://www.cnbc.com/2026/11/23/asia-markets-kospi-taiwan-china-csi300.html>)
+### [How Asian countries are looking to prop up markets as AI downturn sinks stocks](<https://www.cnbc.com/amp/2026/11/23/asia-markets-kospi-taiwan-china-csi300.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [U.S. probes Megaspeed, Alice Huang as new figure emerges in Nvidia chip case](<https://www.cnbc.com/2026/11/23/nvidia-megaspeed-chipmaker-us.html>)
+### [U.S. probes Megaspeed, Alice Huang as new figure emerges in Nvidia chip case](<https://www.cnbc.com/amp/2026/11/23/nvidia-megaspeed-chipmaker-us.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 `#security` `#policy`
 
-### [Investors gives a thumbs down to Tata Steel-APL Apollo $1.67 billion deal, plunging shares](<https://www.cnbc.com/2026/11/23/tata-steel-acquisition-deal-apl-india.html>)
+### [Investors gives a thumbs down to Tata Steel-APL Apollo $1.67 billion deal, plunging shares](<https://www.cnbc.com/amp/2026/11/23/tata-steel-acquisition-deal-apl-india.html>)
 
 cnbc.com · CNBC
 
@@ -90,7 +90,7 @@ Poundland面临破产管理风险，业主拒绝收购报价，尽管业绩好�
 
 ## 政策与监管
 
-### [Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year](<https://www.cnbc.com/2026/11/23/trump-iran-war-hormuz-saudi-.html>)
+### [Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year](<https://www.cnbc.com/amp/2026/11/23/trump-iran-war-hormuz-saudi-.html>)
 
 cnbc.com · CNBC
 

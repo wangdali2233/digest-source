@@ -13,14 +13,14 @@ comments: false
 ## 今日要点
 
 1. [Boris Vujčić: Interview with Kurier](<https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html>)
-2. [Saudi Arabia shifts Vision 2030 spending amid economic and security pressure](<https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html>)
-3. [Africa’s richest man is taking his mega-refinery public in a blockbuster IPO](<https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html>)
+2. [Saudi Arabia shifts Vision 2030 spending amid economic and security pressure](<https://www.cnbc.com/amp/2026/11/28/saudi-arabia-vision-2030-spending.html>)
+3. [Africa’s richest man is taking his mega-refinery public in a blockbuster IPO](<https://www.cnbc.com/amp/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [Inflation has shoppers hunting for value. That bodes well for Black Friday](<https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html>)
+### [Inflation has shoppers hunting for value. That bodes well for Black Friday](<https://www.cnbc.com/amp/2026/11/27/black-friday-2026-inflation-value-deals.html>)
 
 cnbc.com · CNBC
 
@@ -30,7 +30,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Africa’s richest man is taking his mega-refinery public in a blockbuster IPO](<https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html>)
+### [Africa’s richest man is taking his mega-refinery public in a blockbuster IPO](<https://www.cnbc.com/amp/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ ecb.europa.eu · 欧洲央行
 
 `#policy`
 
-### [Saudi Arabia shifts Vision 2030 spending amid economic and security pressure](<https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html>)
+### [Saudi Arabia shifts Vision 2030 spending amid economic and security pressure](<https://www.cnbc.com/amp/2026/11/28/saudi-arabia-vision-2030-spending.html>)
 
 cnbc.com · CNBC
 

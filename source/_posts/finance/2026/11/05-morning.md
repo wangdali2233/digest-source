@@ -13,14 +13,14 @@ comments: false
 ## 今日要点
 
 1. [SEC Adopts Amendments to Update Definitions of Small Entity for Investment Companies and Investment Advisers](<https://www.sec.gov/newsroom/press-releases/2026-112-sec-adopts-amendments-update-definitions-small-entity-investment-companies-investment-advisers>)
-2. [Crude oil prices fall below $90 a barrel as Vance blames GOP election defeat on Iran war](<https://www.cnbc.com/2026/11/04/oil-price-iran-war-us-election-strait-hormuz.html>)
-3. [CVS to split off drugstore business in major breakup of healthcare giant; shares fall 10%](<https://www.cnbc.com/2026/11/04/cvs-to-split-off-drugstore-business.html>)
+2. [Crude oil prices fall below $90 a barrel as Vance blames GOP election defeat on Iran war](<https://www.cnbc.com/amp/2026/11/04/oil-price-iran-war-us-election-strait-hormuz.html>)
+3. [CVS to split off drugstore business in major breakup of healthcare giant; shares fall 10%](<https://www.cnbc.com/amp/2026/11/04/cvs-to-split-off-drugstore-business.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [Crude oil prices fall below $90 a barrel as Vance blames GOP election defeat on Iran war](<https://www.cnbc.com/2026/11/04/oil-price-iran-war-us-election-strait-hormuz.html>)
+### [Crude oil prices fall below $90 a barrel as Vance blames GOP election defeat on Iran war](<https://www.cnbc.com/amp/2026/11/04/oil-price-iran-war-us-election-strait-hormuz.html>)
 
 cnbc.com · CNBC
 
@@ -30,7 +30,7 @@ Vance归咎伊朗战争导致共和党中期选举失利，油价跌破90美元
 
 ## 公司
 
-### [CVS to split off drugstore business in major breakup of healthcare giant; shares fall 10%](<https://www.cnbc.com/2026/11/04/cvs-to-split-off-drugstore-business.html>)
+### [CVS to split off drugstore business in major breakup of healthcare giant; shares fall 10%](<https://www.cnbc.com/amp/2026/11/04/cvs-to-split-off-drugstore-business.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ CVS计划在2028年前拆分药店业务，剥离保险和福利管理业务
 
 `#business`
 
-### [SpaceX signs deal with Qualcomm to provide network technology for U.S. mobile service](<https://www.cnbc.com/2026/11/04/spacex-strikes-deal-with-qualcomm-for-mobile-network-infrastructure.html>)
+### [SpaceX signs deal with Qualcomm to provide network technology for U.S. mobile service](<https://www.cnbc.com/amp/2026/11/04/spacex-strikes-deal-with-qualcomm-for-mobile-network-infrastructure.html>)
 
 cnbc.com · CNBC
 

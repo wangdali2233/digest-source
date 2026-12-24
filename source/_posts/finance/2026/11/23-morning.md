@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Social Security benefits are rising in 2027, but other changes could affect what you keep](<https://www.cnbc.com/2026/11/22/social-security-changes-cola-taxes-medicare.html>)
+1. [Social Security benefits are rising in 2027, but other changes could affect what you keep](<https://www.cnbc.com/amp/2026/11/22/social-security-changes-cola-taxes-medicare.html>)
 2. [Centrica boss says he is 'hugely concerned' over impact of soaring energy bills](<https://www.bbc.co.uk/news/articles/c6jre7gpdw13o?at_medium=RSS&at_campaign=rss>)
-3. [Saudi Arabia, Bahrain report new attacks as Iran says it remains open to a deal with U.S.](<https://www.cnbc.com/2026/11/22/saudi-houthi-bahrain-iran-attacks-araghchi-talks.html>)
+3. [Saudi Arabia, Bahrain report new attacks as Iran says it remains open to a deal with U.S.](<https://www.cnbc.com/amp/2026/11/22/saudi-houthi-bahrain-iran-attacks-araghchi-talks.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Social Security benefits are rising in 2027, but other changes could affect what you keep](<https://www.cnbc.com/2026/11/22/social-security-changes-cola-taxes-medicare.html>)
+### [Social Security benefits are rising in 2027, but other changes could affect what you keep](<https://www.cnbc.com/amp/2026/11/22/social-security-changes-cola-taxes-medicare.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ Centrica首席执行官表示对1月能源账单预计大幅上涨感到“深�
 
 ## 市场
 
-### [Top Wall Street analysts favor these 3 dividend stocks for strong returns](<https://www.cnbc.com/2026/11/22/top-wall-street-analysts-favor-these-stocks-for-strong-returns.html>)
+### [Top Wall Street analysts favor these 3 dividend stocks for strong returns](<https://www.cnbc.com/amp/2026/11/22/top-wall-street-analysts-favor-these-stocks-for-strong-returns.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 `#earnings` `#business`
 
-### [The Nasdaq is in freefall. Here's one stock to look at](<https://www.cnbc.com/2026/11/22/the-nasdaq-is-in-freefall-heres-one-stock-to-look-at.html>)
+### [The Nasdaq is in freefall. Here's one stock to look at](<https://www.cnbc.com/amp/2026/11/22/the-nasdaq-is-in-freefall-heres-one-stock-to-look-at.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Employees at Eric Trump-backed robot startup lose health benefits as company's cash crunch deepens](<https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html>)
+### [Employees at Eric Trump-backed robot startup lose health benefits as company's cash crunch deepens](<https://www.cnbc.com/amp/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [Pizza chains are under pressure. GLP-1 use is only one part of the problem](<https://www.cnbc.com/2026/11/22/pizza-chains-sales-glp-1-demand.html>)
+### [Pizza chains are under pressure. GLP-1 use is only one part of the problem](<https://www.cnbc.com/amp/2026/11/22/pizza-chains-sales-glp-1-demand.html>)
 
 cnbc.com · CNBC
 
@@ -82,7 +82,7 @@ cnbc.com · CNBC
 
 ## 其他
 
-### [Saudi Arabia, Bahrain report new attacks as Iran says it remains open to a deal with U.S.](<https://www.cnbc.com/2026/11/22/saudi-houthi-bahrain-iran-attacks-araghchi-talks.html>)
+### [Saudi Arabia, Bahrain report new attacks as Iran says it remains open to a deal with U.S.](<https://www.cnbc.com/amp/2026/11/22/saudi-houthi-bahrain-iran-attacks-araghchi-talks.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ cnbc.com · CNBC
 
 `#essay`
 
-### [Director of National Intelligence Jay Clayton warns Americans of 'bumps in the road' after tech outages](<https://www.cnbc.com/2026/11/22/jay-clayton-tech-outages-faa-microsoft-thanksgiving.html>)
+### [Director of National Intelligence Jay Clayton warns Americans of 'bumps in the road' after tech outages](<https://www.cnbc.com/amp/2026/11/22/jay-clayton-tech-outages-faa-microsoft-thanksgiving.html>)
 
 cnbc.com · CNBC
 

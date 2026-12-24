@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Supreme Court agrees to hear Robinhood challenge to IPO information omission lawsuit](<https://www.cnbc.com/2026/11/13/robinhood-supreme-court-ipo-lawsuit.html>)
-2. [CFTC Chair Selig tells CNBC crypto industry is embracing agency rules as legislation hopes fade](<https://www.cnbc.com/2026/11/13/cftc-chair-selig-crypto-industry-opting-into-agencys-crypto-rules-.html>)
+1. [Supreme Court agrees to hear Robinhood challenge to IPO information omission lawsuit](<https://www.cnbc.com/amp/2026/11/13/robinhood-supreme-court-ipo-lawsuit.html>)
+2. [CFTC Chair Selig tells CNBC crypto industry is embracing agency rules as legislation hopes fade](<https://www.cnbc.com/amp/2026/11/13/cftc-chair-selig-crypto-industry-opting-into-agencys-crypto-rules-.html>)
 3. [Goldman Sachs looks to cash in on Anthropic's IPO, twice. Here's how and who else wants to](<https://www.cnbc.com/investingclub/2026/11/13/goldman-sachs-looks-to-cash-in-on-anthropics-ipo-twice-heres-how-and-who-else-wants-to.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [A trading strategy to ride out the Nvidia uncertainty and generate income in the process](<https://www.cnbc.com/2026/11/13/a-trading-strategy-to-ride-out-the-nvidia-uncertainty-and-generate-income-in-the-process.html>)
+### [A trading strategy to ride out the Nvidia uncertainty and generate income in the process](<https://www.cnbc.com/amp/2026/11/13/a-trading-strategy-to-ride-out-the-nvidia-uncertainty-and-generate-income-in-the-process.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ cnbc.com · CNBC
 
 `#business` `#startup`
 
-### [Nvidia hasn’t selected search firm for permanent Huang replacement, board tells CNBC](<https://www.cnbc.com/2026/11/13/nvidia-huang-ceo-replacement-search.html>)
+### [Nvidia hasn’t selected search firm for permanent Huang replacement, board tells CNBC](<https://www.cnbc.com/amp/2026/11/13/nvidia-huang-ceo-replacement-search.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 `#business` `#earnings`
 
-### [After Jensen Huang’s exit, what top financial advisors are doing with Nvidia: Exclusive CNBC poll](<https://www.cnbc.com/2026/11/13/nvidia-stock-advisors-jensen-huang-exit-exclusive-poll.html>)
+### [After Jensen Huang’s exit, what top financial advisors are doing with Nvidia: Exclusive CNBC poll](<https://www.cnbc.com/amp/2026/11/13/nvidia-stock-advisors-jensen-huang-exit-exclusive-poll.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ CNBC调查显示多数顶级财富顾问选择持有英伟达股票，无人抛�
 
 ## 政策与监管
 
-### [Supreme Court agrees to hear Robinhood challenge to IPO information omission lawsuit](<https://www.cnbc.com/2026/11/13/robinhood-supreme-court-ipo-lawsuit.html>)
+### [Supreme Court agrees to hear Robinhood challenge to IPO information omission lawsuit](<https://www.cnbc.com/amp/2026/11/13/robinhood-supreme-court-ipo-lawsuit.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 `#regulation` `#policy`
 
-### [CFTC Chair Selig tells CNBC crypto industry is embracing agency rules as legislation hopes fade](<https://www.cnbc.com/2026/11/13/cftc-chair-selig-crypto-industry-opting-into-agencys-crypto-rules-.html>)
+### [CFTC Chair Selig tells CNBC crypto industry is embracing agency rules as legislation hopes fade](<https://www.cnbc.com/amp/2026/11/13/cftc-chair-selig-crypto-industry-opting-into-agencys-crypto-rules-.html>)
 
 cnbc.com · CNBC
 
@@ -82,7 +82,7 @@ bbc.co.uk · BBC 商业
 
 ## 其他
 
-### [Hassett denies report he's leaving White House: 'Not true'](<https://www.cnbc.com/2026/11/13/kevin-hassett-white-house-nec.html>)
+### [Hassett denies report he's leaving White House: 'Not true'](<https://www.cnbc.com/amp/2026/11/13/kevin-hassett-white-house-nec.html>)
 
 cnbc.com · CNBC
 

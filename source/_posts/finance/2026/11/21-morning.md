@@ -14,7 +14,7 @@ comments: false
 
 1. [Major Economic Indicators Latest Numbers](<https://www.bls.gov/bls/>)
 2. [SEC Issues Proposal to Restructure the Consolidated Audit Trail](<https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail>)
-3. [Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 financial crisis](<https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html>)
+3. [Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 financial crisis](<https://www.cnbc.com/amp/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html>)
 
 <!-- more -->
 
@@ -28,7 +28,7 @@ bls.gov · BLS
 
 `#rates` `#inflation` `#trade`
 
-### [U.S.-China trade, Taiwan and tech tensions remain unresolved as Trump returns from Asia](<https://www.cnbc.com/2026/11/20/apec-summit-trump-xi-china-trade-taiwan.html>)
+### [U.S.-China trade, Taiwan and tech tensions remain unresolved as Trump returns from Asia](<https://www.cnbc.com/amp/2026/11/20/apec-summit-trump-xi-china-trade-taiwan.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#trade` `#policy`
 
-### [Trump says he discussed Jensen Huang with Xi, apparently contradicting Bessent](<https://www.cnbc.com/2026/11/20/treasury-secretary-scott-bessent.html>)
+### [Trump says he discussed Jensen Huang with Xi, apparently contradicting Bessent](<https://www.cnbc.com/amp/2026/11/20/treasury-secretary-scott-bessent.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 financial crisis](<https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html>)
+### [Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 financial crisis](<https://www.cnbc.com/amp/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ AI板块暴跌导致纳指2026年涨幅归零，标普500、道指进入修正�
 
 `#fx` `#cbank` `#rates`
 
-### [The bull market has a new problem. The 'smart money' is selling](<https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html>)
+### [The bull market has a new problem. The 'smart money' is selling](<https://www.cnbc.com/amp/2026/11/20/equity-issuance-bull-market-problem.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Anthropic raises $93.5 billion total as underwriters scoop up ‘greenshoe’ overallotment](<https://www.cnbc.com/2026/11/20/anthropic-ipo-greenshoe.html>)
+### [Anthropic raises $93.5 billion total as underwriters scoop up ‘greenshoe’ overallotment](<https://www.cnbc.com/amp/2026/11/20/anthropic-ipo-greenshoe.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ bbc.co.uk · BBC 商业
 
 `#policy` `#regulation`
 
-### [Trump vows to stop U.S. companies from building data centers abroad, threatens 'tremendous tax'](<https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html>)
+### [Trump vows to stop U.S. companies from building data centers abroad, threatens 'tremendous tax'](<https://www.cnbc.com/amp/2026/11/20/trump-data-centers-ai-companies-tax.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ cnbc.com · CNBC
 
 `#policy` `#regulation`
 
-### [Jensen Huang to testify publicly before Senate banking panel, Chairman Scott says](<https://www.cnbc.com/2026/11/20/jensen-huang-nvidia-senate-testimony.html>)
+### [Jensen Huang to testify publicly before Senate banking panel, Chairman Scott says](<https://www.cnbc.com/amp/2026/11/20/jensen-huang-nvidia-senate-testimony.html>)
 
 cnbc.com · CNBC
 

@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [AI meltdown: Chip stocks and neoclouds plunge, pushing Nasdaq to worst day since April 2025](<https://www.cnbc.com/2026/11/05/qualcomm-earnings-chip-stocks-election.html>)
-2. [IRS announces new federal income tax brackets for 2027](<https://www.cnbc.com/2026/11/05/2027-federal-tax-brackets.html>)
-3. [IRS announces bigger estate and gift tax exemption for 2027](<https://www.cnbc.com/2026/11/05/2027-estate-and-gift-tax-exemption-irs-raises-limit.html>)
+1. [AI meltdown: Chip stocks and neoclouds plunge, pushing Nasdaq to worst day since April 2025](<https://www.cnbc.com/amp/2026/11/05/qualcomm-earnings-chip-stocks-election.html>)
+2. [IRS announces new federal income tax brackets for 2027](<https://www.cnbc.com/amp/2026/11/05/2027-federal-tax-brackets.html>)
+3. [IRS announces bigger estate and gift tax exemption for 2027](<https://www.cnbc.com/amp/2026/11/05/2027-estate-and-gift-tax-exemption-irs-raises-limit.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [IRS announces new federal income tax brackets for 2027](<https://www.cnbc.com/2026/11/05/2027-federal-tax-brackets.html>)
+### [IRS announces new federal income tax brackets for 2027](<https://www.cnbc.com/amp/2026/11/05/2027-federal-tax-brackets.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#policy` `#rates`
 
-### [IRS announces bigger estate and gift tax exemption for 2027](<https://www.cnbc.com/2026/11/05/2027-estate-and-gift-tax-exemption-irs-raises-limit.html>)
+### [IRS announces bigger estate and gift tax exemption for 2027](<https://www.cnbc.com/amp/2026/11/05/2027-estate-and-gift-tax-exemption-irs-raises-limit.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [AI meltdown: Chip stocks and neoclouds plunge, pushing Nasdaq to worst day since April 2025](<https://www.cnbc.com/2026/11/05/qualcomm-earnings-chip-stocks-election.html>)
+### [AI meltdown: Chip stocks and neoclouds plunge, pushing Nasdaq to worst day since April 2025](<https://www.cnbc.com/amp/2026/11/05/qualcomm-earnings-chip-stocks-election.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Top Democrats call to rein in AI buildout after midterms sweep: 'National data center moratorium now'](<https://www.cnbc.com/2026/11/05/democrats-data-center-restrictions-midterms.html>)
+### [Top Democrats call to rein in AI buildout after midterms sweep: 'National data center moratorium now'](<https://www.cnbc.com/amp/2026/11/05/democrats-data-center-restrictions-midterms.html>)
 
 cnbc.com · CNBC
 

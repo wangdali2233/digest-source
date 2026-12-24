@@ -14,13 +14,13 @@ comments: false
 
 1. [Business secretary warns against laws to slow AI development](<https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss>)
 2. [Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock](<https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html>)
-3. [No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says](<https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html>)
+3. [No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says](<https://www.cnbc.com/amp/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market](<https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html>)
+### [U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market](<https://www.cnbc.com/amp/2026/12/06/nasdaq-nyse-arca-23-5-trading.html>)
 
 cnbc.com · CNBC
 
@@ -48,7 +48,7 @@ bbc.co.uk · BBC 商业
 
 `#policy` `#regulation`
 
-### [No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says](<https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html>)
+### [No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says](<https://www.cnbc.com/amp/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ cnbc.com · CNBC
 
 `#policy` `#regulation`
 
-### [OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks](<https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html>)
+### [OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks](<https://www.cnbc.com/amp/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ OpenAI与Anthropic加速部署抗密码学攻击措施，应对量子计算安�
 
 `#policy` `#security`
 
-### [Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms](<https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html>)
+### [Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms](<https://www.cnbc.com/amp/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html>)
 
 cnbc.com · CNBC
 

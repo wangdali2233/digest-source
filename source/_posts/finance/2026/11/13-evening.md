@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Jensen Huang's Nvidia exit casts shadow over Wall Street’s $500 billion AI financing bet](<https://www.cnbc.com/2026/11/12/nvidia-ceo-exit-ai-financing.html>)
-2. [Jensen Huang's exit from Nvidia raises critical questions about the future of AI](<https://www.cnbc.com/2026/11/12/jensen-huangs-exit-from-nvidia-raises-questions-about-future-of-ai.html>)
+1. [Jensen Huang's Nvidia exit casts shadow over Wall Street’s $500 billion AI financing bet](<https://www.cnbc.com/amp/2026/11/12/nvidia-ceo-exit-ai-financing.html>)
+2. [Jensen Huang's exit from Nvidia raises critical questions about the future of AI](<https://www.cnbc.com/amp/2026/11/12/jensen-huangs-exit-from-nvidia-raises-questions-about-future-of-ai.html>)
 3. [Jensen Huang has resigned, what's next for Nvidia?](<https://www.bbc.co.uk/news/videos/c6wy9l859r94o?at_medium=RSS&at_campaign=rss>)
 
 <!-- more -->
 
 ## 市场
 
-### [Microsoft outage hits Outlook. AWS and Google users also report issues](<https://www.cnbc.com/2026/11/12/microsoft-outage-outlook-aws-google.html>)
+### [Microsoft outage hits Outlook. AWS and Google users also report issues](<https://www.cnbc.com/amp/2026/11/12/microsoft-outage-outlook-aws-google.html>)
 
 cnbc.com · CNBC
 
@@ -30,7 +30,7 @@ CNBC Investing Club analyzes market reaction to Huang's resignation, noting sect
 
 ## 公司
 
-### [Jensen Huang's Nvidia exit casts shadow over Wall Street’s $500 billion AI financing bet](<https://www.cnbc.com/2026/11/12/nvidia-ceo-exit-ai-financing.html>)
+### [Jensen Huang's Nvidia exit casts shadow over Wall Street’s $500 billion AI financing bet](<https://www.cnbc.com/amp/2026/11/12/nvidia-ceo-exit-ai-financing.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ Nvidia CEO Huang resigns amid scandal, threatening $500B AI financing vision and
 
 `#ai` `#llm` `#cbank`
 
-### [Jensen Huang's exit from Nvidia raises critical questions about the future of AI](<https://www.cnbc.com/2026/11/12/jensen-huangs-exit-from-nvidia-raises-questions-about-future-of-ai.html>)
+### [Jensen Huang's exit from Nvidia raises critical questions about the future of AI](<https://www.cnbc.com/amp/2026/11/12/jensen-huangs-exit-from-nvidia-raises-questions-about-future-of-ai.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ Huang resigns after over 30 years; board discusses his future, analysts downgrad
 
 `#ai` `#llm` `#cbank`
 
-### [‘A dark day for Nvidia’: Here’s what analysts have been saying about Jensen Huang’s departure](<https://www.cnbc.com/2026/11/12/jensen-huang-nvidia-affair-ceo.html>)
+### [‘A dark day for Nvidia’: Here’s what analysts have been saying about Jensen Huang’s departure](<https://www.cnbc.com/amp/2026/11/12/jensen-huang-nvidia-affair-ceo.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ Nvidia retains lawyer Joon Kim and firm Wachtell, Lipton to investigate allegati
 
 `#ai` `#llm` `#cbank`
 
-### [Nvidia: Ex-prosecutor Joon Kim and Wachtell, Lipton bring big track record to investigation](<https://www.cnbc.com/2026/11/12/nvidia-jensen-huang-joon-kim-wachtell-china-spy.html>)
+### [Nvidia: Ex-prosecutor Joon Kim and Wachtell, Lipton bring big track record to investigation](<https://www.cnbc.com/amp/2026/11/12/nvidia-jensen-huang-joon-kim-wachtell-china-spy.html>)
 
 cnbc.com · CNBC
 
@@ -94,7 +94,7 @@ Alleged Chinese spy Alice Huang may have held stakes in Huawei, Nvidia's biggest
 
 `#ai` `#llm` `#policy`
 
-### [Alice Huang tied to Nvidia’s biggest Chinese competitor](<https://www.cnbc.com/2026/11/12/alice-huang-jensen-huang-nvidia-huawei.html>)
+### [Alice Huang tied to Nvidia’s biggest Chinese competitor](<https://www.cnbc.com/amp/2026/11/12/alice-huang-jensen-huang-nvidia-huawei.html>)
 
 cnbc.com · CNBC
 
@@ -104,7 +104,7 @@ Alice Huang 与 Nvidia 最大的中国竞争对手相关
 
 ## 政策与监管
 
-### [Lutnick should ban Chinese memory maker CXMT from U.S., Sen. Cotton says](<https://www.cnbc.com/2026/11/12/lutnick-cxmt-china-cotton.html>)
+### [Lutnick should ban Chinese memory maker CXMT from U.S., Sen. Cotton says](<https://www.cnbc.com/amp/2026/11/12/lutnick-cxmt-china-cotton.html>)
 
 cnbc.com · CNBC
 
@@ -112,7 +112,7 @@ Microsoft experiences widespread outage impacting Outlook, Teams and 365 service
 
 `#ai` `#llm` `#policy`
 
-### [Trump says ‘we don’t need a deal with Iran’](<https://www.cnbc.com/2026/11/12/trump-iran-deal-hormuz-strait.html>)
+### [Trump says ‘we don’t need a deal with Iran’](<https://www.cnbc.com/amp/2026/11/12/trump-iran-deal-hormuz-strait.html>)
 
 cnbc.com · CNBC
 

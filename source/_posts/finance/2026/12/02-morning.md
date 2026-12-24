@@ -13,8 +13,8 @@ comments: false
 ## 今日要点
 
 1. [Major Economic Indicators Latest Numbers](<https://www.bls.gov/bls/>)
-2. [Job openings rose in October to highest level in more than two years](<https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html>)
-3. [Trump’s immigration crackdown is slowing the economy and shrinking the population, report says](<https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html>)
+2. [Job openings rose in October to highest level in more than two years](<https://www.cnbc.com/amp/2026/12/01/job-openings-report-october-2026.html>)
+3. [Trump’s immigration crackdown is slowing the economy and shrinking the population, report says](<https://www.cnbc.com/amp/2026/12/01/trump-immigration-gdp-population-growth.html>)
 
 <!-- more -->
 
@@ -28,7 +28,7 @@ bls.gov · BLS
 
 `#inflation` `#rates`
 
-### [Job openings rose in October to highest level in more than two years](<https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html>)
+### [Job openings rose in October to highest level in more than two years](<https://www.cnbc.com/amp/2026/12/01/job-openings-report-october-2026.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#cbank`
 
-### [Trump’s immigration crackdown is slowing the economy and shrinking the population, report says](<https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html>)
+### [Trump’s immigration crackdown is slowing the economy and shrinking the population, report says](<https://www.cnbc.com/amp/2026/12/01/trump-immigration-gdp-population-growth.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds](<https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html>)
+### [SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds](<https://www.cnbc.com/amp/2026/12/01/spacex-coreweave-ai-financing.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ bbc.co.uk · BBC 商业
 
 `#business`
 
-### [Bidding for commercial real estate weakens, despite ample credit. Here's why](<https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html>)
+### [Bidding for commercial real estate weakens, despite ample credit. Here's why](<https://www.cnbc.com/amp/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Ford to end vehicle production in Germany, take up to $2.2 billion in charges](<https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html>)
+### [Ford to end vehicle production in Germany, take up to $2.2 billion in charges](<https://www.cnbc.com/amp/2026/12/01/ford-vehicle-production-germany-charges.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [Amazon releases open-weight AI model as potential China crackdown looms](<https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html>)
+### [Amazon releases open-weight AI model as potential China crackdown looms](<https://www.cnbc.com/amp/2026/12/01/aws-ergo-open-weight-ai-model.html>)
 
 cnbc.com · CNBC
 
@@ -114,7 +114,7 @@ Poundstretcher零售商将出售，老板致信3000员工，业务由Fortress In
 
 ## 政策与监管
 
-### [Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner](<https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html>)
+### [Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner](<https://www.cnbc.com/amp/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html>)
 
 cnbc.com · CNBC
 

@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Berkshire breaks out to record high with fourth-quarter rally reaching 19%](<https://www.cnbc.com/2026/11/14/berkshire-breaks-out-to-record-high-with-fourth-quarter-rally-reaching-19percent.html>)
-2. [Heating oil prices are up 59% from last winter. The spike is 'crushing folks,' Maine nonprofit says](<https://www.cnbc.com/2026/11/14/heating-oil-price-spike-household-budgets.html>)
-3. [Rising rents draw Wall Street money to industrial outdoor storage lot investments across the U.S.](<https://www.cnbc.com/2026/11/14/real-estate-rental-income-industrial-storage-market.html>)
+1. [Berkshire breaks out to record high with fourth-quarter rally reaching 19%](<https://www.cnbc.com/amp/2026/11/14/berkshire-breaks-out-to-record-high-with-fourth-quarter-rally-reaching-19percent.html>)
+2. [Heating oil prices are up 59% from last winter. The spike is 'crushing folks,' Maine nonprofit says](<https://www.cnbc.com/amp/2026/11/14/heating-oil-price-spike-household-budgets.html>)
+3. [Rising rents draw Wall Street money to industrial outdoor storage lot investments across the U.S.](<https://www.cnbc.com/amp/2026/11/14/real-estate-rental-income-industrial-storage-market.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [Berkshire breaks out to record high with fourth-quarter rally reaching 19%](<https://www.cnbc.com/2026/11/14/berkshire-breaks-out-to-record-high-with-fourth-quarter-rally-reaching-19percent.html>)
+### [Berkshire breaks out to record high with fourth-quarter rally reaching 19%](<https://www.cnbc.com/amp/2026/11/14/berkshire-breaks-out-to-record-high-with-fourth-quarter-rally-reaching-19percent.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#earnings`
 
-### [Heating oil prices are up 59% from last winter. The spike is 'crushing folks,' Maine nonprofit says](<https://www.cnbc.com/2026/11/14/heating-oil-price-spike-household-budgets.html>)
+### [Heating oil prices are up 59% from last winter. The spike is 'crushing folks,' Maine nonprofit says](<https://www.cnbc.com/amp/2026/11/14/heating-oil-price-spike-household-budgets.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#commodities` `#inflation`
 
-### [Rising rents draw Wall Street money to industrial outdoor storage lot investments across the U.S.](<https://www.cnbc.com/2026/11/14/real-estate-rental-income-industrial-storage-market.html>)
+### [Rising rents draw Wall Street money to industrial outdoor storage lot investments across the U.S.](<https://www.cnbc.com/amp/2026/11/14/real-estate-rental-income-industrial-storage-market.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Eric Trump-backed robot soldier startup can't pay staff after founder borrowed $4.6 million from company to buy home](<https://www.cnbc.com/2026/11/14/foundation-payroll-ceo-loan.html>)
+### [Eric Trump-backed robot soldier startup can't pay staff after founder borrowed $4.6 million from company to buy home](<https://www.cnbc.com/amp/2026/11/14/foundation-payroll-ceo-loan.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 `#startup` `#hardware`
 
-### [How Rockstar's 'GTA VI' release could reshape gaming, streaming and even paid time off](<https://www.cnbc.com/2026/11/14/gta-6-grand-theft-auto-launch.html>)
+### [How Rockstar's 'GTA VI' release could reshape gaming, streaming and even paid time off](<https://www.cnbc.com/amp/2026/11/14/gta-6-grand-theft-auto-launch.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ cnbc.com · CNBC
 
 `#graphics` `#video`
 
-### [Retailers are turning to entertainment to win shoppers’ attention](<https://www.cnbc.com/2026/11/14/retailers-invest-entertainment.html>)
+### [Retailers are turning to entertainment to win shoppers’ attention](<https://www.cnbc.com/amp/2026/11/14/retailers-invest-entertainment.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [Meet the seven co-founders of Anthropic](<https://www.cnbc.com/2026/11/14/meet-the-seven-co-founders-of-anthropic.html>)
+### [Meet the seven co-founders of Anthropic](<https://www.cnbc.com/amp/2026/11/14/meet-the-seven-co-founders-of-anthropic.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ Anthropic七位联合创始人因AI安全理念分道OpenAI，即将IPO致富。
 
 ## 政策与监管
 
-### [Juice your growth and save on taxes in this workplace investment account](<https://www.cnbc.com/2026/11/14/hsa-investing-tax-benefits.html>)
+### [Juice your growth and save on taxes in this workplace investment account](<https://www.cnbc.com/amp/2026/11/14/hsa-investing-tax-benefits.html>)
 
 cnbc.com · CNBC
 

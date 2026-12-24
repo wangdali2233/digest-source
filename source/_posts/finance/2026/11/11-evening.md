@@ -12,7 +12,7 @@ comments: false
 
 ## 今日要点
 
-1. [10-year Treasury yield races back to 5% as inflation data, Waller comments drive rate hike expectations](<https://www.cnbc.com/2026/11/10/us-bonds-treasurys-yields.html>)
+1. [10-year Treasury yield races back to 5% as inflation data, Waller comments drive rate hike expectations](<https://www.cnbc.com/amp/2026/11/10/us-bonds-treasurys-yields.html>)
 2. [GE Vernova sellers have it all wrong — plus, why Fed rate hike odds are soaring](<https://www.cnbc.com/investingclub/2026/11/10/ge-vernova-sellers-have-it-all-wrong-plus-why-fed-rate-hike-odds-are-soaring.html>)
 3. [Nvidia hires major New York law firm to investigate Jensen Huang affair](<https://www.bbc.co.uk/news/articles/ck1wvwwl3x0go?at_medium=RSS&at_campaign=rss>)
 
@@ -20,7 +20,7 @@ comments: false
 
 ## 市场
 
-### [10-year Treasury yield races back to 5% as inflation data, Waller comments drive rate hike expectations](<https://www.cnbc.com/2026/11/10/us-bonds-treasurys-yields.html>)
+### [10-year Treasury yield races back to 5% as inflation data, Waller comments drive rate hike expectations](<https://www.cnbc.com/amp/2026/11/10/us-bonds-treasurys-yields.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#rates` `#fx` `#commodities`
 
-### [Homeowners tap equity as HELOC balances post biggest jump since 2005: New York Fed report](<https://www.cnbc.com/2026/11/10/heloc-balances-new-york-fed.html>)
+### [Homeowners tap equity as HELOC balances post biggest jump since 2005: New York Fed report](<https://www.cnbc.com/amp/2026/11/10/heloc-balances-new-york-fed.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ Nvidia CEO Jensen Huang被指与疑似中国间谍的女性有染，公司聘请
 
 `#business` `#regulation`
 
-### [Traders bet on a pop for Anthropic's historic IPO](<https://www.cnbc.com/2026/11/10/traders-bet-on-a-pop-for-anthropics-historic-ipo.html>)
+### [Traders bet on a pop for Anthropic's historic IPO](<https://www.cnbc.com/amp/2026/11/10/traders-bet-on-a-pop-for-anthropics-historic-ipo.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ Nvidia 董事会委托华尔街律所 Wachtell Lipton 进行对 CEO Jensen Huang
 
 `#startup` `#business` `#earnings`
 
-### [Nvidia hires law firm Wachtell Lipton to lead Jensen Huang affair probe](<https://www.cnbc.com/2026/11/10/nvidia-wachtell-lipton-huang-affair.html>)
+### [Nvidia hires law firm Wachtell Lipton to lead Jensen Huang affair probe](<https://www.cnbc.com/amp/2026/11/10/nvidia-wachtell-lipton-huang-affair.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ cnbc.com · CNBC
 
 `#business` `#regulation`
 
-### [Amazon's Ring unveils flying drone and robot to patrol homes and businesses](<https://www.cnbc.com/2026/11/10/amazons-ring-unveils-flying-drone-robot-to-patrol-homes-businesses.html>)
+### [Amazon's Ring unveils flying drone and robot to patrol homes and businesses](<https://www.cnbc.com/amp/2026/11/10/amazons-ring-unveils-flying-drone-robot-to-patrol-homes-businesses.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Schumer accuses Trump of defending Nvidia CEO Jensen Huang at cost of national security](<https://www.cnbc.com/2026/11/10/moolenaar-nvidia-jensen-huang-affair-chinese-spy.html>)
+### [Schumer accuses Trump of defending Nvidia CEO Jensen Huang at cost of national security](<https://www.cnbc.com/amp/2026/11/10/moolenaar-nvidia-jensen-huang-affair-chinese-spy.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#policy` `#regulation` `#security`
 
-### [Op-ed: In Nvidia CEO Jensen Huang's alleged China spy scandal, there's plenty of blame to go around](<https://www.cnbc.com/2026/11/10/nvidia-ceo-jensen-huang-china-spy-scandal.html>)
+### [Op-ed: In Nvidia CEO Jensen Huang's alleged China spy scandal, there's plenty of blame to go around](<https://www.cnbc.com/amp/2026/11/10/nvidia-ceo-jensen-huang-china-spy-scandal.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ cnbc.com · CNBC
 
 ## 其他
 
-### [Jim Jordan elected House GOP leader](<https://www.cnbc.com/2026/11/10/jim-jordan-congress-republicans-midterm.html>)
+### [Jim Jordan elected House GOP leader](<https://www.cnbc.com/amp/2026/11/10/jim-jordan-congress-republicans-midterm.html>)
 
 cnbc.com · CNBC
 

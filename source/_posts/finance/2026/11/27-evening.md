@@ -13,8 +13,8 @@ comments: false
 ## 今日要点
 
 1. [ECB Consumer Expectations Survey results – October 2026](<https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html>)
-2. [China’s factories are growing profits again, but the AI boom is picking the winners](<https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html>)
-3. [Tech German software major SAP is reportedly weighing cutting at least 10,000 jobs in AI push](<https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html>)
+2. [China’s factories are growing profits again, but the AI boom is picking the winners](<https://www.cnbc.com/amp/2026/11/27/china-industrial-profits-october.html>)
+3. [Tech German software major SAP is reportedly weighing cutting at least 10,000 jobs in AI push](<https://www.cnbc.com/amp/2026/11/27/sap-job-cuts-ai-restructuring.html>)
 
 <!-- more -->
 
@@ -28,7 +28,7 @@ ecb.europa.eu · 欧洲央行
 
 `#inflation` `#cbank`
 
-### [China’s factories are growing profits again, but the AI boom is picking the winners](<https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html>)
+### [China’s factories are growing profits again, but the AI boom is picking the winners](<https://www.cnbc.com/amp/2026/11/27/china-industrial-profits-october.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [Sovereign wealth funds are acting more like private equity giants — and inheriting their risks](<https://www.cnbc.com/2026/11/27/swf-private-equity-risks.html>)
+### [Sovereign wealth funds are acting more like private equity giants — and inheriting their risks](<https://www.cnbc.com/amp/2026/11/27/swf-private-equity-risks.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ bbc.co.uk · BBC 商业
 
 `#ai` `#hardware`
 
-### [Fast cars, big money: Why sportswear races into Formula 1 as sponsorship spending soars 75%](<https://www.cnbc.com/2026/11/27/nike-formula-1-sportswear-brands-sponsorship-adidas-puma.html>)
+### [Fast cars, big money: Why sportswear races into Formula 1 as sponsorship spending soars 75%](<https://www.cnbc.com/amp/2026/11/27/nike-formula-1-sportswear-brands-sponsorship-adidas-puma.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [Private markets are more accessible than ever for investors. Getting out is another matter](<https://www.cnbc.com/2026/11/27/private-markets-retail-investors-liquidity.html>)
+### [Private markets are more accessible than ever for investors. Getting out is another matter](<https://www.cnbc.com/amp/2026/11/27/private-markets-retail-investors-liquidity.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Tech German software major SAP is reportedly weighing cutting at least 10,000 jobs in AI push](<https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html>)
+### [Tech German software major SAP is reportedly weighing cutting at least 10,000 jobs in AI push](<https://www.cnbc.com/amp/2026/11/27/sap-job-cuts-ai-restructuring.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#ai` `#business`
 
-### [SpaceX shares jump on alternative trading platform after Musk says he will expand on Trump Account share donations](<https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html>)
+### [SpaceX shares jump on alternative trading platform after Musk says he will expand on Trump Account share donations](<https://www.cnbc.com/amp/2026/11/27/spacex-shares-musk-donations.html>)
 
 cnbc.com · CNBC
 

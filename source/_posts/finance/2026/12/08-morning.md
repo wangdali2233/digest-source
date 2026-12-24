@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers](<https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html>)
-2. [The Fed's looming interest rate increase is the easy part. What comes next will be harder](<https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html>)
-3. [Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial](<https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html>)
+1. [The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers](<https://www.cnbc.com/amp/2026/12/07/fed-december-interest-rate-hike-borrowers.html>)
+2. [The Fed's looming interest rate increase is the easy part. What comes next will be harder](<https://www.cnbc.com/amp/2026/12/07/fed-rate-hike-december-2026-outlook.html>)
+3. [Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial](<https://www.cnbc.com/amp/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers](<https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html>)
+### [The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers](<https://www.cnbc.com/amp/2026/12/07/fed-december-interest-rate-hike-borrowers.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#rates` `#cbank`
 
-### [The Fed's looming interest rate increase is the easy part. What comes next will be harder](<https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html>)
+### [The Fed's looming interest rate increase is the easy part. What comes next will be harder](<https://www.cnbc.com/amp/2026/12/07/fed-rate-hike-december-2026-outlook.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade](<https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html>)
+### [Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade](<https://www.cnbc.com/amp/2026/12/07/dollar-rally-fed-jobs-report.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 `#fx` `#rates`
 
-### [Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail](<https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html>)
+### [Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail](<https://www.cnbc.com/amp/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 `#commodities`
 
-### [Stock trading is moving toward 24/7. Here are the risks for retail investors](<https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html>)
+### [Stock trading is moving toward 24/7. Here are the risks for retail investors](<https://www.cnbc.com/amp/2026/12/07/23-5-stock-trading-risks-retail-investors.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial](<https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html>)
+### [Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial](<https://www.cnbc.com/amp/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html>)
 
 cnbc.com · CNBC
 
@@ -108,13 +108,13 @@ bbc.co.uk · BBC 商业
 
 ## 其他
 
-### [China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says](<https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html>)
+### [China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says](<https://www.cnbc.com/amp/2026/12/07/space-weapons-china-test-orbit.html>)
 
 cnbc.com · CNBC
 
 中国首次用空间武器拦截地面导弹，提升太空军备竞争风险。
 
-### [CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink](<https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html>)
+### [CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink](<https://www.cnbc.com/amp/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html>)
 
 cnbc.com · CNBC
 

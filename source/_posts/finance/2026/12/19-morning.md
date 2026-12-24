@@ -13,8 +13,8 @@ comments: false
 ## 今日要点
 
 1. [Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)](<https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html>)
-2. [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](<https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html>)
-3. [Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz](<https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html>)
+2. [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](<https://www.cnbc.com/amp/2026/12/18/fed-williams-ai-inflation-interest-rates.html>)
+3. [Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz](<https://www.cnbc.com/amp/2026/12/18/oil-prices-brent-wti-crude-iran-war.html>)
 
 <!-- more -->
 
@@ -28,7 +28,7 @@ ecb.europa.eu · 欧洲央行
 
 `#cbank`
 
-### [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](<https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html>)
+### [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](<https://www.cnbc.com/amp/2026/12/18/fed-williams-ai-inflation-interest-rates.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#rates` `#ai`
 
-### [The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?](<https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html>)
+### [The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?](<https://www.cnbc.com/amp/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz](<https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html>)
+### [Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz](<https://www.cnbc.com/amp/2026/12/18/oil-prices-brent-wti-crude-iran-war.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ sec.gov · SEC
 
 ## 公司
 
-### [Anthropic is set to join the Nasdaq-100. The shares should be in demand](<https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html>)
+### [Anthropic is set to join the Nasdaq-100. The shares should be in demand](<https://www.cnbc.com/amp/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ Anthropic拟加入纳斯达克100，其股票或受追捧。
 
 `#earnings`
 
-### [Nvidia is making AI cloud providers police their customers’ customers, documents show](<https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html>)
+### [Nvidia is making AI cloud providers police their customers’ customers, documents show](<https://www.cnbc.com/amp/2026/12/18/nvidia-ai-cloud-compliance.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#ai` `#infra`
 
-### [What’s next for Nvidia after Lutnick’s grilling in Congress](<https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html>)
+### [What’s next for Nvidia after Lutnick’s grilling in Congress](<https://www.cnbc.com/amp/2026/12/18/whats-next-nvidia-lutnick-congress.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound](<https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html>)
+### [Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound](<https://www.cnbc.com/amp/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html>)
 
 cnbc.com · CNBC
 
@@ -104,7 +104,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [Airlines bet on the rich like never before to fuel profits for years to come](<https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html>)
+### [Airlines bet on the rich like never before to fuel profits for years to come](<https://www.cnbc.com/amp/2026/12/18/airlines-premium-seats-coach-cabins.html>)
 
 cnbc.com · CNBC
 
@@ -114,7 +114,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access](<https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html>)
+### [Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access](<https://www.cnbc.com/amp/2026/12/18/private-equity-401k-labor-department-alts-rule.html>)
 
 cnbc.com · CNBC
 

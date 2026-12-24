@@ -14,7 +14,7 @@ comments: false
 
 1. [I quit my marketing job to walk dogs for 4 months: It's 'one of the most valuable professional experiences I've ever had'](<https://www.cnbc.com/make-it/2026/10/24/quit-marketing-job-walk-dogs.html>)
 2. [AI funding fears rattle Wall Street. Here's how we're adjusting our portfolio](<https://www.cnbc.com/investingclub/2026/10/24/ai-funding-fears-rattle-wall-street-heres-how-were-adjusting-our-portfolio.html>)
-3. [Amgen says drug combo cuts risk of death by 58% in patients with aggressive lung cancer](<https://www.cnbc.com/2026/10/24/amgen-imdelltra-lung-cancer-data.html>)
+3. [Amgen says drug combo cuts risk of death by 58% in patients with aggressive lung cancer](<https://www.cnbc.com/amp/2026/10/24/amgen-imdelltra-lung-cancer-data.html>)
 
 <!-- more -->
 
@@ -28,7 +28,7 @@ AI 融资担忧撼动华尔街，投资组合调整应对
 
 `#business` `#rates`
 
-### [America by the numbers: How voters feel about the economy, inflation, AI and Trump](<https://www.cnbc.com/2026/10/23/america-by-the-numbers-how-voters-feel-about-the-economy-inflation-ai-and-trump.html>)
+### [America by the numbers: How voters feel about the economy, inflation, AI and Trump](<https://www.cnbc.com/amp/2026/10/23/america-by-the-numbers-how-voters-feel-about-the-economy-inflation-ai-and-trump.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Berkshire shares shake the Buffett blues with new all-time highs](<https://www.cnbc.com/2026/10/24/berkshire-record-high-without-buffett.html>)
+### [Berkshire shares shake the Buffett blues with new all-time highs](<https://www.cnbc.com/amp/2026/10/24/berkshire-record-high-without-buffett.html>)
 
 cnbc.com · CNBC
 
@@ -48,7 +48,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Amgen says drug combo cuts risk of death by 58% in patients with aggressive lung cancer](<https://www.cnbc.com/2026/10/24/amgen-imdelltra-lung-cancer-data.html>)
+### [Amgen says drug combo cuts risk of death by 58% in patients with aggressive lung cancer](<https://www.cnbc.com/amp/2026/10/24/amgen-imdelltra-lung-cancer-data.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [Nvidia's role as AI financier faces first big test as neoclouds take market hit](<https://www.cnbc.com/2026/10/24/nvidias-role-as-ai-financier-faces-first-big-test-as-neoclouds-take-market-hit.html>)
+### [Nvidia's role as AI financier faces first big test as neoclouds take market hit](<https://www.cnbc.com/amp/2026/10/24/nvidias-role-as-ai-financier-faces-first-big-test-as-neoclouds-take-market-hit.html>)
 
 cnbc.com · CNBC
 
@@ -66,7 +66,7 @@ Nvidia 作为 AI 融资者面临首个大考，neoclouds 市场受挫
 
 ## 政策与监管
 
-### [Trump is pushing a massive AI buildout. His own voters are wary of what comes with it](<https://www.cnbc.com/2026/10/24/trump-ai-data-centers-voter-backlash-midterms.html>)
+### [Trump is pushing a massive AI buildout. His own voters are wary of what comes with it](<https://www.cnbc.com/amp/2026/10/24/trump-ai-data-centers-voter-backlash-midterms.html>)
 
 cnbc.com · CNBC
 
@@ -74,7 +74,7 @@ cnbc.com · CNBC
 
 `#policy` `#ai`
 
-### [American embassies tighten security as Iran threat warnings intensify ahead of U.S. midterm elections](<https://www.cnbc.com/2026/10/24/iran-threats-us-embassies-middle-east.html>)
+### [American embassies tighten security as Iran threat warnings intensify ahead of U.S. midterm elections](<https://www.cnbc.com/amp/2026/10/24/iran-threats-us-embassies-middle-east.html>)
 
 cnbc.com · CNBC
 
@@ -82,7 +82,7 @@ cnbc.com · CNBC
 
 `#policy` `#security`
 
-### [Democrats, voting-rights groups challenge Trump's bid to block Alaska Senate certification](<https://www.cnbc.com/2026/10/24/alaska-senate-doj-certification-lawsuit.html>)
+### [Democrats, voting-rights groups challenge Trump's bid to block Alaska Senate certification](<https://www.cnbc.com/amp/2026/10/24/alaska-senate-doj-certification-lawsuit.html>)
 
 cnbc.com · CNBC
 
@@ -100,7 +100,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [After SpaceX restores high-speed service, Musk claims Ukraine violated Starlink agreement](<https://www.cnbc.com/2026/10/24/ukraine-starlink-starshield-service-restored.html>)
+### [After SpaceX restores high-speed service, Musk claims Ukraine violated Starlink agreement](<https://www.cnbc.com/amp/2026/10/24/ukraine-starlink-starshield-service-restored.html>)
 
 cnbc.com · CNBC
 
@@ -108,7 +108,7 @@ SpaceX 恢复高速服务后，Musk 称乌克兰违反 Starlink 协议
 
 `#business`
 
-### [Why popular airplanes are getting scrapped years early](<https://www.cnbc.com/2026/10/24/spirit-airlines-planes-scrapped-engine-shortage.html>)
+### [Why popular airplanes are getting scrapped years early](<https://www.cnbc.com/amp/2026/10/24/spirit-airlines-planes-scrapped-engine-shortage.html>)
 
 cnbc.com · CNBC
 

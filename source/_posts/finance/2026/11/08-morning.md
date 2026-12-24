@@ -13,14 +13,14 @@ comments: false
 ## 今日要点
 
 1. [Christine Lagarde: Interview with Yomiuri Shimbun](<https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261107~e7b86fc4ce.en.html>)
-2. [Trump says U.S. carried out ‘minor strikes’ on Iran as missiles hit Qeshm Island](<https://www.cnbc.com/2026/11/07/trump-us-minor-strikes-iran-qeshm-island.html>)
-3. [Anthropic IPO meets AI backlash after midterms show stinging rebuke of data centers](<https://www.cnbc.com/2026/11/07/anthropic-ipo-ai-data-center-backlash.html>)
+2. [Trump says U.S. carried out ‘minor strikes’ on Iran as missiles hit Qeshm Island](<https://www.cnbc.com/amp/2026/11/07/trump-us-minor-strikes-iran-qeshm-island.html>)
+3. [Anthropic IPO meets AI backlash after midterms show stinging rebuke of data centers](<https://www.cnbc.com/amp/2026/11/07/anthropic-ipo-ai-data-center-backlash.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [What midterm election blue wave rebuke of Trump means for renewable energy](<https://www.cnbc.com/2026/11/07/midterm-election-blue-wave-trump-renewable-energy.html>)
+### [What midterm election blue wave rebuke of Trump means for renewable energy](<https://www.cnbc.com/amp/2026/11/07/midterm-election-blue-wave-trump-renewable-energy.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#rates` `#trade`
 
-### [Berkshire shares surge as Wall Street swoons amid AI fears](<https://www.cnbc.com/2026/11/07/berkshire-shares-surge-as-wall-street-swoons-amid-ai-fears.html>)
+### [Berkshire shares surge as Wall Street swoons amid AI fears](<https://www.cnbc.com/amp/2026/11/07/berkshire-shares-surge-as-wall-street-swoons-amid-ai-fears.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Anthropic IPO meets AI backlash after midterms show stinging rebuke of data centers](<https://www.cnbc.com/2026/11/07/anthropic-ipo-ai-data-center-backlash.html>)
+### [Anthropic IPO meets AI backlash after midterms show stinging rebuke of data centers](<https://www.cnbc.com/amp/2026/11/07/anthropic-ipo-ai-data-center-backlash.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 `#ai` `#policy`
 
-### [Berkshire Hathaway more than doubles buybacks in third quarter as earnings decline](<https://www.cnbc.com/2026/11/07/berkshire-hathaway-q3-2026-earnings-buybacks.html>)
+### [Berkshire Hathaway more than doubles buybacks in third quarter as earnings decline](<https://www.cnbc.com/amp/2026/11/07/berkshire-hathaway-q3-2026-earnings-buybacks.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 `#rates` `#earnings`
 
-### [Democrat shaping AI policy bought chip stocks despite backing congressional trading ban](<https://www.cnbc.com/2026/11/07/josh-gottheimer-ai-stocks-congress-trading-ban.html>)
+### [Democrat shaping AI policy bought chip stocks despite backing congressional trading ban](<https://www.cnbc.com/amp/2026/11/07/josh-gottheimer-ai-stocks-congress-trading-ban.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ cnbc.com · CNBC
 
 `#policy` `#ai` `#rates`
 
-### [Why the prognosis for healthcare stocks is uncertain ahead of Congress’ new makeup](<https://www.cnbc.com/2026/11/07/healthcare-stocks-may-face-trouble-due-to-midterm-results.html>)
+### [Why the prognosis for healthcare stocks is uncertain ahead of Congress’ new makeup](<https://www.cnbc.com/amp/2026/11/07/healthcare-stocks-may-face-trouble-due-to-midterm-results.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ cnbc.com · CNBC
 
 `#policy`
 
-### [Tech companies face mounting child safety lawsuits while pushing AI into schools](<https://www.cnbc.com/2026/11/07/snap-social-media-teen-safety-lawsuits.html>)
+### [Tech companies face mounting child safety lawsuits while pushing AI into schools](<https://www.cnbc.com/amp/2026/11/07/snap-social-media-teen-safety-lawsuits.html>)
 
 cnbc.com · CNBC
 
@@ -78,7 +78,7 @@ Meta、Google、Snap等科技巨头面临儿童安全诉讼潮，AI进校园加�
 
 `#policy` `#ai`
 
-### [World’s No. 1 restaurant crowned as contest comes under increasing scrutiny](<https://www.cnbc.com/2026/11/07/worlds-50-best-restaurants-2026-asador-etxebarri.html>)
+### [World’s No. 1 restaurant crowned as contest comes under increasing scrutiny](<https://www.cnbc.com/amp/2026/11/07/worlds-50-best-restaurants-2026-asador-etxebarri.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ ecb.europa.eu · 欧洲央行
 
 `#policy`
 
-### [Trump says U.S. carried out ‘minor strikes’ on Iran as missiles hit Qeshm Island](<https://www.cnbc.com/2026/11/07/trump-us-minor-strikes-iran-qeshm-island.html>)
+### [Trump says U.S. carried out ‘minor strikes’ on Iran as missiles hit Qeshm Island](<https://www.cnbc.com/amp/2026/11/07/trump-us-minor-strikes-iran-qeshm-island.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ cnbc.com · CNBC
 
 ## 其他
 
-### [America doesn't like socialism. So why are socialists winning?](<https://www.cnbc.com/2026/11/07/socialism-elections-economy.html>)
+### [America doesn't like socialism. So why are socialists winning?](<https://www.cnbc.com/amp/2026/11/07/socialism-elections-economy.html>)
 
 cnbc.com · CNBC
 
@@ -114,7 +114,7 @@ cnbc.com · CNBC
 
 `#policy`
 
-### [Why a wave of bomb threats is proving so difficult for Europe's aviation authorities to contain](<https://www.cnbc.com/2026/11/07/hoax-bomb-threats-flights-europe.html>)
+### [Why a wave of bomb threats is proving so difficult for Europe's aviation authorities to contain](<https://www.cnbc.com/amp/2026/11/07/hoax-bomb-threats-flights-europe.html>)
 
 cnbc.com · CNBC
 

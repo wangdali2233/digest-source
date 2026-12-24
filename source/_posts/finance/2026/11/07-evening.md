@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [A disturbing employment trend is hiding beneath the latest strong job numbers](<https://www.cnbc.com/2026/11/06/long-term-unemployment-october-jobs-report.html>)
+1. [A disturbing employment trend is hiding beneath the latest strong job numbers](<https://www.cnbc.com/amp/2026/11/06/long-term-unemployment-october-jobs-report.html>)
 2. [AI stocks climb after trillions wiped from market values](<https://www.bbc.co.uk/news/articles/c35ynnpzdq51o?at_medium=RSS&at_campaign=rss>)
-3. [Trump says Stephen Miller to replace Susie Wiles as White House chief of staff](<https://www.cnbc.com/2026/11/06/trump-stephen-miller-wiles-chief-of-staff.html>)
+3. [Trump says Stephen Miller to replace Susie Wiles as White House chief of staff](<https://www.cnbc.com/amp/2026/11/06/trump-stephen-miller-wiles-chief-of-staff.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [A disturbing employment trend is hiding beneath the latest strong job numbers](<https://www.cnbc.com/2026/11/06/long-term-unemployment-october-jobs-report.html>)
+### [A disturbing employment trend is hiding beneath the latest strong job numbers](<https://www.cnbc.com/amp/2026/11/06/long-term-unemployment-october-jobs-report.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#inflation`
 
-### [Trump says Stephen Miller to replace Susie Wiles as White House chief of staff](<https://www.cnbc.com/2026/11/06/trump-stephen-miller-wiles-chief-of-staff.html>)
+### [Trump says Stephen Miller to replace Susie Wiles as White House chief of staff](<https://www.cnbc.com/amp/2026/11/06/trump-stephen-miller-wiles-chief-of-staff.html>)
 
 cnbc.com · CNBC
 
@@ -48,7 +48,7 @@ bbc.co.uk · BBC 商业
 
 ## 政策与监管
 
-### [Outside groups urge congressional Dems to target corporate interests over Trump](<https://www.cnbc.com/2026/11/06/democrats-corporate-oversight-trump.html>)
+### [Outside groups urge congressional Dems to target corporate interests over Trump](<https://www.cnbc.com/amp/2026/11/06/democrats-corporate-oversight-trump.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ cnbc.com · CNBC
 
 `#regulation`
 
-### [Top House Oversight Democrat warns Trump family to 'lawyer up'](<https://www.cnbc.com/2026/11/06/robert-garcia-trump-congress-oversight-investigations.html>)
+### [Top House Oversight Democrat warns Trump family to 'lawyer up'](<https://www.cnbc.com/amp/2026/11/06/robert-garcia-trump-congress-oversight-investigations.html>)
 
 cnbc.com · CNBC
 
@@ -66,7 +66,7 @@ cnbc.com · CNBC
 
 ## 其他
 
-### [OpenAI bugging suspect Alfozan pleads not guilty](<https://www.cnbc.com/2026/11/06/openai-bugging-alfozan-saudi.html>)
+### [OpenAI bugging suspect Alfozan pleads not guilty](<https://www.cnbc.com/amp/2026/11/06/openai-bugging-alfozan-saudi.html>)
 
 cnbc.com · CNBC
 

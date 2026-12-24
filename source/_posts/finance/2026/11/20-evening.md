@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Japan core inflation soars to highest this year as energy subsidy expiry pushes up consumer prices](<https://www.cnbc.com/2026/11/20/japan-inflation-cpi-october.html>)
-2. [Commerce approved sales of more than 879,000 AI chips to Chinese companies, Rep. Mast says](<https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html>)
-3. [Senate passes BAAJA permitting reform bill backed by AI, energy sectors](<https://www.cnbc.com/2026/11/20/baaja-bill-senate-passes-permitting-reform.html>)
+1. [Japan core inflation soars to highest this year as energy subsidy expiry pushes up consumer prices](<https://www.cnbc.com/amp/2026/11/20/japan-inflation-cpi-october.html>)
+2. [Commerce approved sales of more than 879,000 AI chips to Chinese companies, Rep. Mast says](<https://www.cnbc.com/amp/2026/11/19/nvidia-amd-china-chip-sales-congress.html>)
+3. [Senate passes BAAJA permitting reform bill backed by AI, energy sectors](<https://www.cnbc.com/amp/2026/11/20/baaja-bill-senate-passes-permitting-reform.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Japan core inflation soars to highest this year as energy subsidy expiry pushes up consumer prices](<https://www.cnbc.com/2026/11/20/japan-inflation-cpi-october.html>)
+### [Japan core inflation soars to highest this year as energy subsidy expiry pushes up consumer prices](<https://www.cnbc.com/amp/2026/11/20/japan-inflation-cpi-october.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#inflation`
 
-### [U.K.-India trade deal faces a stiff test over Scotch whisky import taxes](<https://www.cnbc.com/2026/11/20/uk-india-trade-scotch-whisky-tariffs.html>)
+### [U.K.-India trade deal faces a stiff test over Scotch whisky import taxes](<https://www.cnbc.com/amp/2026/11/20/uk-india-trade-scotch-whisky-tariffs.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ ecb.europa.eu · 欧洲央行
 
 ## 公司
 
-### [Palo Alto stock jumps on earnings beat and company's big bet on securing open-weight models](<https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html>)
+### [Palo Alto stock jumps on earnings beat and company's big bet on securing open-weight models](<https://www.cnbc.com/amp/2026/11/19/palo-alto-networks-earnings-applied-compute.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ Anthropic上市首日收涨，市值达万亿美元级
 
 ## 政策与监管
 
-### [Commerce approved sales of more than 879,000 AI chips to Chinese companies, Rep. Mast says](<https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html>)
+### [Commerce approved sales of more than 879,000 AI chips to Chinese companies, Rep. Mast says](<https://www.cnbc.com/amp/2026/11/19/nvidia-amd-china-chip-sales-congress.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 `#ai` `#policy`
 
-### [Senate passes BAAJA permitting reform bill backed by AI, energy sectors](<https://www.cnbc.com/2026/11/20/baaja-bill-senate-passes-permitting-reform.html>)
+### [Senate passes BAAJA permitting reform bill backed by AI, energy sectors](<https://www.cnbc.com/amp/2026/11/20/baaja-bill-senate-passes-permitting-reform.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 `#policy`
 
-### [California attorney general issues Nvidia subpoena in probe of China chip diversion](<https://www.cnbc.com/2026/11/19/nvidia-california-bonta-subpoena-china-chips.html>)
+### [California attorney general issues Nvidia subpoena in probe of China chip diversion](<https://www.cnbc.com/amp/2026/11/19/nvidia-california-bonta-subpoena-china-chips.html>)
 
 cnbc.com · CNBC
 
@@ -98,13 +98,13 @@ bbc.co.uk · BBC 商业
 
 ## 其他
 
-### [As Sanofi's Pompe drug shortage drags on, some patients struggle to access treatments](<https://www.cnbc.com/2026/11/19/as-pompe-drug-shortage-drags-on-patients-struggle-to-get-treatments.html>)
+### [As Sanofi's Pompe drug shortage drags on, some patients struggle to access treatments](<https://www.cnbc.com/amp/2026/11/19/as-pompe-drug-shortage-drags-on-patients-struggle-to-get-treatments.html>)
 
 cnbc.com · CNBC
 
 赛诺菲庞贝病药物短缺持续致患者治疗受阻
 
-### [AI is changing software engineering — and some developers miss the struggle](<https://www.cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html>)
+### [AI is changing software engineering — and some developers miss the struggle](<https://www.cnbc.com/amp/2026/11/20/ai-coding-tools-software-engineers.html>)
 
 cnbc.com · CNBC
 
@@ -112,7 +112,7 @@ AI编程工具普及让部分开发者怀念攻克难题的乐趣
 
 `#ai`
 
-### [Forget Anthropic: In Europe, the IPO hype is about a blue lagoon](<https://www.cnbc.com/2026/11/20/anthropic-ipo-iceland-blue-lagoon.html>)
+### [Forget Anthropic: In Europe, the IPO hype is about a blue lagoon](<https://www.cnbc.com/amp/2026/11/20/anthropic-ipo-iceland-blue-lagoon.html>)
 
 cnbc.com · CNBC
 

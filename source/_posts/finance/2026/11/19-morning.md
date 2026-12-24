@@ -13,7 +13,7 @@ comments: false
 ## 今日要点
 
 1. [Minutes of the Federal Open Market Committee, October 27-28, 2026](<https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm>)
-2. [Fed’s Waller says central bank may need to ‘shock people’ with half-point rate hike](<https://www.cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html>)
+2. [Fed’s Waller says central bank may need to ‘shock people’ with half-point rate hike](<https://www.cnbc.com/amp/2026/11/18/federal-reserve-governor-christopher-waller.html>)
 3. [Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook](<https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html>)
 
 <!-- more -->
@@ -28,7 +28,7 @@ federalreserve.gov · 美联储
 
 `#cbank` `#rates`
 
-### [Fed’s Waller says central bank may need to ‘shock people’ with half-point rate hike](<https://www.cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html>)
+### [Fed’s Waller says central bank may need to ‘shock people’ with half-point rate hike](<https://www.cnbc.com/amp/2026/11/18/federal-reserve-governor-christopher-waller.html>)
 
 cnbc.com · CNBC
 
@@ -52,7 +52,7 @@ ecb.europa.eu · 欧洲央行
 
 `#cbank`
 
-### [Two new housing reports point to bleak winter ahead, with record low sales](<https://www.cnbc.com/2026/11/18/two-new-housing-reports-point-to-bleak-winter-ahead.html>)
+### [Two new housing reports point to bleak winter ahead, with record low sales](<https://www.cnbc.com/amp/2026/11/18/two-new-housing-reports-point-to-bleak-winter-ahead.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [Tech outages are causing people to panic-buy. Costco is benefiting, Mizuho says](<https://www.cnbc.com/2026/11/18/tech-outage-costco-panic-buying.html>)
+### [Tech outages are causing people to panic-buy. Costco is benefiting, Mizuho says](<https://www.cnbc.com/amp/2026/11/18/tech-outage-costco-panic-buying.html>)
 
 cnbc.com · CNBC
 
@@ -78,7 +78,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [Target shares rise 7% as retailer posts best sales growth in five years, hikes guidance](<https://www.cnbc.com/2026/11/18/target-tgt-q3-2026-earnings.html>)
+### [Target shares rise 7% as retailer posts best sales growth in five years, hikes guidance](<https://www.cnbc.com/amp/2026/11/18/target-tgt-q3-2026-earnings.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ Target销售增长并上调指引
 
 ## 公司
 
-### [Ford starts U.S. battery cell production using Chinese tech amid geopolitical tensions](<https://www.cnbc.com/2026/11/18/ford-us-battery-cells-catl-tech.html>)
+### [Ford starts U.S. battery cell production using Chinese tech amid geopolitical tensions](<https://www.cnbc.com/amp/2026/11/18/ford-us-battery-cells-catl-tech.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ cnbc.com · CNBC
 
 `#trade` `#business`
 
-### [Nvidia’s Kress faces a divided workforce as some employees push for Huang’s return](<https://www.cnbc.com/2026/11/18/nvidia-kress-jensen-huang-return.html>)
+### [Nvidia’s Kress faces a divided workforce as some employees push for Huang’s return](<https://www.cnbc.com/amp/2026/11/18/nvidia-kress-jensen-huang-return.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ cnbc.com · CNBC
 
 ## 其他
 
-### [Vance scraps schedule to address tech outages as Trump admin insists incidents aren't linked](<https://www.cnbc.com/2026/11/18/trump-tech-outages-nsa-faa-microsoft.html>)
+### [Vance scraps schedule to address tech outages as Trump admin insists incidents aren't linked](<https://www.cnbc.com/amp/2026/11/18/trump-tech-outages-nsa-faa-microsoft.html>)
 
 cnbc.com · CNBC
 
@@ -114,7 +114,7 @@ cnbc.com · CNBC
 
 `#policy`
 
-### [Investigators make progress in hunt for cause of FAA ground stop](<https://www.cnbc.com/2026/11/18/faa-ground-stop-router-investigation.html>)
+### [Investigators make progress in hunt for cause of FAA ground stop](<https://www.cnbc.com/amp/2026/11/18/faa-ground-stop-router-investigation.html>)
 
 cnbc.com · CNBC
 

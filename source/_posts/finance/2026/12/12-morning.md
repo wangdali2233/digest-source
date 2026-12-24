@@ -12,7 +12,7 @@ comments: false
 
 ## 今日要点
 
-1. [Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes](<https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html>)
+1. [Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes](<https://www.cnbc.com/amp/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html>)
 2. [Oil price falls to lowest since August on US-Iran war peace hopes](<https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss>)
 3. [SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions](<https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions>)
 
@@ -20,7 +20,7 @@ comments: false
 
 ## 宏观
 
-### [Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes](<https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html>)
+### [Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes](<https://www.cnbc.com/amp/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ Goolsbee warns inflation may worsen in services; Waller advocates continued rate
 
 `#rates` `#inflation`
 
-### [Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates](<https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html>)
+### [Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates](<https://www.cnbc.com/amp/2026/12/11/bill-gates-cyberattacks-warning.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ Oil prices drop to August lows on hopes of Iran war resolution; Brent crude fall
 
 `#commodities` `#fx`
 
-### [Default risk: Private credit's $107 billion refinancing test looms as interest rates climb](<https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html>)
+### [Default risk: Private credit's $107 billion refinancing test looms as interest rates climb](<https://www.cnbc.com/amp/2026/12/11/private-credit-refinancing-2027.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ $107 billion in private credit debt matures in 2027 amid rising rates, raising r
 
 `#rates` `#cbank`
 
-### [Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing](<https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html>)
+### [Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing](<https://www.cnbc.com/amp/2026/12/11/the-tech-download-nscale-financing.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ Meta rises while market falls; energy and materials lead declines, retail and tr
 
 `#mobile` `#rates`
 
-### [Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks](<https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html>)
+### [Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks](<https://www.cnbc.com/amp/2026/12/11/nissan-us-manufacturing-investment.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ Nissan invests $1.4 billion in U.S. plants to retool for hybrid SUVs and trucks 
 
 `#policy`
 
-### [Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says](<https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html>)
+### [Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says](<https://www.cnbc.com/amp/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ SEC proposes amendments to streamline securities loan and short position reporti
 
 `#regulation`
 
-### [Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds](<https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html>)
+### [Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds](<https://www.cnbc.com/amp/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html>)
 
 cnbc.com · CNBC
 

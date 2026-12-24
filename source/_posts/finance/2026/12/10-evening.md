@@ -12,27 +12,27 @@ comments: false
 
 ## 今日要点
 
-1. [The closely watched CPI inflation report will be released Thursday. Here's what to expect](<https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html>)
-2. [Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts](<https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html>)
-3. [House passes bill to ban Chinese vehicles in the U.S. through at least 2042](<https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html>)
+1. [The closely watched CPI inflation report will be released Thursday. Here's what to expect](<https://www.cnbc.com/amp/2026/12/09/cpi-inflation-november-2026.html>)
+2. [Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts](<https://www.cnbc.com/amp/2026/12/08/trump-natalie-harp-fed-interest-rates.html>)
+3. [House passes bill to ban Chinese vehicles in the U.S. through at least 2042](<https://www.cnbc.com/amp/2026/12/09/connected-vehicle-security-act-china-cars.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [The closely watched CPI inflation report will be released Thursday. Here's what to expect](<https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html>)
+### [The closely watched CPI inflation report will be released Thursday. Here's what to expect](<https://www.cnbc.com/amp/2026/12/09/cpi-inflation-november-2026.html>)
 
 cnbc.com · CNBC
 
 11月CPI报告将于周四发布，预计显示通胀混合情况。
 
-### [Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts](<https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html>)
+### [Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts](<https://www.cnbc.com/amp/2026/12/08/trump-natalie-harp-fed-interest-rates.html>)
 
 cnbc.com · CNBC
 
 特朗普助理致信美联储成员要求降息。
 
-### [Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why](<https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html>)
+### [Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why](<https://www.cnbc.com/amp/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html>)
 
 cnbc.com · CNBC
 
@@ -46,25 +46,25 @@ ecb.europa.eu · 欧洲央行
 
 ## 市场
 
-### [TSMC’s November sales jump as AI chip demand stays strong](<https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html>)
+### [TSMC’s November sales jump as AI chip demand stays strong](<https://www.cnbc.com/amp/2026/12/10/tsmcs-trade-surge-november.html>)
 
 cnbc.com · CNBC
 
 台积电11月销售额增长，AI芯片需求依然强劲。
 
-### [Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap](<https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html>)
+### [Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap](<https://www.cnbc.com/amp/2026/12/10/china-us-ai-race-costs.html>)
 
 cnbc.com · CNBC
 
 中国AI模型失去优势，美国竞争对手在性能上占据主导。
 
-### [House advances bill to curb congressional stock trading, with few legislative days left](<https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html>)
+### [House advances bill to curb congressional stock trading, with few legislative days left](<https://www.cnbc.com/amp/2026/12/09/congressional-stock-trading-ban-vote.html>)
 
 cnbc.com · CNBC
 
 美国众议院推进限制国会议员股票交易的法案。
 
-### [Nvidia prioritized growth over governance. Now it's paying the price](<https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html>)
+### [Nvidia prioritized growth over governance. Now it's paying the price](<https://www.cnbc.com/amp/2026/12/09/nvidia-jensen-huang-governance-controls.html>)
 
 cnbc.com · CNBC
 
@@ -78,7 +78,7 @@ bbc.co.uk · BBC 商业
 
 ## 公司
 
-### [Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%](<https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html>)
+### [Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%](<https://www.cnbc.com/amp/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html>)
 
 cnbc.com · CNBC
 
@@ -86,13 +86,13 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [House passes bill to ban Chinese vehicles in the U.S. through at least 2042](<https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html>)
+### [House passes bill to ban Chinese vehicles in the U.S. through at least 2042](<https://www.cnbc.com/amp/2026/12/09/connected-vehicle-security-act-china-cars.html>)
 
 cnbc.com · CNBC
 
 美国众议院通过法案禁止中国车辆进入美国至2042年。
 
-### [Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others](<https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html>)
+### [Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others](<https://www.cnbc.com/amp/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html>)
 
 cnbc.com · CNBC
 

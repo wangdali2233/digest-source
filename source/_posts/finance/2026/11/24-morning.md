@@ -14,13 +14,13 @@ comments: false
 
 1. [Philip R. Lane: Climate change and monetary policy](<https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf>)
 2. [ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral](<https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html>)
-3. [Fed's John Williams indicates higher interest rates likely 'over time' to address inflation](<https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html>)
+3. [Fed's John Williams indicates higher interest rates likely 'over time' to address inflation](<https://www.cnbc.com/amp/2026/11/23/john-williams-fed-inflation-rate-hikes.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Fed's John Williams indicates higher interest rates likely 'over time' to address inflation](<https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html>)
+### [Fed's John Williams indicates higher interest rates likely 'over time' to address inflation](<https://www.cnbc.com/amp/2026/11/23/john-williams-fed-inflation-rate-hikes.html>)
 
 cnbc.com · CNBC
 
@@ -30,7 +30,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Tokenized stocks face pushback as NYSE, Nasdaq pivot for a new market](<https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html>)
+### [Tokenized stocks face pushback as NYSE, Nasdaq pivot for a new market](<https://www.cnbc.com/amp/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html>)
 
 cnbc.com · CNBC
 
@@ -40,7 +40,7 @@ OKXICE推出后多数公司反对其股票代币化交易。
 
 ## 公司
 
-### [CrowdStrike to buy Zscaler in $44 billion deal as AI supercharges cyberattacks](<https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html>)
+### [CrowdStrike to buy Zscaler in $44 billion deal as AI supercharges cyberattacks](<https://www.cnbc.com/amp/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html>)
 
 cnbc.com · CNBC
 
@@ -66,7 +66,7 @@ ecb.europa.eu · 欧洲央行
 
 `#policy` `#regulation`
 
-### [‘Worst COP ever’: Climate talks collapse after draft deal fails to include fossil fuels](<https://www.cnbc.com/2026/11/23/cop31-climate-summit-fossil-fuels.html>)
+### [‘Worst COP ever’: Climate talks collapse after draft deal fails to include fossil fuels](<https://www.cnbc.com/amp/2026/11/23/cop31-climate-summit-fossil-fuels.html>)
 
 cnbc.com · CNBC
 
@@ -76,7 +76,7 @@ COP29气候会议因草案未提及化石燃料而陷入僵局。
 
 ## 其他
 
-### [The biggest money-making energy trade looks over. What to buy instead](<https://www.cnbc.com/2026/11/23/refinery-stocks-crack-spreads.html>)
+### [The biggest money-making energy trade looks over. What to buy instead](<https://www.cnbc.com/amp/2026/11/23/refinery-stocks-crack-spreads.html>)
 
 cnbc.com · CNBC
 

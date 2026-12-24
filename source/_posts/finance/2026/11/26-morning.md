@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank](<https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html>)
-2. [Even the price of toys is on the rise. How Americans are scaling back holiday plans](<https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html>)
+1. [Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank](<https://www.cnbc.com/amp/2026/11/25/pce-inflation-report-october-2026.html>)
+2. [Even the price of toys is on the rise. How Americans are scaling back holiday plans](<https://www.cnbc.com/amp/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html>)
 3. [ECB and Sveriges Riksbank conclude agreement for Sweden to join T2](<https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank](<https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html>)
+### [Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank](<https://www.cnbc.com/amp/2026/11/25/pce-inflation-report-october-2026.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ ecb.europa.eu · 欧洲央行
 
 `#cbank` `#rates`
 
-### [Budget carrier Norse Atlantic falls 78% after warning its finances are ‘critical’ amid soaring fuel costs](<https://www.cnbc.com/2026/11/25/norse-atlantic-financial-warning-fuel-costs.html>)
+### [Budget carrier Norse Atlantic falls 78% after warning its finances are ‘critical’ amid soaring fuel costs](<https://www.cnbc.com/amp/2026/11/25/norse-atlantic-financial-warning-fuel-costs.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ Anthropic上市后股价表现不佳，影响AI行业交易。
 
 ## 市场
 
-### [Even the price of toys is on the rise. How Americans are scaling back holiday plans](<https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html>)
+### [Even the price of toys is on the rise. How Americans are scaling back holiday plans](<https://www.cnbc.com/amp/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ cnbc.com · CNBC
 
 `#earnings` `#business`
 
-### [Investors led by U.S. billionaire Todd Boehly to buy Lukoil's oil and gas assets outside Russia, sources say](<https://www.cnbc.com/2026/11/25/investors-led-by-todd-boehly-to-buy-lukoil-oil-and-gas-assets-outside-russia.html>)
+### [Investors led by U.S. billionaire Todd Boehly to buy Lukoil's oil and gas assets outside Russia, sources say](<https://www.cnbc.com/amp/2026/11/25/investors-led-by-todd-boehly-to-buy-lukoil-oil-and-gas-assets-outside-russia.html>)
 
 cnbc.com · CNBC
 
@@ -78,7 +78,7 @@ cnbc.com · CNBC
 
 `#rates` `#fx`
 
-### [Vance says he was assured Jensen Huang was not under DOJ investigation](<https://www.cnbc.com/2026/11/25/vance-jensen-huang-nvidia-doj-investigation.html>)
+### [Vance says he was assured Jensen Huang was not under DOJ investigation](<https://www.cnbc.com/amp/2026/11/25/vance-jensen-huang-nvidia-doj-investigation.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [U.S. proposes new tariffs on 14 trading partners, including China and the EU](<https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html>)
+### [U.S. proposes new tariffs on 14 trading partners, including China and the EU](<https://www.cnbc.com/amp/2026/11/25/us-tariffs-trump-section-301.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ bbc.co.uk · BBC 商业
 
 ## 政策与监管
 
-### [SpaceX wins FCC approval to deploy 1 million orbital data center satellites](<https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html>)
+### [SpaceX wins FCC approval to deploy 1 million orbital data center satellites](<https://www.cnbc.com/amp/2026/11/25/spacex-fcc-satellite-approval.html>)
 
 cnbc.com · CNBC
 

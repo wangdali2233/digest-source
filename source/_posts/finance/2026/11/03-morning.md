@@ -13,8 +13,8 @@ comments: false
 ## 今日要点
 
 1. [Boris Vujčić: Integrated, open and resilient: Europe’s strengths in a fragmenting world](<https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp.261102~70003226e9.en.html>)
-2. [Crude oil prices sell off more than 7% on Iran peace talk hopes ahead of U.S. midterms](<https://www.cnbc.com/2026/11/02/oil-prices-fall-as-iran-us-pursue-diplomacy.html>)
-3. [Oracle files to sell $20 billion in new stock, bonds to finance AI buildout](<https://www.cnbc.com/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html>)
+2. [Crude oil prices sell off more than 7% on Iran peace talk hopes ahead of U.S. midterms](<https://www.cnbc.com/amp/2026/11/02/oil-prices-fall-as-iran-us-pursue-diplomacy.html>)
+3. [Oracle files to sell $20 billion in new stock, bonds to finance AI buildout](<https://www.cnbc.com/amp/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html>)
 
 <!-- more -->
 
@@ -28,7 +28,7 @@ Openness remains Europe's strength but requires resilience to endure geopolitica
 
 `#trade`
 
-### [Fed will vote on rates less often. What that could mean for borrowers](<https://www.cnbc.com/2026/11/02/fed-rate-votes-consumer-borrowing-costs.html>)
+### [Fed will vote on rates less often. What that could mean for borrowers](<https://www.cnbc.com/amp/2026/11/02/fed-rate-votes-consumer-borrowing-costs.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ A cyber-attack disrupted refrigeration systems in supermarkets across seven Euro
 
 ## 市场
 
-### [Crude oil prices sell off more than 7% on Iran peace talk hopes ahead of U.S. midterms](<https://www.cnbc.com/2026/11/02/oil-prices-fall-as-iran-us-pursue-diplomacy.html>)
+### [Crude oil prices sell off more than 7% on Iran peace talk hopes ahead of U.S. midterms](<https://www.cnbc.com/amp/2026/11/02/oil-prices-fall-as-iran-us-pursue-diplomacy.html>)
 
 cnbc.com · CNBC
 
@@ -54,13 +54,13 @@ Anthropic reported strong revenue growth and filed for a major IPO with a high v
 
 `#fx`
 
-### [Texas governor race tightens in prediction markets, but Abbott remains favored](<https://www.cnbc.com/2026/11/02/texas-governor-prediction-markets-abbott-hinojosa.html>)
+### [Texas governor race tightens in prediction markets, but Abbott remains favored](<https://www.cnbc.com/amp/2026/11/02/texas-governor-prediction-markets-abbott-hinojosa.html>)
 
 cnbc.com · CNBC
 
 Prediction markets indicate a nearly 75% chance of Democrats winning control of the Senate
 
-### [Prediction market traders now see nearly 75% chance of Democrats winning the Senate](<https://www.cnbc.com/2026/11/02/prediction-market-traders-now-see-nearly-75percent-chance-of-democrats-winning-the-senate.html>)
+### [Prediction market traders now see nearly 75% chance of Democrats winning the Senate](<https://www.cnbc.com/amp/2026/11/02/prediction-market-traders-now-see-nearly-75percent-chance-of-democrats-winning-the-senate.html>)
 
 cnbc.com · CNBC
 
@@ -68,7 +68,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Oracle files to sell $20 billion in new stock, bonds to finance AI buildout](<https://www.cnbc.com/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html>)
+### [Oracle files to sell $20 billion in new stock, bonds to finance AI buildout](<https://www.cnbc.com/amp/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html>)
 
 cnbc.com · CNBC
 
@@ -76,7 +76,7 @@ Oracle plans to raise $20 billion through stock and bond issuance to fund its AI
 
 `#release`
 
-### [Anthropic reports $17 billion in Q3 revenue, purchase commitments of $895.4 billion in revised S-1](<https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html>)
+### [Anthropic reports $17 billion in Q3 revenue, purchase commitments of $895.4 billion in revised S-1](<https://www.cnbc.com/amp/2026/11/02/anthropic-ant-s-1-quarter-financials.html>)
 
 cnbc.com · CNBC
 
@@ -110,7 +110,7 @@ Poundland's former owner offered to invest as the company faces administration a
 
 ## 其他
 
-### [Trump focuses on Reflecting Pool in final public speech before midterms](<https://www.cnbc.com/2026/11/02/trump-midterm-election-speech-reflecting-pool.html>)
+### [Trump focuses on Reflecting Pool in final public speech before midterms](<https://www.cnbc.com/amp/2026/11/02/trump-midterm-election-speech-reflecting-pool.html>)
 
 cnbc.com · CNBC
 

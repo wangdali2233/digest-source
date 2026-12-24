@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Global stocks rally as investors shrug off U.S. tariffs and AI jitters](<https://www.cnbc.com/2026/11/26/stock-markets-today-.html>)
-2. [U.S. tariff-hike threats pile pressure on partners to sign trade deals](<https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html>)
-3. [Norse Atlantic suspends all flights, warns it may file for bankruptcy after share price collapse](<https://www.cnbc.com/2026/11/26/norse-airline-finance-business.html>)
+1. [Global stocks rally as investors shrug off U.S. tariffs and AI jitters](<https://www.cnbc.com/amp/2026/11/26/stock-markets-today-.html>)
+2. [U.S. tariff-hike threats pile pressure on partners to sign trade deals](<https://www.cnbc.com/amp/2026/11/26/us-tariffs-hike-trade-agreement.html>)
+3. [Norse Atlantic suspends all flights, warns it may file for bankruptcy after share price collapse](<https://www.cnbc.com/amp/2026/11/26/norse-airline-finance-business.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [U.S. tariff-hike threats pile pressure on partners to sign trade deals](<https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html>)
+### [U.S. tariff-hike threats pile pressure on partners to sign trade deals](<https://www.cnbc.com/amp/2026/11/26/us-tariffs-hike-trade-agreement.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#trade`
 
-### [South Korea upgrades growth forecast, raises benchmark rates to highest in two years](<https://www.cnbc.com/2026/11/26/bok-rate-decision-korea-gdp-inflation.html>)
+### [South Korea upgrades growth forecast, raises benchmark rates to highest in two years](<https://www.cnbc.com/amp/2026/11/26/bok-rate-decision-korea-gdp-inflation.html>)
 
 cnbc.com · CNBC
 
@@ -44,7 +44,7 @@ bbc.co.uk · BBC 商业
 
 `#trade`
 
-### [How Trump’s latest tariff moves hand India an edge over rival Asian exporters](<https://www.cnbc.com/2026/11/26/trump-us-tariff-india-trade.html>)
+### [How Trump’s latest tariff moves hand India an edge over rival Asian exporters](<https://www.cnbc.com/amp/2026/11/26/trump-us-tariff-india-trade.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Global stocks rally as investors shrug off U.S. tariffs and AI jitters](<https://www.cnbc.com/2026/11/26/stock-markets-today-.html>)
+### [Global stocks rally as investors shrug off U.S. tariffs and AI jitters](<https://www.cnbc.com/amp/2026/11/26/stock-markets-today-.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Norse Atlantic suspends all flights, warns it may file for bankruptcy after share price collapse](<https://www.cnbc.com/2026/11/26/norse-airline-finance-business.html>)
+### [Norse Atlantic suspends all flights, warns it may file for bankruptcy after share price collapse](<https://www.cnbc.com/amp/2026/11/26/norse-airline-finance-business.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ Poundland倒闭危及1.1万岗位，业主未找到买家
 
 `#business`
 
-### [S&P warns Nvidia credit rating could be cut over 'rising' management and governance risk](<https://www.cnbc.com/2026/11/26/nvidia-market-governance-risk.html>)
+### [S&P warns Nvidia credit rating could be cut over 'rising' management and governance risk](<https://www.cnbc.com/amp/2026/11/26/nvidia-market-governance-risk.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ bbc.co.uk · BBC 商业
 
 `#business` `#hardware`
 
-### [Taking on Starlink: Europe’s largest satellite factory opens in push to rival Musk](<https://www.cnbc.com/2026/11/26/starlink-satellites-aerospacelab-factory-belgium.html>)
+### [Taking on Starlink: Europe’s largest satellite factory opens in push to rival Musk](<https://www.cnbc.com/amp/2026/11/26/starlink-satellites-aerospacelab-factory-belgium.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Judge blocks FCC early-renewal process for Disney-owned ABC stations, for now](<https://www.cnbc.com/2026/11/26/fcc-disney-abc-stations-judge-block.html>)
+### [Judge blocks FCC early-renewal process for Disney-owned ABC stations, for now](<https://www.cnbc.com/amp/2026/11/26/fcc-disney-abc-stations-judge-block.html>)
 
 cnbc.com · CNBC
 
@@ -116,7 +116,7 @@ cnbc.com · CNBC
 
 ## 其他
 
-### [North Korea's Kim calls for nuclear arsenal expansion, says status 'will never change'](<https://www.cnbc.com/2026/11/26/north-korea-kim-nuclear-weapons-expansion.html>)
+### [North Korea's Kim calls for nuclear arsenal expansion, says status 'will never change'](<https://www.cnbc.com/amp/2026/11/26/north-korea-kim-nuclear-weapons-expansion.html>)
 
 cnbc.com · CNBC
 

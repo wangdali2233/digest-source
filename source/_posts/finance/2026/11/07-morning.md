@@ -13,20 +13,20 @@ comments: false
 ## 今日要点
 
 1. [Here's a rapid-fire update on all 31 of our stocks, including 2 to buy now](<https://www.cnbc.com/investingclub/2026/11/06/heres-a-rapid-fire-update-on-our-31-stocks-including-2-to-buy-now.html>)
-2. [OpenAI, Arm and Qualcomm executives react to post-midterm AI sell-off](<https://www.cnbc.com/2026/11/06/tech-executives-ai-data-center-selloff-midterms.html>)
+2. [OpenAI, Arm and Qualcomm executives react to post-midterm AI sell-off](<https://www.cnbc.com/amp/2026/11/06/tech-executives-ai-data-center-selloff-midterms.html>)
 3. [Why the US midterms sparked an AI stock selloff](<https://www.bbc.co.uk/news/articles/crlykkzwwpydo?at_medium=RSS&at_campaign=rss>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Democratic sweep gives markets a reason to rethink path of interest rates](<https://www.cnbc.com/2026/11/06/oil-prices-interest-rates-midterms.html>)
+### [Democratic sweep gives markets a reason to rethink path of interest rates](<https://www.cnbc.com/amp/2026/11/06/oil-prices-interest-rates-midterms.html>)
 
 cnbc.com · CNBC
 
 工人权益在经济增长面前居次要地位，成为次要考量。
 
-### [Montana votes to ban corporate political money. Next stop? Probably the Supreme Court](<https://www.cnbc.com/2026/11/06/montana-initiative-194-corporate-spending.html>)
+### [Montana votes to ban corporate political money. Next stop? Probably the Supreme Court](<https://www.cnbc.com/amp/2026/11/06/montana-initiative-194-corporate-spending.html>)
 
 cnbc.com · CNBC
 
@@ -40,7 +40,7 @@ cnbc.com · CNBC
 
 Cramer回顾31只股票，推荐买入FedEx和Kimberly-Clark，建议等待J&J和Eli Lilly回调。
 
-### [OpenAI, Arm and Qualcomm executives react to post-midterm AI sell-off](<https://www.cnbc.com/2026/11/06/tech-executives-ai-data-center-selloff-midterms.html>)
+### [OpenAI, Arm and Qualcomm executives react to post-midterm AI sell-off](<https://www.cnbc.com/amp/2026/11/06/tech-executives-ai-data-center-selloff-midterms.html>)
 
 cnbc.com · CNBC
 
@@ -52,19 +52,19 @@ bbc.co.uk · BBC 商业
 
 民主党获众议院多数后，AI监管担忧导致科技股大幅回调，抛售规模达1万亿美元。
 
-### [Where's the growth? Legacy automakers face a tougher 2027 as costs rise, market tightens](<https://www.cnbc.com/2026/11/06/automakers-rising-costs-flat-production-2027.html>)
+### [Where's the growth? Legacy automakers face a tougher 2027 as costs rise, market tightens](<https://www.cnbc.com/amp/2026/11/06/automakers-rising-costs-flat-production-2027.html>)
 
 cnbc.com · CNBC
 
 Moderna三季度业绩超预期，基于新疫苗和地理扩张将2026年营收增长预期上调至15%-25%。
 
-### [Data center double-down: Hassett says blue wave won't stop AI build-out](<https://www.cnbc.com/2026/11/06/data-centers-ai-elections-hassett.html>)
+### [Data center double-down: Hassett says blue wave won't stop AI build-out](<https://www.cnbc.com/amp/2026/11/06/data-centers-ai-elections-hassett.html>)
 
 cnbc.com · CNBC
 
 马斯克称明年将在德州停产Cybertruck，腾出产能给Cybercob机器人出租车。
 
-### [Tesla to wind down Cybertruck production in Texas next year to ramp Cybercab, Musk says](<https://www.cnbc.com/2026/11/06/tesla-cybertruck-texas-musk.html>)
+### [Tesla to wind down Cybertruck production in Texas next year to ramp Cybercab, Musk says](<https://www.cnbc.com/amp/2026/11/06/tesla-cybertruck-texas-musk.html>)
 
 cnbc.com · CNBC
 
@@ -74,13 +74,13 @@ bbc.co.uk · BBC 商业
 
 ## 公司
 
-### [Anthropic IPO announcement odds drop on Kalshi following midterms and AI sell-off](<https://www.cnbc.com/2026/11/06/anthropic-ipo-kalshi-post-midterms-ai-sell-off.html>)
+### [Anthropic IPO announcement odds drop on Kalshi following midterms and AI sell-off](<https://www.cnbc.com/amp/2026/11/06/anthropic-ipo-kalshi-post-midterms-ai-sell-off.html>)
 
 cnbc.com · CNBC
 
 民主党胜选或抑制全球利率上升，但油价、增长与财政政策的不确定性仍是关键。
 
-### [Moderna raises 2026 outlook as CEO says newer vaccines are gaining traction](<https://www.cnbc.com/2026/11/06/moderna-mrna-earnings-q3-2026.html>)
+### [Moderna raises 2026 outlook as CEO says newer vaccines are gaining traction](<https://www.cnbc.com/amp/2026/11/06/moderna-mrna-earnings-q3-2026.html>)
 
 cnbc.com · CNBC
 

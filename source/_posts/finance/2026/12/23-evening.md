@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Trump leaves open whether he’ll sign AI chip export control bill](<https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html>)
-2. [Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker](<https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html>)
-3. [Japan’s megabanks are betting billions on India’s credit boom](<https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html>)
+1. [Trump leaves open whether he’ll sign AI chip export control bill](<https://www.cnbc.com/amp/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html>)
+2. [Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker](<https://www.cnbc.com/amp/2026/12/23/nvidia-investment-spree-2026.html>)
+3. [Japan’s megabanks are betting billions on India’s credit boom](<https://www.cnbc.com/amp/2026/12/23/japan-bank-india-economy-invest.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [America's relationships and global order will be tested in 2027's electoral supercycle](<https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html>)
+### [America's relationships and global order will be tested in 2027's electoral supercycle](<https://www.cnbc.com/amp/2026/12/23/2027-elections-france-nato-ukraine.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in](<https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html>)
+### [This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in](<https://www.cnbc.com/amp/2026/12/22/nvidia-inverse-etf-performance-and-risks.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ bbc.co.uk · BBC 商业
 
 `#commodities` `#inflation`
 
-### [Why wealthy Asian buyers are spending millions on homes in the Swiss Alps](<https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html>)
+### [Why wealthy Asian buyers are spending millions on homes in the Swiss Alps](<https://www.cnbc.com/amp/2026/12/23/swiss-alps-property-asian-buyers.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker](<https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html>)
+### [Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker](<https://www.cnbc.com/amp/2026/12/23/nvidia-investment-spree-2026.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 `#ai` `#hardware` `#business`
 
-### [Japan’s megabanks are betting billions on India’s credit boom](<https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html>)
+### [Japan’s megabanks are betting billions on India’s credit boom](<https://www.cnbc.com/amp/2026/12/23/japan-bank-india-economy-invest.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#business` `#policy`
 
-### [Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik](<https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html>)
+### [Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik](<https://www.cnbc.com/amp/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [Trump leaves open whether he’ll sign AI chip export control bill](<https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html>)
+### [Trump leaves open whether he’ll sign AI chip export control bill](<https://www.cnbc.com/amp/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ cnbc.com · CNBC
 
 `#ai` `#policy` `#trade`
 
-### [Israel's Eisenkot lands in Florida for first meeting with Trump](<https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html>)
+### [Israel's Eisenkot lands in Florida for first meeting with Trump](<https://www.cnbc.com/amp/2026/12/22/israel-eisenkot-trump.html>)
 
 cnbc.com · CNBC
 
@@ -114,7 +114,7 @@ cnbc.com · CNBC
 
 `#policy` `#trade`
 
-### [OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say](<https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html>)
+### [OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say](<https://www.cnbc.com/amp/2026/12/23/openai-wedding-ai-language-trust.html>)
 
 cnbc.com · CNBC
 

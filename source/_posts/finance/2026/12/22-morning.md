@@ -14,7 +14,7 @@ comments: false
 
 1. [ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers](<https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html>)
 2. [SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme](<https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million>)
-3. [Anthropic is joining the Nasdaq-100. What it means for index fund investors](<https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html>)
+3. [Anthropic is joining the Nasdaq-100. What it means for index fund investors](<https://www.cnbc.com/amp/2026/12/21/anthropic-nasdaq-100-index-funds.html>)
 
 <!-- more -->
 
@@ -30,7 +30,7 @@ ECB更新宏观审慎政策，聚焦银行业可释放资本缓冲池的逐步�
 
 ## 市场
 
-### [Anthropic is joining the Nasdaq-100. What it means for index fund investors](<https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html>)
+### [Anthropic is joining the Nasdaq-100. What it means for index fund investors](<https://www.cnbc.com/amp/2026/12/21/anthropic-nasdaq-100-index-funds.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ Anthropic 将加入纳斯达克-100指数，指数基金投资者将自动持有
 
 `#fx` `#commodities`
 
-### [Shares of this medical device maker are cheap while earnings are improving. How to trade it](<https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html>)
+### [Shares of this medical device maker are cheap while earnings are improving. How to trade it](<https://www.cnbc.com/amp/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Duke signs jersey patch deal with AI startup Serval](<https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html>)
+### [Duke signs jersey patch deal with AI startup Serval](<https://www.cnbc.com/amp/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html>)
 
 cnbc.com · CNBC
 
@@ -64,7 +64,7 @@ cnbc.com · CNBC
 
 `#startup` `#business`
 
-### [Goldman and two other banks see a solar rebound in 2027. Here are their stock picks](<https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html>)
+### [Goldman and two other banks see a solar rebound in 2027. Here are their stock picks](<https://www.cnbc.com/amp/2026/12/21/solar-rebound-2027-favorite-stocks.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 `#startup` `#business`
 
-### [Capital One to buy Cars.com for about $993 million](<https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html>)
+### [Capital One to buy Cars.com for about $993 million](<https://www.cnbc.com/amp/2026/12/21/capital-one-cars-dot-com-acquisition.html>)
 
 cnbc.com · CNBC
 
@@ -100,7 +100,7 @@ bbc.co.uk · BBC 商业
 
 `#ai` `#llm`
 
-### [Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks](<https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html>)
+### [Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks](<https://www.cnbc.com/amp/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html>)
 
 cnbc.com · CNBC
 
@@ -108,7 +108,7 @@ cnbc.com · CNBC
 
 `#ai` `#security`
 
-### [Amazon strikes AI shopping deal with Instinct, ending ban on outside agents](<https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html>)
+### [Amazon strikes AI shopping deal with Instinct, ending ban on outside agents](<https://www.cnbc.com/amp/2026/12/21/amazon-instinct-ai-agent.html>)
 
 cnbc.com · CNBC
 
@@ -116,7 +116,7 @@ cnbc.com · CNBC
 
 `#ai` `#agents`
 
-### [Anthropic and OpenAI announce new models as safety debate intensifies](<https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html>)
+### [Anthropic and OpenAI announce new models as safety debate intensifies](<https://www.cnbc.com/amp/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html>)
 
 cnbc.com · CNBC
 

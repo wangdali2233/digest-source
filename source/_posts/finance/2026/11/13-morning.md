@@ -13,7 +13,7 @@ comments: false
 ## 今日要点
 
 1. [Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027](<https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm>)
-2. [Cisco beats on earnings, says AI infrastructure revenue will double this fiscal year](<https://www.cnbc.com/2026/11/12/cisco-csco-q1-2027-earnings.html>)
+2. [Cisco beats on earnings, says AI infrastructure revenue will double this fiscal year](<https://www.cnbc.com/amp/2026/11/12/cisco-csco-q1-2027-earnings.html>)
 3. [What we know as Nvidia CEO Jensen Huang resigns over affair allegations](<https://www.bbc.co.uk/news/articles/ckgel338xql3o?at_medium=RSS&at_campaign=rss>)
 
 <!-- more -->
@@ -36,7 +36,7 @@ bbc.co.uk · BBC 商业
 
 `#cbank` `#policy`
 
-### [In a policy switch, the Fed says its October 2027 meeting will not see a vote on interest rates](<https://www.cnbc.com/2026/11/12/in-policy-switch-fed-says-its-october-2027-meeting-will-not-see-a-vote-on-interest-rates.html>)
+### [In a policy switch, the Fed says its October 2027 meeting will not see a vote on interest rates](<https://www.cnbc.com/amp/2026/11/12/in-policy-switch-fed-says-its-october-2027-meeting-will-not-see-a-vote-on-interest-rates.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Nvidia stock closes down over 4% after CEO Jensen Huang announces resignation](<https://www.cnbc.com/2026/11/12/nvidia-nvda-jensen-huang-second-affair.html>)
+### [Nvidia stock closes down over 4% after CEO Jensen Huang announces resignation](<https://www.cnbc.com/amp/2026/11/12/nvidia-nvda-jensen-huang-second-affair.html>)
 
 cnbc.com · CNBC
 
@@ -56,7 +56,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Cisco beats on earnings, says AI infrastructure revenue will double this fiscal year](<https://www.cnbc.com/2026/11/12/cisco-csco-q1-2027-earnings.html>)
+### [Cisco beats on earnings, says AI infrastructure revenue will double this fiscal year](<https://www.cnbc.com/amp/2026/11/12/cisco-csco-q1-2027-earnings.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ bbc.co.uk · BBC 商业
 
 `#ai` `#business`
 
-### [Nebius falls 16% as company expects increased 2026 capex spend, issues weak outlook](<https://www.cnbc.com/2026/11/12/nebius-q3-earnings-report-2026.html>)
+### [Nebius falls 16% as company expects increased 2026 capex spend, issues weak outlook](<https://www.cnbc.com/amp/2026/11/12/nebius-q3-earnings-report-2026.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ Nebius营收指引疲软，股价大跌
 
 `#ai` `#infra`
 
-### [Here's what Nvidia interim CEO Colette Kress and board chair Harvey Jones wrote to Nvidia employees](<https://www.cnbc.com/2026/11/12/nvidia-kress-jones-employee-emails.html>)
+### [Here's what Nvidia interim CEO Colette Kress and board chair Harvey Jones wrote to Nvidia employees](<https://www.cnbc.com/amp/2026/11/12/nvidia-kress-jones-employee-emails.html>)
 
 cnbc.com · CNBC
 
@@ -106,7 +106,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [IRS announces 2027 401(k) contribution limits, raises savings cap: What it means for your money](<https://www.cnbc.com/2026/11/12/401k-contribution-limits-2027.html>)
+### [IRS announces 2027 401(k) contribution limits, raises savings cap: What it means for your money](<https://www.cnbc.com/amp/2026/11/12/401k-contribution-limits-2027.html>)
 
 cnbc.com · CNBC
 
@@ -116,7 +116,7 @@ cnbc.com · CNBC
 
 ## 其他
 
-### [Donald Trump Jr. exits advisory role at Kalshi prediction market](<https://www.cnbc.com/2026/11/12/donald-trump-jr-exits-kalshi-advisory-role.html>)
+### [Donald Trump Jr. exits advisory role at Kalshi prediction market](<https://www.cnbc.com/amp/2026/11/12/donald-trump-jr-exits-kalshi-advisory-role.html>)
 
 cnbc.com · CNBC
 

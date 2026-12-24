@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall](<https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html>)
+1. [U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall](<https://www.cnbc.com/amp/2026/12/07/iran-trump-war-hormuz-oil.html>)
 2. [New 23-hour-a-day Wall Street trading kicks off in Asia](<https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss>)
-3. [Wall Street is no longer going to sleep. What does that mean for global investors?](<https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html>)
+3. [Wall Street is no longer going to sleep. What does that mean for global investors?](<https://www.cnbc.com/amp/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall](<https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html>)
+### [U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall](<https://www.cnbc.com/amp/2026/12/07/iran-trump-war-hormuz-oil.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#trade` `#cbank`
 
-### [China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’](<https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html>)
+### [China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’](<https://www.cnbc.com/amp/2026/12/07/china-wealth-succession-common-prosperity.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ bbc.co.uk · BBC 商业
 
 `#fx` `#rates`
 
-### [Wall Street is no longer going to sleep. What does that mean for global investors?](<https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html>)
+### [Wall Street is no longer going to sleep. What does that mean for global investors?](<https://www.cnbc.com/amp/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ cnbc.com · CNBC
 
 `#fx` `#rates`
 
-### [Musk says SpaceX shares could reach Trump Accounts within a week](<https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html>)
+### [Musk says SpaceX shares could reach Trump Accounts within a week](<https://www.cnbc.com/amp/2026/12/07/spacex-shares-trump-accounts.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says](<https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html>)
+### [TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says](<https://www.cnbc.com/amp/2026/12/07/tiktok-settlement-trump-dc-makeover.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ TikTok隐私和解金被指挪用于特朗普建设项目
 
 `#policy`
 
-### [DOJ investigates Alice Huang over potential foreign-agent violations, CBS says](<https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html>)
+### [DOJ investigates Alice Huang over potential foreign-agent violations, CBS says](<https://www.cnbc.com/amp/2026/12/07/doj-alice-huang-nvidia-ai-security.html>)
 
 cnbc.com · CNBC
 

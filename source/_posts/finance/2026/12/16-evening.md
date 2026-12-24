@@ -12,9 +12,9 @@ comments: false
 
 ## 今日要点
 
-1. [Japan exports growth in November sharply misses estimates, imports overshoot expectations](<https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html>)
-2. [Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand](<https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html>)
-3. [Trump tells Xi U.S. is willing to export more chips to China, Xinhua says](<https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html>)
+1. [Japan exports growth in November sharply misses estimates, imports overshoot expectations](<https://www.cnbc.com/amp/2026/12/16/japan-exports-april-trade.html>)
+2. [Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand](<https://www.cnbc.com/amp/2026/12/16/us-treasurys-bonds-yields.html>)
+3. [Trump tells Xi U.S. is willing to export more chips to China, Xinhua says](<https://www.cnbc.com/amp/2026/12/16/us-export-more-chips-china.html>)
 
 <!-- more -->
 
@@ -26,7 +26,7 @@ bbc.co.uk · BBC 商业
 
 英国11月通胀率维持3.6%，油价下跌抵消食品衣涨，央行决议在即
 
-### [IRS staffing shortages limit in-person help for taxpayers, federal watchdog says](<https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html>)
+### [IRS staffing shortages limit in-person help for taxpayers, federal watchdog says](<https://www.cnbc.com/amp/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html>)
 
 cnbc.com · CNBC
 
@@ -34,31 +34,31 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Japan exports growth in November sharply misses estimates, imports overshoot expectations](<https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html>)
+### [Japan exports growth in November sharply misses estimates, imports overshoot expectations](<https://www.cnbc.com/amp/2026/12/16/japan-exports-april-trade.html>)
 
 cnbc.com · CNBC
 
 日本11月出口增速创9个月新低，逊于预期，对美欧出口放缓，芯片出口强劲但量价背离
 
-### [Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand](<https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html>)
+### [Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand](<https://www.cnbc.com/amp/2026/12/16/us-treasurys-bonds-yields.html>)
 
 cnbc.com · CNBC
 
 美债收益率持稳，股市抛售推动避险买盘，投资者关注零售销售数据
 
-### [Trump tells Xi U.S. is willing to export more chips to China, Xinhua says](<https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html>)
+### [Trump tells Xi U.S. is willing to export more chips to China, Xinhua says](<https://www.cnbc.com/amp/2026/12/16/us-export-more-chips-china.html>)
 
 cnbc.com · CNBC
 
 特朗普告诉习近平愿向中国出口更多芯片，双方同意合作但未透露细节
 
-### [Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading](<https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html>)
+### [Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading](<https://www.cnbc.com/amp/2026/12/15/coinbase-us-stock-perpetual-futures.html>)
 
 cnbc.com · CNBC
 
 Coinbase向美用户推出55只股票永续期货，支持7×24小时杠杆交易
 
-### [As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it](<https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html>)
+### [As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it](<https://www.cnbc.com/amp/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html>)
 
 cnbc.com · CNBC
 
@@ -76,7 +76,7 @@ bbc.co.uk · BBC 商业
 
 英国政府拟以每户150英镑统一费取代电视许可费资助BBC，2028年生效
 
-### [H&R Block to pay $5 million in refunds in free tax filing settlement](<https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html>)
+### [H&R Block to pay $5 million in refunds in free tax filing settlement](<https://www.cnbc.com/amp/2026/12/15/hr-block-free-tax-filing-settlement.html>)
 
 cnbc.com · CNBC
 
@@ -84,7 +84,7 @@ H&R Block因误导符合条件客户付费报税，同意支付500万美元和�
 
 ## 公司
 
-### [Starbucks CEO says the coffee giant's turnaround is gaining steam](<https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html>)
+### [Starbucks CEO says the coffee giant's turnaround is gaining steam](<https://www.cnbc.com/amp/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html>)
 
 cnbc.com · CNBC
 
@@ -92,7 +92,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF](<https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html>)
+### [SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF](<https://www.cnbc.com/amp/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html>)
 
 cnbc.com · CNBC
 

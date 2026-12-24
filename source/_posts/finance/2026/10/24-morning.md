@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Russia and Ukraine trade fresh strikes despite renewed push for U.S.-brokered peace talks](<https://www.cnbc.com/2026/10/23/russia-ukraine-strikes-peace-talks.html>)
-2. [Brent crude oil tops $116, a six-month high, as tensions swell in the Middle East](<https://www.cnbc.com/2026/10/23/oil-price-brent-wti-iran-war-saudi-arabia.html>)
-3. [Qatar deal to buy U.S. natural gas shows how Iran war has redrawn global energy markets](<https://www.cnbc.com/2026/10/23/cheniere-qatar-energy-lng-natural-gas-iran-war-strait-hormuz.html>)
+1. [Russia and Ukraine trade fresh strikes despite renewed push for U.S.-brokered peace talks](<https://www.cnbc.com/amp/2026/10/23/russia-ukraine-strikes-peace-talks.html>)
+2. [Brent crude oil tops $116, a six-month high, as tensions swell in the Middle East](<https://www.cnbc.com/amp/2026/10/23/oil-price-brent-wti-iran-war-saudi-arabia.html>)
+3. [Qatar deal to buy U.S. natural gas shows how Iran war has redrawn global energy markets](<https://www.cnbc.com/amp/2026/10/23/cheniere-qatar-energy-lng-natural-gas-iran-war-strait-hormuz.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Russia and Ukraine trade fresh strikes despite renewed push for U.S.-brokered peace talks](<https://www.cnbc.com/2026/10/23/russia-ukraine-strikes-peace-talks.html>)
+### [Russia and Ukraine trade fresh strikes despite renewed push for U.S.-brokered peace talks](<https://www.cnbc.com/amp/2026/10/23/russia-ukraine-strikes-peace-talks.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#trade`
 
-### [France is flashing euro crisis signals. This time, the fault lines are different](<https://www.cnbc.com/2026/10/23/france-debt-euro-zone-contagion.html>)
+### [France is flashing euro crisis signals. This time, the fault lines are different](<https://www.cnbc.com/amp/2026/10/23/france-debt-euro-zone-contagion.html>)
 
 cnbc.com · CNBC
 
@@ -36,7 +36,7 @@ cnbc.com · CNBC
 
 `#rates`
 
-### [Higher interest rates have made family offices pickier about investing in real estate](<https://www.cnbc.com/2026/10/23/high-interest-rates-raise-the-bar-for-real-estate-deals.html>)
+### [Higher interest rates have made family offices pickier about investing in real estate](<https://www.cnbc.com/amp/2026/10/23/high-interest-rates-raise-the-bar-for-real-estate-deals.html>)
 
 cnbc.com · CNBC
 
@@ -44,7 +44,7 @@ PHP存在长期未被发现的严重漏洞，AI发现后引发全球安全警报
 
 `#rates`
 
-### [Fewer people are flying as airfare soars. Here's why airlines aren't worried](<https://www.cnbc.com/2026/10/23/airfare-airline-capacity.html>)
+### [Fewer people are flying as airfare soars. Here's why airlines aren't worried](<https://www.cnbc.com/amp/2026/10/23/airfare-airline-capacity.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [Brent crude oil tops $116, a six-month high, as tensions swell in the Middle East](<https://www.cnbc.com/2026/10/23/oil-price-brent-wti-iran-war-saudi-arabia.html>)
+### [Brent crude oil tops $116, a six-month high, as tensions swell in the Middle East](<https://www.cnbc.com/amp/2026/10/23/oil-price-brent-wti-iran-war-saudi-arabia.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ cnbc.com · CNBC
 
 `#commodities`
 
-### [Qatar deal to buy U.S. natural gas shows how Iran war has redrawn global energy markets](<https://www.cnbc.com/2026/10/23/cheniere-qatar-energy-lng-natural-gas-iran-war-strait-hormuz.html>)
+### [Qatar deal to buy U.S. natural gas shows how Iran war has redrawn global energy markets](<https://www.cnbc.com/amp/2026/10/23/cheniere-qatar-energy-lng-natural-gas-iran-war-strait-hormuz.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [American Express is cutting 5% of its workforce to 'prepare for AI'](<https://www.cnbc.com/2026/10/23/american-express-job-cuts.html>)
+### [American Express is cutting 5% of its workforce to 'prepare for AI'](<https://www.cnbc.com/amp/2026/10/23/american-express-job-cuts.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 `#business`
 
-### [On the ground at Nvidia's AI showpiece: Jensen-mania, robot ducks and neocloud distress](<https://www.cnbc.com/2026/10/23/jensen-huang-gtc-robot-ducks-neocloud-distress.html>)
+### [On the ground at Nvidia's AI showpiece: Jensen-mania, robot ducks and neocloud distress](<https://www.cnbc.com/amp/2026/10/23/jensen-huang-gtc-robot-ducks-neocloud-distress.html>)
 
 cnbc.com · CNBC
 
@@ -98,7 +98,7 @@ SEC发布2027财年检查重点，聚焦监管执法方向。
 
 `#policy` `#regulation`
 
-### [AI's 'Black October': Critical PHP flaws set off global security scramble](<https://www.cnbc.com/2026/10/23/php-vulnerabilities-ai-cybersecurity.html>)
+### [AI's 'Black October': Critical PHP flaws set off global security scramble](<https://www.cnbc.com/amp/2026/10/23/php-vulnerabilities-ai-cybersecurity.html>)
 
 cnbc.com · CNBC
 
@@ -114,7 +114,7 @@ bbc.co.uk · BBC 商业
 
 `#security`
 
-### [Two ex-FBI officials charged with allegedly lying about Hunter Biden probe: DOJ](<https://www.cnbc.com/2026/10/23/fbi-hunter-biden-criminal-charges.html>)
+### [Two ex-FBI officials charged with allegedly lying about Hunter Biden probe: DOJ](<https://www.cnbc.com/amp/2026/10/23/fbi-hunter-biden-criminal-charges.html>)
 
 cnbc.com · CNBC
 

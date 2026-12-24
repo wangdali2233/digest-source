@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [Trump signs funding bill to avoid government shutdown](<https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html>)
-2. [BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall](<https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html>)
-3. [Auto industry slump gives booming defense sector a hiring boost](<https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html>)
+1. [Trump signs funding bill to avoid government shutdown](<https://www.cnbc.com/amp/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html>)
+2. [BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall](<https://www.cnbc.com/amp/2026/12/13/bp-strategy-day-iran-war-buybacks.html>)
+3. [Auto industry slump gives booming defense sector a hiring boost](<https://www.cnbc.com/amp/2026/12/13/auto-slump-defense-renk.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Trump signs funding bill to avoid government shutdown](<https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html>)
+### [Trump signs funding bill to avoid government shutdown](<https://www.cnbc.com/amp/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [Auto industry slump gives booming defense sector a hiring boost](<https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html>)
+### [Auto industry slump gives booming defense sector a hiring boost](<https://www.cnbc.com/amp/2026/12/13/auto-slump-defense-renk.html>)
 
 cnbc.com · CNBC
 
@@ -48,7 +48,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall](<https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html>)
+### [BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall](<https://www.cnbc.com/amp/2026/12/13/bp-strategy-day-iran-war-buybacks.html>)
 
 cnbc.com · CNBC
 

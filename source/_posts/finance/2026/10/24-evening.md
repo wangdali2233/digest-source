@@ -13,14 +13,14 @@ comments: false
 ## 今日要点
 
 1. [White House lifts tariffs on some Canadian goods as midterm elections loom](<https://www.bbc.co.uk/news/articles/c60qk573yzz8o?at_medium=RSS&at_campaign=rss>)
-2. [Moody's holds steady on France's credit rating as country grapples with turmoil and higher yields](<https://www.cnbc.com/2026/10/23/moodys-holds-steady-on-frances-credit-rating-as-country-grapples-with-turmoil-and-higher-yields.html>)
-3. [Trump dropping some Canada tariffs but 'replacing' them with other products](<https://www.cnbc.com/2026/10/23/trump-tariffs-canada-susan-collins.html>)
+2. [Moody's holds steady on France's credit rating as country grapples with turmoil and higher yields](<https://www.cnbc.com/amp/2026/10/23/moodys-holds-steady-on-frances-credit-rating-as-country-grapples-with-turmoil-and-higher-yields.html>)
+3. [Trump dropping some Canada tariffs but 'replacing' them with other products](<https://www.cnbc.com/amp/2026/10/23/trump-tariffs-canada-susan-collins.html>)
 
 <!-- more -->
 
 ## 市场
 
-### [Investors are starting to find opportunities in the battered bond market](<https://www.cnbc.com/2026/10/23/investors-are-starting-to-find-opportunities-in-the-battered-bond-market.html>)
+### [Investors are starting to find opportunities in the battered bond market](<https://www.cnbc.com/amp/2026/10/23/investors-are-starting-to-find-opportunities-in-the-battered-bond-market.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#rates` `#earnings` `#cbank`
 
-### [What next for France as riots rattle markets? Three questions facing investors ahead of more protests](<https://www.cnbc.com/2026/10/24/france-riots-paris-unrest-debt-budget.html>)
+### [What next for France as riots rattle markets? Three questions facing investors ahead of more protests](<https://www.cnbc.com/amp/2026/10/24/france-riots-paris-unrest-debt-budget.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [In hunt for Starlink alternative, Ukraine partners with Nokia and satellite maker ICEYE](<https://www.cnbc.com/2026/10/23/ukraine-partners-with-nokia-and-iceye-for-starlink-alternative.html>)
+### [In hunt for Starlink alternative, Ukraine partners with Nokia and satellite maker ICEYE](<https://www.cnbc.com/amp/2026/10/23/ukraine-partners-with-nokia-and-iceye-for-starlink-alternative.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 `#llm` `#policy` `#trade`
 
-### [Turmoil hits AI buildout as neoclouds face pressure, credit risks mount and Solidigm pulls IPO](<https://www.cnbc.com/2026/10/23/ai-turmoil-neoclouds-struggle-credit-risks-jump-solidigm-pulls-ipo.html>)
+### [Turmoil hits AI buildout as neoclouds face pressure, credit risks mount and Solidigm pulls IPO](<https://www.cnbc.com/amp/2026/10/23/ai-turmoil-neoclouds-struggle-credit-risks-jump-solidigm-pulls-ipo.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ AI基础设施建设遇冷，新云服务商面临压力，Solidigm撤回IPO。
 
 `#llm` `#release` `#cbank`
 
-### [Musk's SpaceX is still restricting Starlink in Ukraine and the toll is rising](<https://www.cnbc.com/2026/10/23/ukraine-says-starlink-restrictions-remain-despite-trump-assurances.html>)
+### [Musk's SpaceX is still restricting Starlink in Ukraine and the toll is rising](<https://www.cnbc.com/amp/2026/10/23/ukraine-says-starlink-restrictions-remain-despite-trump-assurances.html>)
 
 cnbc.com · CNBC
 
@@ -72,7 +72,7 @@ bbc.co.uk · BBC 商业
 
 `#policy` `#fx` `#trade`
 
-### [Moody's holds steady on France's credit rating as country grapples with turmoil and higher yields](<https://www.cnbc.com/2026/10/23/moodys-holds-steady-on-frances-credit-rating-as-country-grapples-with-turmoil-and-higher-yields.html>)
+### [Moody's holds steady on France's credit rating as country grapples with turmoil and higher yields](<https://www.cnbc.com/amp/2026/10/23/moodys-holds-steady-on-frances-credit-rating-as-country-grapples-with-turmoil-and-higher-yields.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 `#policy` `#cbank`
 
-### [Trump dropping some Canada tariffs but 'replacing' them with other products](<https://www.cnbc.com/2026/10/23/trump-tariffs-canada-susan-collins.html>)
+### [Trump dropping some Canada tariffs but 'replacing' them with other products](<https://www.cnbc.com/amp/2026/10/23/trump-tariffs-canada-susan-collins.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#policy` `#fx` `#trade`
 
-### [Trump's executive order targets mortgage insurance, refinance costs. What it means for borrowers](<https://www.cnbc.com/2026/10/23/trump-mortgage-executive-order-costs.html>)
+### [Trump's executive order targets mortgage insurance, refinance costs. What it means for borrowers](<https://www.cnbc.com/amp/2026/10/23/trump-mortgage-executive-order-costs.html>)
 
 cnbc.com · CNBC
 
@@ -104,7 +104,7 @@ bbc.co.uk · BBC 商业
 
 `#policy` `#ai` `#security`
 
-### [Trump says he ordered DOJ suit to block Alaska Senate race certification if Republican loses](<https://www.cnbc.com/2026/10/23/alaska-senate-election-doj-lawsuit-sullivan.html>)
+### [Trump says he ordered DOJ suit to block Alaska Senate race certification if Republican loses](<https://www.cnbc.com/amp/2026/10/23/alaska-senate-election-doj-lawsuit-sullivan.html>)
 
 cnbc.com · CNBC
 

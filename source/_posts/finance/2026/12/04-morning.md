@@ -12,15 +12,15 @@ comments: false
 
 ## 今日要点
 
-1. [The big November jobs report will be released Friday. Here's what to expect](<https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html>)
-2. [Trump signs permit reform law to speed energy projects, streamline environmental reviews](<https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html>)
-3. [Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC](<https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html>)
+1. [The big November jobs report will be released Friday. Here's what to expect](<https://www.cnbc.com/amp/2026/12/03/jobs-report-november-2026-expectation.html>)
+2. [Trump signs permit reform law to speed energy projects, streamline environmental reviews](<https://www.cnbc.com/amp/2026/12/03/trump-energy-permitting-bill.html>)
+3. [Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC](<https://www.cnbc.com/amp/2026/12/03/tesla-spacex-merger-talk.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Trump signs permit reform law to speed energy projects, streamline environmental reviews](<https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html>)
+### [Trump signs permit reform law to speed energy projects, streamline environmental reviews](<https://www.cnbc.com/amp/2026/12/03/trump-energy-permitting-bill.html>)
 
 cnbc.com · CNBC
 
@@ -28,7 +28,7 @@ cnbc.com · CNBC
 
 `#policy`
 
-### [Trump says he received phone call from Warsh ahead of Fed meeting](<https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html>)
+### [Trump says he received phone call from Warsh ahead of Fed meeting](<https://www.cnbc.com/amp/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html>)
 
 cnbc.com · CNBC
 
@@ -38,7 +38,7 @@ cnbc.com · CNBC
 
 ## 市场
 
-### [The big November jobs report will be released Friday. Here's what to expect](<https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html>)
+### [The big November jobs report will be released Friday. Here's what to expect](<https://www.cnbc.com/amp/2026/12/03/jobs-report-november-2026-expectation.html>)
 
 cnbc.com · CNBC
 
@@ -46,7 +46,7 @@ cnbc.com · CNBC
 
 `#rates`
 
-### [Gold jumps almost 3% as bitcoin slides on latest encryption panic](<https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html>)
+### [Gold jumps almost 3% as bitcoin slides on latest encryption panic](<https://www.cnbc.com/amp/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html>)
 
 cnbc.com · CNBC
 
@@ -54,7 +54,7 @@ cnbc.com · CNBC
 
 `#commodities`
 
-### [Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch](<https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html>)
+### [Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch](<https://www.cnbc.com/amp/2026/12/03/amazon-blue-origin-new-glenn-launches.html>)
 
 cnbc.com · CNBC
 
@@ -62,7 +62,7 @@ cnbc.com · CNBC
 
 `#commodities`
 
-### [Major crypto political donors lend Trump Media $450 million to help repay debt](<https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html>)
+### [Major crypto political donors lend Trump Media $450 million to help repay debt](<https://www.cnbc.com/amp/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html>)
 
 cnbc.com · CNBC
 
@@ -78,7 +78,7 @@ bbc.co.uk · BBC 商业
 
 ## 公司
 
-### [Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC](<https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html>)
+### [Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC](<https://www.cnbc.com/amp/2026/12/03/tesla-spacex-merger-talk.html>)
 
 cnbc.com · CNBC
 
@@ -86,7 +86,7 @@ cnbc.com · CNBC
 
 `#startup` `#business`
 
-### [Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely](<https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html>)
+### [Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely](<https://www.cnbc.com/amp/2026/12/03/microsoft-buyout-ai-jobs-workforce.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ cnbc.com · CNBC
 
 ## 政策与监管
 
-### [AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'](<https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html>)
+### [AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'](<https://www.cnbc.com/amp/2026/12/03/ai-cybersecurity-post-quantum-encryption.html>)
 
 cnbc.com · CNBC
 
@@ -104,7 +104,7 @@ AI在密码学取得突破，可能破解抗量子加密体系，引发网络安
 
 `#security`
 
-### ['Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning](<https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html>)
+### ['Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning](<https://www.cnbc.com/amp/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html>)
 
 cnbc.com · CNBC
 
@@ -112,7 +112,7 @@ NSA预警量子加密风险，八大科技巨头联合呼吁企业尽快迁移�
 
 `#security`
 
-### [Regulator wants to rein in prediction markets' incentive programs, marketing practices](<https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html>)
+### [Regulator wants to rein in prediction markets' incentive programs, marketing practices](<https://www.cnbc.com/amp/2026/12/03/cftc-prediction-markets-incentives-marketing.html>)
 
 cnbc.com · CNBC
 

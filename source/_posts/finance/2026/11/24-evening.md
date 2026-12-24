@@ -13,14 +13,14 @@ comments: false
 ## 今日要点
 
 1. [Nvidia value climbs by almost $1tn and tech stocks rally after Jensen Huang returns](<https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss>)
-2. [Trump sealed deal for Nvidia to rehire Jensen Huang as CEO](<https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang.html>)
-3. [Nvidia sets options-trading record after CEO comeback. Here are the big trades](<https://www.cnbc.com/2026/11/23/nvidia-sets-options-trading-record-after-ceo-comeback-here-are-the-big-trades.html>)
+2. [Trump sealed deal for Nvidia to rehire Jensen Huang as CEO](<https://www.cnbc.com/amp/2026/11/23/trump-nvidia-jensen-huang.html>)
+3. [Nvidia sets options-trading record after CEO comeback. Here are the big trades](<https://www.cnbc.com/amp/2026/11/23/nvidia-sets-options-trading-record-after-ceo-comeback-here-are-the-big-trades.html>)
 
 <!-- more -->
 
 ## 宏观
 
-### [Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions](<https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html>)
+### [Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions](<https://www.cnbc.com/amp/2026/11/24/iran-trump-hormuz-crude-.html>)
 
 cnbc.com · CNBC
 
@@ -46,37 +46,37 @@ bbc.co.uk · BBC 商业
 
 特朗普力挺后，黄仁勋重掌NvidiaCEO职位，股价曾因涉华情报丑闻大跌。
 
-### [Nvidia surge: What investors should do with the stock and the AI trade now](<https://www.cnbc.com/2026/11/23/nvidia-stock-jensen-huang-ai-trade.html>)
+### [Nvidia surge: What investors should do with the stock and the AI trade now](<https://www.cnbc.com/amp/2026/11/23/nvidia-stock-jensen-huang-ai-trade.html>)
 
 cnbc.com · CNBC
 
 Nvidia股价开盘暴涨30%，但因涉华间谍争议及AI芯片出口风险，投资者需保持谨慎。
 
-### [Congress shreds Nvidia's 'outrageous' decision to bring back Huang: 'Failure of character'](<https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-congress-trump.html>)
+### [Congress shreds Nvidia's 'outrageous' decision to bring back Huang: 'Failure of character'](<https://www.cnbc.com/amp/2026/11/23/nvidia-jensen-huang-congress-trump.html>)
 
 cnbc.com · CNBC
 
 两党议员批评任命黄仁勋为CEO是‘品格失败’，要求加强监督与调查。
 
-### [Peterson: Here’s what Bessent’s about-face on Jensen Huang reveals about Trump and China](<https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html>)
+### [Peterson: Here’s what Bessent’s about-face on Jensen Huang reveals about Trump and China](<https://www.cnbc.com/amp/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html>)
 
 cnbc.com · CNBC
 
 贝森特曾抵制黄仁勋回归，后软化立场，显示特朗普政府内部对华政策分歧。
 
-### [China has changed tactics but is still thwarting India's rise, a U.S. panel says](<https://www.cnbc.com/2026/11/24/us-china-thwarting-india-growth.html>)
+### [China has changed tactics but is still thwarting India's rise, a U.S. panel says](<https://www.cnbc.com/amp/2026/11/24/us-china-thwarting-india-growth.html>)
 
 cnbc.com · CNBC
 
 美国委员会报告指中国仍在遏制印度崛起，通过军事、经济及科技出口控制等手段施压。
 
-### [U.S. adds Megaspeed to trade blacklist over export control concerns amid Nvidia controversy](<https://www.cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html>)
+### [U.S. adds Megaspeed to trade blacklist over export control concerns amid Nvidia controversy](<https://www.cnbc.com/amp/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html>)
 
 cnbc.com · CNBC
 
 美国将Megaspeed等7家公司列入贸易黑名单，指控可能将先进芯片转运至中国。
 
-### [DNI Jay Clayton tapped as acting national cyber director](<https://www.cnbc.com/2026/11/23/jay-clayton-cyber-director-kirsten-davies-trump.html>)
+### [DNI Jay Clayton tapped as acting national cyber director](<https://www.cnbc.com/amp/2026/11/23/jay-clayton-cyber-director-kirsten-davies-trump.html>)
 
 cnbc.com · CNBC
 
@@ -84,13 +84,13 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Trump sealed deal for Nvidia to rehire Jensen Huang as CEO](<https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang.html>)
+### [Trump sealed deal for Nvidia to rehire Jensen Huang as CEO](<https://www.cnbc.com/amp/2026/11/23/trump-nvidia-jensen-huang.html>)
 
 cnbc.com · CNBC
 
 特朗普承诺确保黄仁勋未违反国安法，Nvidia董事会重新任命其为CEO。
 
-### [Nvidia sets options-trading record after CEO comeback. Here are the big trades](<https://www.cnbc.com/2026/11/23/nvidia-sets-options-trading-record-after-ceo-comeback-here-are-the-big-trades.html>)
+### [Nvidia sets options-trading record after CEO comeback. Here are the big trades](<https://www.cnbc.com/amp/2026/11/23/nvidia-sets-options-trading-record-after-ceo-comeback-here-are-the-big-trades.html>)
 
 cnbc.com · CNBC
 

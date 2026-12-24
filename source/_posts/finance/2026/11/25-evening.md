@@ -14,7 +14,7 @@ comments: false
 
 1. [US preparing to unveil plan for new tariffs on global trading partners](<https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss>)
 2. [Energy bills to rise by 26% from January](<https://www.bbc.co.uk/news/articles/cm20qnq33e90o?at_medium=RSS&at_campaign=rss>)
-3. [Treasury yields fall as investors await key inflation signal](<https://www.cnbc.com/2026/11/25/treasury-yields-bonds-inflation.html>)
+3. [Treasury yields fall as investors await key inflation signal](<https://www.cnbc.com/amp/2026/11/25/treasury-yields-bonds-inflation.html>)
 
 <!-- more -->
 
@@ -44,7 +44,7 @@ bbc.co.uk · BBC 商业
 
 `#inflation`
 
-### [‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast](<https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html>)
+### [‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast](<https://www.cnbc.com/amp/2026/11/25/uae-iran-war-economy-oil.html>)
 
 cnbc.com · CNBC
 
@@ -52,7 +52,7 @@ cnbc.com · CNBC
 
 `#inflation`
 
-### [Ukraine tells Putin to ‘stop complaining’ over oil refinery attacks as Russia promises retaliation](<https://www.cnbc.com/2026/11/25/ukraine-putin-russia-oil-refinery-attacks.html>)
+### [Ukraine tells Putin to ‘stop complaining’ over oil refinery attacks as Russia promises retaliation](<https://www.cnbc.com/amp/2026/11/25/ukraine-putin-russia-oil-refinery-attacks.html>)
 
 cnbc.com · CNBC
 
@@ -70,7 +70,7 @@ bbc.co.uk · BBC 商业
 
 ## 市场
 
-### [Treasury yields fall as investors await key inflation signal](<https://www.cnbc.com/2026/11/25/treasury-yields-bonds-inflation.html>)
+### [Treasury yields fall as investors await key inflation signal](<https://www.cnbc.com/amp/2026/11/25/treasury-yields-bonds-inflation.html>)
 
 cnbc.com · CNBC
 
@@ -80,7 +80,7 @@ cnbc.com · CNBC
 
 ## 公司
 
-### [Dell earnings beat on AI strength, company authorizes $25 billion buyback](<https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html>)
+### [Dell earnings beat on AI strength, company authorizes $25 billion buyback](<https://www.cnbc.com/amp/2026/11/24/dell-earnings-report-q3-2027.html>)
 
 cnbc.com · CNBC
 
@@ -88,7 +88,7 @@ cnbc.com · CNBC
 
 `#earnings` `#ai`
 
-### [China’s Xiamen Airlines to buy 50 Boeing jets in $7.4 billion deal](<https://www.cnbc.com/2026/11/25/china-xiamen-boeing-deal.html>)
+### [China’s Xiamen Airlines to buy 50 Boeing jets in $7.4 billion deal](<https://www.cnbc.com/amp/2026/11/25/china-xiamen-boeing-deal.html>)
 
 cnbc.com · CNBC
 
@@ -96,7 +96,7 @@ cnbc.com · CNBC
 
 `#business` `#trade`
 
-### [Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips](<https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html>)
+### [Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips](<https://www.cnbc.com/amp/2026/11/25/jensen-huang-nvidia-ai-talent-race.html>)
 
 cnbc.com · CNBC
 
@@ -116,7 +116,7 @@ bbc.co.uk · BBC 商业
 
 ## 其他
 
-### [Houthi attack on Saudi Arabian sovereign wealth fund PIF's tower injures 11](<https://www.cnbc.com/2026/11/25/us-iran-war-trump-hormuz-houthi-saudi-pif-tower.html>)
+### [Houthi attack on Saudi Arabian sovereign wealth fund PIF's tower injures 11](<https://www.cnbc.com/amp/2026/11/25/us-iran-war-trump-hormuz-houthi-saudi-pif-tower.html>)
 
 cnbc.com · CNBC
 
