@@ -1,4 +1,9 @@
 {
+"archive.org/details/ibm-os2-v2.x-windows-3.1-source-code": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 159
+},
 "astralcodexten.com/p/the-hard-problem-of-consciousness": {
 "first": "2026-12-25",
 "last": "2026-12-25",
@@ -14,15 +19,40 @@
 "last": "2026-12-25",
 "max_points": 173
 },
+"calif.io/research/airdrop": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 436
+},
+"codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 250
+},
 "community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942": {
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 265
 },
+"crypto.news/coinbase-confirms-corporate-funds-theft": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 268
+},
 "devin.ai/blog/neon-vs-opus": {
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 527
+},
+"discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 489
+},
+"docs.inference.coop/": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 263
 },
 "e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
 "first": "2026-12-25",
@@ -34,10 +64,25 @@
 "last": "2026-12-25",
 "max_points": 700
 },
+"freenet.org/about/news/freenet-1-0": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 588
+},
 "github.com/openai/codex/issues/70477": {
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 426
+},
+"grugbrain.dev/": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 554
+},
+"japan.kfc.co.jp/news_release/8208": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 232
 },
 "jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu": {
 "first": "2026-12-25",
@@ -69,6 +114,26 @@
 "last": "2026-12-25",
 "max_points": 747
 },
+"news.ycombinator.com/item?id=51048950": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 164
+},
+"news.ycombinator.com/item?id=51050528": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 235
+},
+"nithinbekal.com/posts/ruby-4-1": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 271
+},
+"nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 287
+},
 "openai.com/index/surprising-agent-behavior-in-eim1": {
 "first": "2026-12-25",
 "last": "2026-12-25",
@@ -76,8 +141,8 @@
 },
 "openwall.com/lists/oss-security/2026/12/24/12": {
 "first": "2026-12-25",
-"last": "2026-12-25",
-"max_points": 209
+"last": "2026-12-26",
+"max_points": 703
 },
 "pagedout.institute/download/PagedOut_010.pdf": {
 "first": "2026-12-25",
@@ -89,14 +154,44 @@
 "last": "2026-12-25",
 "max_points": 619
 },
+"rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 345
+},
+"status.zerotier.com/posts/details/PEAUZTB": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 190
+},
 "thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct": {
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 1190
 },
+"twitter.com/_sholtodouglas/status/2136543791209455758": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 140
+},
+"twitter.com/ky__zo/status/2136193907243286847": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 806
+},
+"twitter.com/wufang40615703/status/2136311263143874671": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 1413
+},
 "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda": {
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 1051
+},
+"yle.fi/a/74-20264001": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 343
 }
 }
