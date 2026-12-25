@@ -4,6 +4,11 @@
 "last": "2026-12-25",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-25",
 "last": "2026-12-25",
@@ -72,6 +77,11 @@
 "cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html": {
 "first": "2026-12-25",
 "last": "2026-12-25",
+"max_points": 0
+},
+"cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html": {
+"first": "2026-12-26",
+"last": "2026-12-26",
 "max_points": 0
 },
 "cnbc.com/2026/12/25/copper-prices-supply-mining.html": {
