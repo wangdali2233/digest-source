@@ -9,6 +9,11 @@
 "last": "2026-12-26",
 "max_points": 159
 },
+"asahilinux.org/2026/12/progress-report-7-4": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 436
+},
 "astralcodexten.com/p/the-hard-problem-of-consciousness": {
 "first": "2026-12-25",
 "last": "2026-12-25",
@@ -24,10 +29,20 @@
 "last": "2026-12-25",
 "max_points": 173
 },
+"bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 219
+},
 "calif.io/research/airdrop": {
 "first": "2026-12-26",
 "last": "2026-12-26",
 "max_points": 436
+},
+"chunkofcoal.com/posts/gpu-json": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 416
 },
 "codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now": {
 "first": "2026-12-26",
@@ -48,6 +63,11 @@
 "first": "2026-12-27",
 "last": "2026-12-27",
 "max_points": 161
+},
+"deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 166
 },
 "devin.ai/blog/neon-vs-opus": {
 "first": "2026-12-25",
@@ -73,6 +93,16 @@
 "first": "2026-12-27",
 "last": "2026-12-27",
 "max_points": 702
+},
+"epoch.ai/data-insights/nvidia-euv-capacity-share": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 332
+},
+"eprint.iacr.org/2026/3595": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 524
 },
 "fermionresearch.com/research/neutrino-2": {
 "first": "2026-12-25",
@@ -124,20 +154,40 @@
 "last": "2026-12-27",
 "max_points": 945
 },
+"intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 139
+},
 "japan.kfc.co.jp/news_release/8208": {
 "first": "2026-12-26",
 "last": "2026-12-26",
 "max_points": 232
+},
+"jbkempf.com/blog/2026/dav1d-1.6.0": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 255
 },
 "jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu": {
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 381
 },
+"joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 828
+},
 "lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": {
 "first": "2026-12-27",
 "last": "2026-12-27",
 "max_points": 245
+},
+"lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 195
 },
 "longnow.org/ideas/digital-monasticism-benedict-john-last": {
 "first": "2026-12-25",
@@ -148,6 +198,11 @@
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 144
+},
+"media.mit.edu/projects/non-overlapping-floral-patterns/overview": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 580
 },
 "micjm.com/blog/opus-5.6-most-condescending": {
 "first": "2026-12-25",
@@ -194,6 +249,16 @@
 "last": "2026-12-27",
 "max_points": 262
 },
+"news.ycombinator.com/item?id=51073273": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 344
+},
+"nippon.com/en/articles/-/58275": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 488
+},
 "nithinbekal.com/posts/ruby-4-1": {
 "first": "2026-12-26",
 "last": "2026-12-26",
@@ -203,6 +268,11 @@
 "first": "2026-12-26",
 "last": "2026-12-26",
 "max_points": 287
+},
+"obsidian.md/2026": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 251
 },
 "openai.com/index/surprising-agent-behavior-in-eim1": {
 "first": "2026-12-25",
@@ -214,10 +284,20 @@
 "last": "2026-12-26",
 "max_points": 703
 },
+"osnews.com/story/147188/windows-3-1-source-code-leaked": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 134
+},
 "pagedout.institute/download/PagedOut_010.pdf": {
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 325
+},
+"pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 280
 },
 "reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your": {
 "first": "2026-12-27",
@@ -234,20 +314,40 @@
 "last": "2026-12-26",
 "max_points": 345
 },
+"rysana.com/ftlc": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 212
+},
 "science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F": {
 "first": "2026-12-27",
 "last": "2026-12-27",
 "max_points": 175
+},
+"sciencedaily.com/releases/2026/12/261220230524.htm": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 210
 },
 "status.zerotier.com/posts/details/PEAUZTB": {
 "first": "2026-12-26",
 "last": "2026-12-26",
 "max_points": 190
 },
+"stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 215
+},
 "thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct": {
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 1190
+},
+"tinyapps.org/": {
+"first": "2026-12-28",
+"last": "2026-12-28",
+"max_points": 300
 },
 "twitter.com/Ansleysgarden/status/2135831753877016946": {
 "first": "2026-12-27",
