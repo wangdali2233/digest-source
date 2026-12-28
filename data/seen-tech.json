@@ -4,6 +4,11 @@
 "last": "2026-12-27",
 "max_points": 231
 },
+"apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 827
+},
 "archive.org/details/ibm-os2-v2.x-windows-3.1-source-code": {
 "first": "2026-12-26",
 "last": "2026-12-26",
@@ -18,6 +23,11 @@
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 141
+},
+"axxzywastaken.github.io/aurora-feed": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 739
 },
 "baseten.co/blog/inference-engineering-for-decision-models": {
 "first": "2026-12-25",
@@ -64,6 +74,11 @@
 "last": "2026-12-27",
 "max_points": 161
 },
+"de-claude.net/": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 861
+},
 "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
 "first": "2026-12-28",
 "last": "2026-12-28",
@@ -104,6 +119,11 @@
 "last": "2026-12-28",
 "max_points": 524
 },
+"events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 272
+},
 "fermionresearch.com/research/neutrino-2": {
 "first": "2026-12-25",
 "last": "2026-12-25",
@@ -124,6 +144,11 @@
 "last": "2026-12-27",
 "max_points": 216
 },
+"github.com/LayoutXML/Umber-Finch-check": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 492
+},
 "github.com/MaxGramser/homeassistant_espscreen": {
 "first": "2026-12-27",
 "last": "2026-12-27",
@@ -138,6 +163,11 @@
 "first": "2026-12-27",
 "last": "2026-12-27",
 "max_points": 217
+},
+"github.com/fournarin/claymation": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 540
 },
 "github.com/openai/codex/issues/70477": {
 "first": "2026-12-25",
@@ -154,10 +184,20 @@
 "last": "2026-12-27",
 "max_points": 945
 },
+"historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 795
+},
 "intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": {
 "first": "2026-12-28",
 "last": "2026-12-28",
 "max_points": 139
+},
+"ivysly.com/blog/i-give-up-on-games": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 450
 },
 "japan.kfc.co.jp/news_release/8208": {
 "first": "2026-12-26",
@@ -179,6 +219,11 @@
 "last": "2026-12-28",
 "max_points": 828
 },
+"lava.security/blog/ansible-galaxy-compromise": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 407
+},
 "lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": {
 "first": "2026-12-27",
 "last": "2026-12-27",
@@ -198,6 +243,11 @@
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 144
+},
+"lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 475
 },
 "media.mit.edu/projects/non-overlapping-floral-patterns/overview": {
 "first": "2026-12-28",
@@ -254,6 +304,11 @@
 "last": "2026-12-28",
 "max_points": 344
 },
+"news.ycombinator.com/item?id=51083345": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 1988
+},
 "nippon.com/en/articles/-/58275": {
 "first": "2026-12-28",
 "last": "2026-12-28",
@@ -269,6 +324,11 @@
 "last": "2026-12-26",
 "max_points": 287
 },
+"nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 888
+},
 "obsidian.md/2026": {
 "first": "2026-12-28",
 "last": "2026-12-28",
@@ -278,6 +338,11 @@
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 439
+},
+"openssh.org/releasenotes.html": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 486
 },
 "openwall.com/lists/oss-security/2026/12/24/12": {
 "first": "2026-12-25",
@@ -324,10 +389,20 @@
 "last": "2026-12-27",
 "max_points": 175
 },
+"sciencedaily.com/releases/2026/12/261220203223.htm": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 379
+},
 "sciencedaily.com/releases/2026/12/261220230524.htm": {
 "first": "2026-12-28",
 "last": "2026-12-28",
 "max_points": 210
+},
+"somebodygpt.com/": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 373
 },
 "status.zerotier.com/posts/details/PEAUZTB": {
 "first": "2026-12-26",
@@ -344,6 +419,11 @@
 "last": "2026-12-25",
 "max_points": 1190
 },
+"thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 253
+},
 "tinyapps.org/": {
 "first": "2026-12-28",
 "last": "2026-12-28",
@@ -359,10 +439,25 @@
 "last": "2026-12-27",
 "max_points": 461
 },
+"twitter.com/addyosmani/status/2137276318526148657": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 2828
+},
+"twitter.com/centendwiz/status/2137249654743941211": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 1741
+},
 "twitter.com/ky__zo/status/2136193907243286847": {
 "first": "2026-12-26",
 "last": "2026-12-26",
 "max_points": 806
+},
+"twitter.com/nicodalporto/status/2137242152950452287": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 585
 },
 "twitter.com/wufang40615703/status/2136311263143874671": {
 "first": "2026-12-26",
@@ -378,6 +473,11 @@
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 1051
+},
+"wargamer.com/magic-the-gathering/dnd-unions-landslide-victory": {
+"first": "2026-12-29",
+"last": "2026-12-29",
+"max_points": 264
 },
 "yle.fi/a/74-20264001": {
 "first": "2026-12-26",
