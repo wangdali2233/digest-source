@@ -9,6 +9,11 @@
 "last": "2026-12-27",
 "max_points": 231
 },
+"adriankrebs.ch/blog/holiday-shutdowns": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 363
+},
 "apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1": {
 "first": "2026-12-29",
 "last": "2026-12-29",
@@ -54,6 +59,11 @@
 "last": "2026-12-25",
 "max_points": 173
 },
+"boppreh.com/strings": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 271
+},
 "bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and": {
 "first": "2026-12-28",
 "last": "2026-12-28",
@@ -63,6 +73,16 @@
 "first": "2026-12-26",
 "last": "2026-12-26",
 "max_points": 436
+},
+"chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 261
+},
+"chuck.is/usb-c": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 276
 },
 "chunkofcoal.com/posts/gpu-json": {
 "first": "2026-12-28",
@@ -214,6 +234,11 @@
 "last": "2026-12-30",
 "max_points": 417
 },
+"github.com/xraymemory/shrooms.md": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 344
+},
 "grugbrain.dev/": {
 "first": "2026-12-26",
 "last": "2026-12-26",
@@ -228,6 +253,11 @@
 "first": "2026-12-29",
 "last": "2026-12-29",
 "max_points": 795
+},
+"hkattelu.com/blog/why-is-everyone-making-the-same-game": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 673
 },
 "intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": {
 "first": "2026-12-28",
@@ -254,6 +284,11 @@
 "last": "2026-12-25",
 "max_points": 381
 },
+"jonathanlhuang.com/llms": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 643
+},
 "joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future": {
 "first": "2026-12-28",
 "last": "2026-12-28",
@@ -264,10 +299,25 @@
 "last": "2026-12-30",
 "max_points": 211
 },
+"krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 376
+},
+"ladybird.org/posts/windows-alpha": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 828
+},
 "lava.security/blog/ansible-galaxy-compromise": {
 "first": "2026-12-29",
 "last": "2026-12-29",
 "max_points": 407
+},
+"lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 244
 },
 "lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": {
 "first": "2026-12-27",
@@ -293,6 +343,11 @@
 "first": "2026-12-29",
 "last": "2026-12-30",
 "max_points": 988
+},
+"mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 394
 },
 "media.mit.edu/projects/non-overlapping-floral-patterns/overview": {
 "first": "2026-12-28",
@@ -354,6 +409,11 @@
 "last": "2026-12-29",
 "max_points": 1988
 },
+"news.ycombinator.com/item?id=51109767": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 813
+},
 "nippon.com/en/articles/-/58275": {
 "first": "2026-12-28",
 "last": "2026-12-28",
@@ -373,6 +433,11 @@
 "first": "2026-12-26",
 "last": "2026-12-26",
 "max_points": 287
+},
+"nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 411
 },
 "nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military": {
 "first": "2026-12-29",
@@ -404,6 +469,11 @@
 "last": "2026-12-26",
 "max_points": 703
 },
+"openwall.com/lists/oss-security/2026/12/29/9": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 277
+},
 "osano.ai/words/anthropic-is-evil": {
 "first": "2026-12-30",
 "last": "2026-12-30",
@@ -418,6 +488,11 @@
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 325
+},
+"pentester.ca/blog/troomi": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 290
 },
 "pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country": {
 "first": "2026-12-28",
@@ -484,6 +559,11 @@
 "last": "2026-12-30",
 "max_points": 1084
 },
+"support.withings.com/hc/en-us/community/posts/54581480694033": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 210
+},
 "thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct": {
 "first": "2026-12-25",
 "last": "2026-12-25",
@@ -504,10 +584,20 @@
 "last": "2026-12-28",
 "max_points": 300
 },
+"trinkle23897.github.io/beating-neural-nets": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 313
+},
 "twitter.com/Ansleysgarden/status/2135831753877016946": {
 "first": "2026-12-27",
 "last": "2026-12-27",
 "max_points": 305
+},
+"twitter.com/GeorgeLubaretsi/status/2138044288638337072": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 1352
 },
 "twitter.com/_sholtodouglas/status/2136543791209455758": {
 "first": "2026-12-26",
@@ -556,13 +646,18 @@
 },
 "wakefield.co/research/glibc-local-privilege-escalation": {
 "first": "2026-12-30",
-"last": "2026-12-30",
-"max_points": 542
+"last": "2026-12-31",
+"max_points": 1390
 },
 "wargamer.com/magic-the-gathering/dnd-unions-landslide-victory": {
 "first": "2026-12-29",
 "last": "2026-12-29",
 "max_points": 264
+},
+"washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 503
 },
 "yle.fi/a/74-20264001": {
 "first": "2026-12-26",
