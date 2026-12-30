@@ -4,6 +4,11 @@
 "last": "2026-12-28",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-25",
 "last": "2026-12-25",
@@ -57,6 +62,11 @@
 "bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-24",
 "last": "2026-12-24",
+"max_points": 0
+},
+"bls.gov/bls": {
+"first": "2026-12-31",
+"last": "2026-12-31",
 "max_points": 0
 },
 "cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html": {
@@ -259,9 +269,24 @@
 "last": "2026-12-30",
 "max_points": 0
 },
+"cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 0
+},
 "cnbc.com/2026/12/30/china-stock-slump-ai-2027.html": {
 "first": "2026-12-30",
 "last": "2026-12-30",
+"max_points": 0
+},
+"cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 0
+},
+"cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html": {
+"first": "2026-12-31",
+"last": "2026-12-31",
 "max_points": 0
 },
 "cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html": {
@@ -272,6 +297,21 @@
 "cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html": {
 "first": "2026-12-30",
 "last": "2026-12-30",
+"max_points": 0
+},
+"cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 0
+},
+"cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 0
+},
+"cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html": {
+"first": "2026-12-31",
+"last": "2026-12-31",
 "max_points": 0
 },
 "cnbc.com/2026/12/30/us-treasurys-bonds-yields.html": {
@@ -302,6 +342,11 @@
 "ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html": {
 "first": "2026-12-24",
 "last": "2026-12-24",
+"max_points": 0
+},
+"federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm": {
+"first": "2026-12-31",
+"last": "2026-12-31",
 "max_points": 0
 }
 }
