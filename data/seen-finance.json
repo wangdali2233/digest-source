@@ -19,6 +19,11 @@
 "last": "2026-12-25",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-30",
+"last": "2026-12-30",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-25",
 "last": "2026-12-25",
@@ -42,6 +47,11 @@
 "bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-27",
 "last": "2026-12-27",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-30",
+"last": "2026-12-30",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": {
@@ -235,6 +245,36 @@
 "max_points": 0
 },
 "cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html": {
+"first": "2026-12-30",
+"last": "2026-12-30",
+"max_points": 0
+},
+"cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html": {
+"first": "2026-12-30",
+"last": "2026-12-30",
+"max_points": 0
+},
+"cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html": {
+"first": "2026-12-30",
+"last": "2026-12-30",
+"max_points": 0
+},
+"cnbc.com/2026/12/30/china-stock-slump-ai-2027.html": {
+"first": "2026-12-30",
+"last": "2026-12-30",
+"max_points": 0
+},
+"cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html": {
+"first": "2026-12-30",
+"last": "2026-12-30",
+"max_points": 0
+},
+"cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html": {
+"first": "2026-12-30",
+"last": "2026-12-30",
+"max_points": 0
+},
+"cnbc.com/2026/12/30/us-treasurys-bonds-yields.html": {
 "first": "2026-12-30",
 "last": "2026-12-30",
 "max_points": 0
