@@ -1,4 +1,9 @@
 {
+"247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 247
+},
 "380kv.eu/": {
 "first": "2026-12-30",
 "last": "2026-12-30",
@@ -34,6 +39,11 @@
 "last": "2026-12-25",
 "max_points": 141
 },
+"awfulaitools.com/blog": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 423
+},
 "axxzywastaken.github.io/aurora-feed": {
 "first": "2026-12-29",
 "last": "2026-12-29",
@@ -63,6 +73,11 @@
 "first": "2026-12-31",
 "last": "2026-12-31",
 "max_points": 271
+},
+"brendangregg.com/blog//2026-12-29/performance-prompts.html": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 294
 },
 "bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and": {
 "first": "2026-12-28",
@@ -99,10 +114,20 @@
 "last": "2026-12-25",
 "max_points": 265
 },
+"computerplease.dev/": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 331
+},
 "crypto.news/coinbase-confirms-corporate-funds-theft": {
 "first": "2026-12-26",
 "last": "2026-12-26",
 "max_points": 268
+},
+"csrc.nist.gov/projects/crypto-transitions": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 694
 },
 "datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00": {
 "first": "2026-12-27",
@@ -159,10 +184,25 @@
 "last": "2026-12-29",
 "max_points": 272
 },
+"f-droid.org/packages/org.chromium.chrome.fdroid": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 259
+},
+"fedia.io/m/fediverse@lemmy.world/t/4716636": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 208
+},
 "fermionresearch.com/research/neutrino-2": {
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 700
+},
+"finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 395
 },
 "freenet.org/about/news/freenet-1-0": {
 "first": "2026-12-26",
@@ -178,6 +218,11 @@
 "first": "2026-12-27",
 "last": "2026-12-27",
 "max_points": 216
+},
+"github.com/DavidBellamy/claude-sift-beacon-evidence": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 1334
 },
 "github.com/LayoutXML/Umber-Finch-check": {
 "first": "2026-12-29",
@@ -218,6 +263,11 @@
 "first": "2026-12-29",
 "last": "2026-12-29",
 "max_points": 540
+},
+"github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 298
 },
 "github.com/kpdyer/dualcoll": {
 "first": "2026-12-30",
@@ -359,6 +409,11 @@
 "last": "2026-12-25",
 "max_points": 636
 },
+"mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 1250
+},
 "mpov.timmorgan.org/i-built-a-ruby-compiler-part-2": {
 "first": "2026-12-27",
 "last": "2026-12-27",
@@ -413,6 +468,16 @@
 "first": "2026-12-31",
 "last": "2026-12-31",
 "max_points": 813
+},
+"news.ycombinator.com/item?id=51130763": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 679
+},
+"news.ycombinator.com/item?id=51131916": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 441
 },
 "nippon.com/en/articles/-/58275": {
 "first": "2026-12-28",
@@ -499,6 +564,11 @@
 "last": "2026-12-28",
 "max_points": 280
 },
+"reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 596
+},
 "reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your": {
 "first": "2026-12-27",
 "last": "2026-12-27",
@@ -513,6 +583,11 @@
 "first": "2026-12-26",
 "last": "2026-12-26",
 "max_points": 345
+},
+"river.ai/river-1-base": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 447
 },
 "rysana.com/ftlc": {
 "first": "2026-12-28",
@@ -539,6 +614,11 @@
 "last": "2026-12-29",
 "max_points": 373
 },
+"spacexsi.com/news/grok-5": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 536
+},
 "status.zerotier.com/posts/details/PEAUZTB": {
 "first": "2026-12-26",
 "last": "2026-12-26",
@@ -563,6 +643,16 @@
 "first": "2026-12-31",
 "last": "2026-12-31",
 "max_points": 210
+},
+"symbolic.software/blog/2026-12-30-whatsapp": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 436
+},
+"tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 487
 },
 "thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct": {
 "first": "2026-12-25",
@@ -629,6 +719,11 @@
 "last": "2026-12-29",
 "max_points": 585
 },
+"twitter.com/thdxr/status/2138493207973376212": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 255
+},
 "twitter.com/wufang40615703/status/2136311263143874671": {
 "first": "2026-12-26",
 "last": "2026-12-26",
@@ -658,6 +753,11 @@
 "first": "2026-12-31",
 "last": "2026-12-31",
 "max_points": 503
+},
+"wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 236
 },
 "yle.fi/a/74-20264001": {
 "first": "2026-12-26",
