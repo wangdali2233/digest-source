@@ -24,6 +24,11 @@
 "last": "2026-12-25",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-30",
 "last": "2026-12-30",
@@ -34,9 +39,19 @@
 "last": "2026-12-25",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-28",
 "last": "2026-12-28",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-31",
+"last": "2026-12-31",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss": {
@@ -57,6 +72,11 @@
 "bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-30",
 "last": "2026-12-30",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss": {
+"first": "2026-12-31",
+"last": "2026-12-31",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": {
@@ -317,6 +337,31 @@
 "cnbc.com/2026/12/30/us-treasurys-bonds-yields.html": {
 "first": "2026-12-30",
 "last": "2026-12-30",
+"max_points": 0
+},
+"cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 0
+},
+"cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 0
+},
+"cnbc.com/2026/12/31/crypto-hack-losses-2026.html": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 0
+},
+"cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html": {
+"first": "2026-12-31",
+"last": "2026-12-31",
+"max_points": 0
+},
+"cnbc.com/2026/12/31/treasury-yields-iran-war.html": {
+"first": "2026-12-31",
+"last": "2026-12-31",
 "max_points": 0
 },
 "cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html": {
