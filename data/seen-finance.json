@@ -9,6 +9,11 @@
 "last": "2026-12-31",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-25",
 "last": "2026-12-25",
@@ -62,6 +67,11 @@
 "bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-25",
 "last": "2026-12-25",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss": {
+"first": "2027-01-01",
+"last": "2027-01-01",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss": {
@@ -339,6 +349,16 @@
 "last": "2026-12-30",
 "max_points": 0
 },
+"cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 0
+},
 "cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html": {
 "first": "2026-12-31",
 "last": "2026-12-31",
@@ -349,9 +369,34 @@
 "last": "2026-12-31",
 "max_points": 0
 },
+"cnbc.com/2026/12/31/copper-prices-trump-tariff.html": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 0
+},
 "cnbc.com/2026/12/31/crypto-hack-losses-2026.html": {
 "first": "2026-12-31",
 "last": "2026-12-31",
+"max_points": 0
+},
+"cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 0
+},
+"cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html": {
+"first": "2027-01-01",
+"last": "2027-01-01",
 "max_points": 0
 },
 "cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html": {
@@ -382,6 +427,11 @@
 "cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html": {
 "first": "2026-12-30",
 "last": "2026-12-30",
+"max_points": 0
+},
+"cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html": {
+"first": "2027-01-01",
+"last": "2027-01-01",
 "max_points": 0
 },
 "ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html": {
