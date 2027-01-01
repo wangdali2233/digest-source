@@ -94,6 +94,11 @@
 "last": "2026-12-24",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 0
+},
 "bls.gov/bls": {
 "first": "2026-12-31",
 "last": "2026-12-31",
@@ -407,6 +412,16 @@
 "cnbc.com/2026/12/31/treasury-yields-iran-war.html": {
 "first": "2026-12-31",
 "last": "2026-12-31",
+"max_points": 0
+},
+"cnbc.com/2026/12/31/trump-canada-auto-tariffs.html": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"max_points": 0
+},
+"cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html": {
+"first": "2027-01-01",
+"last": "2027-01-01",
 "max_points": 0
 },
 "cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html": {
