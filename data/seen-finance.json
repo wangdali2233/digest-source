@@ -34,6 +34,11 @@
 "last": "2026-12-31",
 "max_points": 0
 },
+"bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 0
+},
 "bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-30",
 "last": "2026-12-30",
@@ -57,6 +62,11 @@
 "bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss": {
 "first": "2026-12-31",
 "last": "2026-12-31",
+"max_points": 0
+},
+"bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss": {
+"first": "2027-01-02",
+"last": "2027-01-02",
 "max_points": 0
 },
 "bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss": {
@@ -422,6 +432,16 @@
 "cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html": {
 "first": "2027-01-01",
 "last": "2027-01-01",
+"max_points": 0
+},
+"cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 0
+},
+"cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html": {
+"first": "2027-01-02",
+"last": "2027-01-02",
 "max_points": 0
 },
 "cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html": {
