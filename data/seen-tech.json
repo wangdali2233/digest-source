@@ -9,6 +9,11 @@
 "last": "2026-12-30",
 "max_points": 532
 },
+"aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 331
+},
 "aaronfeller.substack.com/p/the-bitter-lesson-of-biology": {
 "first": "2026-12-27",
 "last": "2026-12-27",
@@ -54,6 +59,11 @@
 "last": "2026-12-25",
 "max_points": 115
 },
+"bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 364
+},
 "bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": {
 "first": "2026-12-30",
 "last": "2026-12-30",
@@ -89,6 +99,11 @@
 "last": "2026-12-26",
 "max_points": 436
 },
+"charemza.name/blog/posts/development/tips/subdomains-of-localhost": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 834
+},
 "chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html": {
 "first": "2026-12-31",
 "last": "2026-12-31",
@@ -103,6 +118,11 @@
 "first": "2026-12-28",
 "last": "2026-12-28",
 "max_points": 416
+},
+"codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 419
 },
 "codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now": {
 "first": "2026-12-26",
@@ -204,6 +224,11 @@
 "last": "2027-01-01",
 "max_points": 395
 },
+"floodlightnews.org/dow-dioxane-mississippi-river-louisiana": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 601
+},
 "freenet.org/about/news/freenet-1-0": {
 "first": "2026-12-26",
 "last": "2026-12-27",
@@ -278,6 +303,11 @@
 "first": "2026-12-25",
 "last": "2026-12-25",
 "max_points": 426
+},
+"github.com/openai/codex/issues/71902": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 969
 },
 "github.com/simeronAI/marlin": {
 "first": "2026-12-30",
@@ -409,6 +439,11 @@
 "last": "2026-12-25",
 "max_points": 636
 },
+"microsoft.github.io/TRELLIS.3": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 621
+},
 "mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {
 "first": "2027-01-01",
 "last": "2027-01-01",
@@ -479,6 +514,31 @@
 "last": "2027-01-01",
 "max_points": 441
 },
+"news.ycombinator.com/item?id=51139409": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 533
+},
+"news.ycombinator.com/item?id=51139671": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 887
+},
+"news.ycombinator.com/item?id=51145835": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 411
+},
+"news.ycombinator.com/item?id=51146328": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 365
+},
+"news.ycombinator.com/item?id=51150413": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 284
+},
 "nippon.com/en/articles/-/58275": {
 "first": "2026-12-28",
 "last": "2026-12-28",
@@ -513,6 +573,11 @@
 "first": "2026-12-28",
 "last": "2026-12-28",
 "max_points": 251
+},
+"ooopsie.dev/": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 272
 },
 "openai.com/index/surprising-agent-behavior-in-eim1": {
 "first": "2026-12-25",
@@ -586,8 +651,8 @@
 },
 "river.ai/river-1-base": {
 "first": "2027-01-01",
-"last": "2027-01-01",
-"max_points": 447
+"last": "2027-01-02",
+"max_points": 1072
 },
 "rysana.com/ftlc": {
 "first": "2026-12-28",
@@ -609,6 +674,11 @@
 "last": "2026-12-28",
 "max_points": 210
 },
+"shellzine.net/chongqing-on-cyberpunk-35mm": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 191
+},
 "somebodygpt.com/": {
 "first": "2026-12-29",
 "last": "2026-12-29",
@@ -616,8 +686,8 @@
 },
 "spacexsi.com/news/grok-5": {
 "first": "2027-01-01",
-"last": "2027-01-01",
-"max_points": 536
+"last": "2027-01-02",
+"max_points": 1202
 },
 "status.zerotier.com/posts/details/PEAUZTB": {
 "first": "2026-12-26",
@@ -659,15 +729,30 @@
 "last": "2026-12-25",
 "max_points": 1190
 },
+"thelastshelf.org/": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 1026
+},
 "thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban": {
 "first": "2026-12-29",
 "last": "2026-12-29",
 "max_points": 253
 },
+"thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 425
+},
 "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": {
 "first": "2026-12-30",
 "last": "2026-12-30",
 "max_points": 621
+},
+"timjansen.id/p/feed/post/21": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 262
 },
 "tinyapps.org/": {
 "first": "2026-12-28",
@@ -688,6 +773,11 @@
 "first": "2026-12-31",
 "last": "2026-12-31",
 "max_points": 1352
+},
+"twitter.com/Senerman/status/2138786177440219534": {
+"first": "2027-01-02",
+"last": "2027-01-02",
+"max_points": 254
 },
 "twitter.com/_sholtodouglas/status/2136543791209455758": {
 "first": "2026-12-26",
